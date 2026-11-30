@@ -2,38 +2,74 @@
 # Validar una vez por semana: corregir cifras o agregar ítems nuevos (luz, gas, agua, combustibles, cigarrillos...).
 mes: "2026-12"
 items:
-  - nombre: Colectivos CABA (+4,2%) y Provincia de Bs. As. (+4,0%)
+  - nombre: Electricidad AMBA (Edenor 2,21%, Edesur 2,14%; promedio, ingresos de distribución, falta resolución)
+    componente: "04.5"
+    parte: 0.55
+    regiones: [GBA]
+    variacion: 2.18
+    vigencia: "2026-12-01"
+    confianza: media
+    fuente: https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/
+
+  - nombre: Gas natural por redes (promedio nacional 2,26%, ENRGE; falta resolución)
+    componente: "04.5"
+    parte: 0.40
+    regiones: [GBA, Pampeana, Noreste, Noroeste, Cuyo, Patagonia]
+    variacion: 2.26
+    vigencia: "2026-12-01"
+    confianza: media
+    fuente: https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/
+
+  - nombre: Colectivos CABA (+4,2%, mínimo $996,60) y Provincia de Bs. As. (+5,7%, mínimo $1.348,71), promedio
     componente: "07.3"
     parte: 0.45
     regiones: [GBA]
-    variacion: 4.1
+    variacion: 4.95
     vigencia: "2026-12-01"
     confianza: media
-    fuente: https://www.econoblog.com.ar/161204/nuevo-aumento-a-los-boletos-de-colectivos-en-diciembre-de-2026/
+    fuente: https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/
 
-  - nombre: Subte de Buenos Aires ($1.887 a ~$1.967; fórmula 2% + IPC octubre 2,2%, Res. SBASE 153/2026)
+  - nombre: Colectivos de jurisdicción nacional AMBA (sin aumento, mínimo $742,81)
+    componente: "07.3"
+    parte: 0.30
+    regiones: [GBA]
+    variacion: 0.0
+    vigencia: "2026-12-01"
+    confianza: media
+    fuente: https://revistacolectibondi.com.ar/2026/11/30/diciembre-llega-con-nuevos-aumentos-en-el-transporte-publico-cuanto-costara-viajar-en-colectivo-y-subte/
+
+  - nombre: Subte de Buenos Aires ($1.887 a $1.966; fórmula 2% + IPC octubre 2,2%)
     componente: "07.3"
     parte: 0.10
     regiones: [GBA]
-    variacion: 4.2
+    variacion: 4.19
     vigencia: "2026-12-01"
     confianza: media
-    fuente: https://www.zonanortehoy.com/economia/aumentan-los-colectivos-en-diciembre-el-boleto-minimo-superaria-los-1-300-en-provincia-y-rozaria-los-1-000-en-caba/
+    fuente: https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/
 
-  - nombre: Cuotas de colegios privados (CABA 2,7% preacuerdo, Provincia 3%)
+  - nombre: Trenes metropolitanos AMBA (sin cambios; $450/$640/$790 con SUBE registrada)
+    componente: "07.3"
+    parte: 0.10
+    regiones: [GBA]
+    variacion: 0.0
+    vigencia: "2026-12-01"
+    confianza: media
+    fuente: https://revistacolectibondi.com.ar/2026/11/30/diciembre-llega-con-nuevos-aumentos-en-el-transporte-publico-cuanto-costara-viajar-en-colectivo-y-subte/
+
+  - nombre: Cuotas de colegios privados (CABA 2,7%, Provincia hasta 3%)
     componente: "10"
     parte: 0.5
     regiones: [GBA]
     variacion: 2.85
     vigencia: "2026-12-01"
     confianza: media
-    fuente: https://www.iprofesional.com/actualidad/467559-aumentan-las-cuotas-de-colegios-privados-en-noviembre-y-diciembre
+    fuente: https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/
 
-  - nombre: Prepagas (estimación - suelen ajustar por el último IPC publicado)
+  - nombre: Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)
     componente: "06.4.1"
     parte: 1.0
     regiones: [GBA, Pampeana, Noreste, Noroeste, Cuyo, Patagonia]
-    variacion: 2.2
+    variacion: 2.33
     vigencia: "2026-12-01"
-    confianza: baja
-    fuente: "estimación: IPC octubre 2026 = 2,2% (reemplazar cuando las prepagas publiquen sus aumentos; al 23/11 solo hay cifras sin fuente en medios menores)"
+    confianza: media
+    fuente: https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/

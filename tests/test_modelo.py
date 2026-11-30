@@ -50,4 +50,5 @@ def test_mes_anterior_solo_aporta_arrastre():
     tardios = {it["nombre"] for it in modelo.leer_regulados(pd.Timestamp("2026-11-01"))
                if pd.Timestamp(it["vigencia"]).day > 1}
     assert not [i for i in info if i["fuente"] == "arrastre del mes anterior" and i["detalle"] not in tardios]
-    assert all(i["valor"] > 0 for i in info)
+    # las reglas (ej. subsidios al gas) pueden restar: la brecha con/sin subsidio es negativa cuando sube la bonificación
+    assert all(i["valor"] > 0 for i in info if not i["fuente"].startswith("regla"))
