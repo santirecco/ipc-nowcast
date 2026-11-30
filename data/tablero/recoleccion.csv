@@ -1,20 +1,4 @@
 fecha,fuente,cadena,productos
-2026-10-01,SEPA (todo el país),Axion,248
-2026-10-01,SEPA (todo el país),California,1960
-2026-10-01,SEPA (todo el país),Carrefour,64972
-2026-10-01,SEPA (todo el país),"Cencosud (Jumbo, Disco, Vea)",39776
-2026-10-01,SEPA (todo el país),ChangoMás,44550
-2026-10-01,SEPA (todo el país),Comodín,539
-2026-10-01,SEPA (todo el país),Cooperativa Obrera,15164
-2026-10-01,SEPA (todo el país),Coto,38766
-2026-10-01,SEPA (todo el país),Deheza,358
-2026-10-01,SEPA (todo el país),Día,15468
-2026-10-01,SEPA (todo el país),Estación Lima,179
-2026-10-01,SEPA (todo el país),La Agrícola Regional,2635
-2026-10-01,SEPA (todo el país),La Anónima,31828
-2026-10-01,SEPA (todo el país),Mariano Max,1675
-2026-10-01,SEPA (todo el país),Toledo,4038
-2026-10-01,SEPA (todo el país),Unicoop,4355
 2026-10-02,SEPA (todo el país),Axion,226
 2026-10-02,SEPA (todo el país),California,1885
 2026-10-02,SEPA (todo el país),Carrefour,62217
@@ -1017,3 +1001,24 @@ fecha,fuente,cadena,productos
 2026-11-29,Supermercados online,disco,11176
 2026-11-29,Supermercados online,jumbo,16852
 2026-11-29,Supermercados online,vea,8938
+2026-11-30,Mayoristas,Mercado Central,84
+2026-11-30,SEPA (todo el país),Axion,228
+2026-11-30,SEPA (todo el país),California,1941
+2026-11-30,SEPA (todo el país),Carrefour,64401
+2026-11-30,SEPA (todo el país),"Cencosud (Jumbo, Disco, Vea)",38030
+2026-11-30,SEPA (todo el país),ChangoMás,46320
+2026-11-30,SEPA (todo el país),Comodín,462
+2026-11-30,SEPA (todo el país),Coto,37899
+2026-11-30,SEPA (todo el país),Deheza,362
+2026-11-30,SEPA (todo el país),Día,16060
+2026-11-30,SEPA (todo el país),Estación Lima,181
+2026-11-30,SEPA (todo el país),Farmacity,4568
+2026-11-30,SEPA (todo el país),La Anónima,32238
+2026-11-30,SEPA (todo el país),Mariano Max,1622
+2026-11-30,SEPA (todo el país),Toledo,3298
+2026-11-30,SEPA (todo el país),Unicoop,4071
+2026-11-30,Supermercados online,carrefour,18055
+2026-11-30,Supermercados online,dia,4866
+2026-11-30,Supermercados online,disco,11150
+2026-11-30,Supermercados online,jumbo,16847
+2026-11-30,Supermercados online,vea,8831
