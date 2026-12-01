@@ -343,6 +343,12 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   parámetros nuevos, las lentas repartidas mitad este mes y mitad el anterior: 4,43 -> 4,55 y nacional fin 16m
   0,178 -> 0,181. La historia no la respalda: en dic-24 la papa también lideró la baja (−41%) y las verduras de
   INDEC GBA cayeron 13%; en oct-26 la suba de la papa (+22%) pasó entera en el mismo mes.
+  (3) Pesos del índice mayorista estimados con los precios por variedad de INDEC (tomate 0,27, papa 0,15, cebolla
+  0,14, lechuga 0,10; estables desde 2024): fin 16m 0,178 -> 0,198. La papa y la cebolla trasladan más que el resto
+  (el minorista de INDEC vale ~1,8 veces el mayorista, la lechuga ~3,3), y los pesos actuales lo compensan.
+  Revisión de los datos crudos: la baja de nov-26 no es un cambio de mezcla (a calidad y origen constantes la papa
+  común cae 31-58% y la lavada 3-15%); la góndola casi no la mueve porque vende a ~3,5 veces el mayorista. En ago-oct
+  INDEC siguió al mayorista y no a la góndola (papa oct: mayorista +22%, SEPA +16%, INDEC +24%).
 - **Probado y descartado el 27-nov-2026.** (1) Tendencia de precio relativo (la corrección de ropa y hogar) en
   todas las divisiones: Vivienda tiene un sesgo grande y persistente (16m −0,95 pp por mes: tarifas −1,6 y alquileres
   −0,8 en las clases), pero la corrección casi no lo mueve y el nacional empeora (fin 16m 0,178 -> 0,186, jul-24+
