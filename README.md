@@ -335,6 +335,14 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   últimos meses), varios enero (mixto) y, en educación, usar solo las reglas estacionales en marzo (mejor en la
   historia larga, peor en 16m porque mar-25 fue excepcional). El salto de marzo en sí sigue siendo el mayor error de
   educación (mar-25: 16-32% contra 7-12% proyectado): lo resolvería un calendario de cuotas por provincia.
+- **Probado y descartado el 1-dic-2026: Mercado Central separado por velocidad de traslado.** En nov-26 el
+  mayorista de verduras cayó 21,6%, casi todo por papa (−39%) y cebolla (−49%), mientras tomate y hojas subían; en
+  góndola la papa dio +2%. Hipótesis: las verduras que se guardan (papa, cebolla, zanahoria, batata) llegan al
+  minorista de a poco. (1) Índice partido en dos con coeficientes libres (este mes y el anterior de cada grupo):
+  verduras fin de mes 4,43 -> 4,96 fuera de muestra (sobreajuste: cuatro coeficientes con 17 meses). (2) Sin
+  parámetros nuevos, las lentas repartidas mitad este mes y mitad el anterior: 4,43 -> 4,55 y nacional fin 16m
+  0,178 -> 0,181. La historia no la respalda: en dic-24 la papa también lideró la baja (−41%) y las verduras de
+  INDEC GBA cayeron 13%; en oct-26 la suba de la papa (+22%) pasó entera en el mismo mes.
 - **Probado y descartado el 27-nov-2026.** (1) Tendencia de precio relativo (la corrección de ropa y hogar) en
   todas las divisiones: Vivienda tiene un sesgo grande y persistente (16m −0,95 pp por mes: tarifas −1,6 y alquileres
   −0,8 en las clases), pero la corrección casi no lo mueve y el nacional empeora (fin 16m 0,178 -> 0,186, jul-24+
