@@ -335,6 +335,11 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   últimos meses), varios enero (mixto) y, en educación, usar solo las reglas estacionales en marzo (mejor en la
   historia larga, peor en 16m porque mar-25 fue excepcional). El salto de marzo en sí sigue siendo el mayor error de
   educación (mar-25: 16-32% contra 7-12% proyectado): lo resolvería un calendario de cuotas por provincia.
+- **Probado y descartado el 3-dic-2026: regla de subsidios a la luz.** Igual que la del gas, con la brecha de la
+  factura eléctrica entre hogares con y sin subsidio de los reportes del IIEP (cargo variable desde feb-26 con el
+  esquema SEF; antes, factura N1 contra N2 y N3 en los meses que la informan). El 04.5 de INDEC no la sigue
+  (correlación ~0 sin feb-26 y negativa con feb-26, cuando la brecha fue −18 y el rubro subió 12-17%). Con la regla
+  en todas las regiones, fin 16m 0,173 -> 0,184.
 - **Adoptado el 3-dic-2026: subsidios al gas de feb y mar de 2026.** A la tabla de la regla le faltaban esos dos
   meses. En feb-26 empezó el esquema SEF y se quitaron todos los subsidios al gas en verano: la factura subió 21%
   para quien tenía subsidio y 7,4% para quien no (brecha 13,6, IIEP feb-26); en mar-26 ningún usuario tenía subsidio
