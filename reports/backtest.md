@@ -1,6 +1,6 @@
 # Backtest del modelo
 
-*Generado el 26/11/2026.*
+*Generado el 03/12/2026.*
 
 Se simula el pronóstico de cada mes usando solo la información disponible en ese momento:
 - **Inicio de mes:** solo la proyección estadística por región y división.
@@ -23,24 +23,24 @@ paralelo de los próximos meses. Los meses sin datos de SEPA (abril a junio de 2
 
 | Período | Momento | Error promedio (pp) | 80% de los meses dentro de (pp) | Error máximo (pp) | Meses |
 |---|---|---|---|---|---|
-| jul-24 en adelante | Inicio de mes (solo estadística) | 0,41 | ±0,66 | 1,24 | 28 |
+| jul-24 en adelante | Inicio de mes (solo estadística) | 0,40 | ±0,66 | 1,24 | 28 |
 | jul-24 en adelante | Mitad de mes (+ precios hasta el día 15) | 0,36 | ±0,58 | 1,05 | 28 |
-| jul-24 en adelante | Día 22 (+ precios hasta el día 22) | 0,35 | ±0,58 | 1,05 | 28 |
-| jul-24 en adelante | Fin de mes (+ precios del mes completo) | 0,35 | ±0,66 | 1,12 | 28 |
+| jul-24 en adelante | Día 22 (+ precios hasta el día 22) | 0,34 | ±0,58 | 1,05 | 28 |
+| jul-24 en adelante | Fin de mes (+ precios del mes completo) | 0,34 | ±0,66 | 1,12 | 28 |
 | jul-24 en adelante | IPC CABA solo | 0,36 | ±0,58 | 1,07 | 28 |
 | jul-24 en adelante | Víspera (modelo + IPC CABA) | 0,30 | ±0,56 | 0,91 | 28 |
 | 2025-2026 | Inicio de mes (solo estadística) | 0,35 | ±0,46 | 1,24 | 22 |
-| 2025-2026 | Mitad de mes (+ precios hasta el día 15) | 0,31 | ±0,57 | 1,05 | 22 |
-| 2025-2026 | Día 22 (+ precios hasta el día 22) | 0,29 | ±0,53 | 1,05 | 22 |
-| 2025-2026 | Fin de mes (+ precios del mes completo) | 0,29 | ±0,57 | 1,12 | 22 |
+| 2025-2026 | Mitad de mes (+ precios hasta el día 15) | 0,31 | ±0,55 | 1,05 | 22 |
+| 2025-2026 | Día 22 (+ precios hasta el día 22) | 0,29 | ±0,47 | 1,05 | 22 |
+| 2025-2026 | Fin de mes (+ precios del mes completo) | 0,29 | ±0,51 | 1,12 | 22 |
 | 2025-2026 | IPC CABA solo | 0,30 | ±0,52 | 0,93 | 22 |
-| 2025-2026 | Víspera (modelo + IPC CABA) | 0,23 | ±0,41 | 0,88 | 22 |
-| últimos 16 meses | Inicio de mes (solo estadística) | 0,24 | ±0,32 | 0,46 | 16 |
+| 2025-2026 | Víspera (modelo + IPC CABA) | 0,22 | ±0,41 | 0,88 | 22 |
+| últimos 16 meses | Inicio de mes (solo estadística) | 0,24 | ±0,31 | 0,46 | 16 |
 | últimos 16 meses | Mitad de mes (+ precios hasta el día 15) | 0,22 | ±0,35 | 0,57 | 16 |
-| últimos 16 meses | Día 22 (+ precios hasta el día 22) | 0,20 | ±0,33 | 0,56 | 16 |
-| últimos 16 meses | Fin de mes (+ precios del mes completo) | 0,18 | ±0,34 | 0,58 | 16 |
+| últimos 16 meses | Día 22 (+ precios hasta el día 22) | 0,19 | ±0,33 | 0,48 | 16 |
+| últimos 16 meses | Fin de mes (+ precios del mes completo) | 0,17 | ±0,34 | 0,51 | 16 |
 | últimos 16 meses | IPC CABA solo | 0,23 | ±0,30 | 0,82 | 16 |
-| últimos 16 meses | Víspera (modelo + IPC CABA) | 0,15 | ±0,18 | 0,52 | 16 |
+| últimos 16 meses | Víspera (modelo + IPC CABA) | 0,15 | ±0,18 | 0,45 | 16 |
 
 ## Detalle mes a mes
 
@@ -54,7 +54,7 @@ paralelo de los próximos meses. Los meses sin datos de SEPA (abril a junio de 2
 | 05/2026 | 2,1 | 2,61 | 2,03 | 2,03 | 2,31 | 2,11 | 2,28 | 180 |
 | 04/2026 | 2,6 | 2,37 | 2,51 | 2,51 | 2,68 | 2,48 | 2,62 | 180 |
 | 03/2026 | 3,4 | 3,11 | 2,81 | 2,97 | 2,88 | 3,00 | 2,93 | 180 |
-| 02/2026 | 2,9 | 2,50 | 2,33 | 2,34 | 2,32 | 2,60 | 2,38 | 180 |
+| 02/2026 | 2,9 | 2,59 | 2,41 | 2,42 | 2,40 | 2,60 | 2,46 | 180 |
 | 01/2026 | 2,9 | 2,61 | 2,58 | 2,62 | 2,87 | 3,06 | 2,96 | 180 |
 | 12/2025 | 2,8 | 2,52 | 2,91 | 2,82 | 2,85 | 2,66 | 2,74 | 180 |
 | 11/2025 | 2,5 | 2,39 | 2,56 | 2,59 | 2,63 | 2,41 | 2,48 | 180 |

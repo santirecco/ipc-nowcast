@@ -335,6 +335,10 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   últimos meses), varios enero (mixto) y, en educación, usar solo las reglas estacionales en marzo (mejor en la
   historia larga, peor en 16m porque mar-25 fue excepcional). El salto de marzo en sí sigue siendo el mayor error de
   educación (mar-25: 16-32% contra 7-12% proyectado): lo resolvería un calendario de cuotas por provincia.
+- **Adoptado el 3-dic-2026: subsidios al gas de feb y mar de 2026.** A la tabla de la regla le faltaban esos dos
+  meses. En feb-26 empezó el esquema SEF y se quitaron todos los subsidios al gas en verano: la factura subió 21%
+  para quien tenía subsidio y 7,4% para quien no (brecha 13,6, IIEP feb-26); en mar-26 ningún usuario tenía subsidio
+  (brecha 0). Fin 16m 0,178 -> 0,173; mitad 0,221 -> 0,216; víspera 0,150 -> 0,145.
 - **Probado y descartado el 1-dic-2026: Mercado Central separado por velocidad de traslado.** En nov-26 el
   mayorista de verduras cayó 21,6%, casi todo por papa (−39%) y cebolla (−49%), mientras tomate y hojas subían; en
   góndola la papa dio +2%. Hipótesis: las verduras que se guardan (papa, cebolla, zanahoria, batata) llegan al
