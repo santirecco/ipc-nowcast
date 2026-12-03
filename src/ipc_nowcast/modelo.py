@@ -99,6 +99,18 @@ PARTE_SUBSIDIO_GAS = {"Pampeana": 0.45 * 0.5, "Cuyo": 0.45 * 0.5, "Patagonia": 0
 FACTOR_MEDIDA = {"factura": 1.0, "variable": 0.5}
 
 
+# Semana Santa: los paquetes turísticos (casi todo el "resto" de recreación, 09.resto) suben o bajan en marzo y abril
+# según la fecha de Pascua. Con Pascua tardía (después del 9 de abril) marzo cae fuerte (2019, 2022, 2025: −8 pp contra
+# el IPC); con Pascua temprana marzo se sostiene y cae abril. Ajuste = promedio de los años anteriores del mismo tipo
+# menos el promedio de todos los años anteriores (sin 2020), sumando las seis regiones.
+PASCUA = os.environ.get("IPC_PASCUA", "1") == "1"
+
+
+def _pascua_temprana(anio: int) -> bool:
+    from dateutil.easter import easter
+    return easter(anio) <= __import__("datetime").date(anio, 4, 9)
+
+
 def brecha_subsidio_gas(mes: pd.Timestamp) -> float | None:
     ruta = DATA / "precios" / "regulados" / "subsidios_gas.csv"
     if not ruta.exists():
@@ -277,6 +289,26 @@ class Nowcast:
             return self.V[r][code].get(m, np.nan)
         return self.Vap[r][code].get(m, np.nan) if (r, code) in self.Vap.columns else np.nan
 
+    def ajuste_pascua(self, mes: pd.Timestamp) -> float | None:
+        if mes.month not in (3, 4):
+            return None
+        filas = []
+        for (r, c), s in self.series_resto().items():
+            if c != "09.resto":
+                continue
+            ipc = self.V[r]["00"]
+            for m, v in s.items():
+                m = pd.Timestamp(m)
+                if m.month == mes.month and 2017 <= m.year < mes.year and m.year != 2020 and m in ipc.index:
+                    filas.append((m.year, _pascua_temprana(m.year), float(v) - float(ipc.loc[m])))
+        if not filas:
+            return None
+        t = pd.DataFrame(filas, columns=["anio", "temprana", "rel"]).groupby(["anio", "temprana"]).rel.mean().reset_index()
+        mismo = t[t.temprana == _pascua_temprana(mes.year)]
+        if len(mismo) < 2 or len(t) - len(mismo) < 2:
+            return None
+        return float(mismo.rel.mean() - t.rel.mean())
+
     def series_resto(self) -> dict:
         """Variación implícita de cada "resto" (lo que INDEC no publica aparte dentro de un grupo o división):
         variación del padre menos la de los hijos publicados, con los pesos efectivos de cada mes."""
@@ -420,6 +452,15 @@ class Nowcast:
                     info.append({"region": r, "componente": "06.4.1", "fuente": "regla: IPC de dos meses antes",
                                  "valor": float(ipc.loc[m2]), "parte": 1.0,
                                  "detalle": f"Las prepagas ajustan por la inflación de dos meses antes ({ipc.loc[m2]:.1f}%)".replace(".", ",")})
+        aj = self.ajuste_pascua(mes) if (usar_reglas and PASCUA) else None
+        if aj is not None:
+            tipo = "temprana" if _pascua_temprana(mes.year) else "tardía"
+            for r in REGIONES:
+                if (r, "09.resto") in self.series_resto():
+                    info.append({"region": r, "componente": "09.resto", "fuente": "regla: Semana Santa",
+                                 "valor": aj, "parte": 1.0, "aditivo": True, "senal": True,
+                                 "detalle": f"Pascua {tipo}: los paquetes turísticos de {mes:%m} se apartan {aj:+.1f} pp "
+                                            f"de un año típico (promedio de los años anteriores)".replace(".", ",")})
         brecha = brecha_subsidio_gas(mes) if (usar_reglas and SUBSIDIOS_GAS) else None
         if brecha:
             for r, parte in PARTE_SUBSIDIO_GAS.items():

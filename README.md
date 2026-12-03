@@ -335,6 +335,12 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   últimos meses), varios enero (mixto) y, en educación, usar solo las reglas estacionales en marzo (mejor en la
   historia larga, peor en 16m porque mar-25 fue excepcional). El salto de marzo en sí sigue siendo el mayor error de
   educación (mar-25: 16-32% contra 7-12% proyectado): lo resolvería un calendario de cuotas por provincia.
+- **Adoptado el 3-dic-2026: regla de Semana Santa para turismo (09.resto).** El "resto" de recreación es casi todo
+  paquetes turísticos, y marzo y abril dependen de la fecha de Pascua: con Pascua tardía (después del 9 de abril:
+  2017, 2019, 2022, 2025) marzo cae ~8 pp contra el IPC; con Pascua temprana marzo se sostiene y cae abril. Ajuste
+  aditivo en las seis regiones = promedio de los años anteriores del mismo tipo menos el de todos los años anteriores
+  (sin 2020). Mejora el rubro en los cuatro marzo/abril con datos; fin 16m 0,173 -> 0,169; 2020-22 0,696 -> 0,695;
+  víspera 0,145 -> 0,149 (diferencia chica, no significativa).
 - **Probado y descartado el 3-dic-2026: regla de subsidios a la luz.** Igual que la del gas, con la brecha de la
   factura eléctrica entre hogares con y sin subsidio de los reportes del IIEP (cargo variable desde feb-26 con el
   esquema SEF; antes, factura N1 contra N2 y N3 en los meses que la informan). El 04.5 de INDEC no la sigue
