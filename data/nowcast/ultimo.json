@@ -1,5 +1,5 @@
 {
-  "fecha_calculo": "2026-12-03",
+  "fecha_calculo": "2026-12-04",
   "mes": "2026-11",
   "estimacion": 1.4317,
   "rango_bajo": 1.0941,
@@ -11,6 +11,6 @@
   "ajuste_caba": 0.0,
   "rem": 1.7,
   "datos_incorporados": 106,
-  "dias_supermercados": 15,
+  "dias_supermercados": 16,
   "momento": "fin_de_mes"
 }
