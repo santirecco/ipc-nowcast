@@ -2,7 +2,10 @@
 # Validar una vez por semana: corregir cifras o agregar ítems nuevos (luz, gas, agua, combustibles, cigarrillos...).
 mes: "2026-12"
 items:
-  - nombre: Electricidad AMBA (Edenor 2,21%, Edesur 2,14%; promedio, ingresos de distribución, falta resolución)
+  # Res. ENRGE 1035/2026 (Edenor) y 1036/2026 (Edesur) publicadas el 1-dic: según Perfil la factura promedio baja 0,89%
+  # por ampliar el bloque subsidiado SEF de 200 a 300 kWh; no se usa porque el 04.5 de INDEC no sigue los subsidios a la luz
+  # (ver README, regla probada y descartada el 3-dic-2026). https://www.perfil.com/noticias/economia/el-gobierno-oficializo-las-nuevas-tarifas-de-luz-y-gas-de-diciembre-cuanto-habra-que-pagar-aaMBK9u7LKMd.phtml
+  - nombre: Electricidad AMBA (Edenor 2,21%, Edesur 2,14%; promedio, Res. ENRGE 1035 y 1036/2026)
     componente: "04.5"
     parte: 0.55
     regiones: [GBA]
