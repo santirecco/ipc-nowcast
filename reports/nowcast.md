@@ -159,17 +159,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 
 | Clase | Días | Variación en lo que va del mes % | Variación mensual (promedio vs. mes anterior) % |
 |---|---|---|---|
-| Pan y cereales | 6 | 0,08 | — |
-| Carnes y derivados | 6 | -0,12 | — |
-| Leche, lácteos y huevos | 6 | 0,13 | — |
-| Aceites, grasas y manteca | 6 | -0,01 | — |
-| Frutas | 6 | 0,08 | — |
-| Verduras, tubérculos y legumbres | 6 | -0,23 | — |
-| Azúcar, dulces, chocolate, golosinas | 6 | 0,51 | — |
-| Otros alimentos (pescados, condimentos, etc.) | 6 | 0,35 | — |
-| Café, té, yerba y cacao | 6 | 0,28 | — |
-| Aguas, gaseosas y jugos | 6 | 0,28 | — |
-| Bebidas alcohólicas | 6 | 0,02 | — |
-| Limpieza y conservación del hogar | 6 | 0,02 | — |
-| Productos medicinales | 6 | 0,62 | — |
-| Cuidado personal | 6 | 0,12 | — |
+| Pan y cereales | 7 | 0,75 | — |
+| Carnes y derivados | 7 | 0,59 | — |
+| Leche, lácteos y huevos | 7 | 2,09 | — |
+| Aceites, grasas y manteca | 7 | 0,94 | — |
+| Frutas | 7 | 1,22 | — |
+| Verduras, tubérculos y legumbres | 7 | 0,04 | — |
+| Azúcar, dulces, chocolate, golosinas | 7 | 1,44 | — |
+| Otros alimentos (pescados, condimentos, etc.) | 7 | 1,32 | — |
+| Café, té, yerba y cacao | 7 | 1,09 | — |
+| Aguas, gaseosas y jugos | 7 | 1,01 | — |
+| Bebidas alcohólicas | 7 | 0,99 | — |
+| Limpieza y conservación del hogar | 7 | 1,47 | — |
+| Productos medicinales | 7 | 1,32 | — |
+| Cuidado personal | 7 | 2,35 | — |
