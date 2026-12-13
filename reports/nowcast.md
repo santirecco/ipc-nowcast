@@ -1,6 +1,6 @@
 # Pronóstico IPC noviembre 2026
 
-*Calculado el 12/12/2026. Último dato oficial de INDEC: octubre 2026.*
+*Calculado el 13/12/2026. Último dato oficial de INDEC: octubre 2026.*
 
 ## 1,4% mensual (rango probable 1,1% a 1,8%)
 
@@ -159,17 +159,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 
 | Clase | Días | Variación en lo que va del mes % | Variación mensual (promedio vs. mes anterior) % |
 |---|---|---|---|
-| Pan y cereales | 10 | 0,27 | 0,91 |
-| Carnes y derivados | 10 | -0,70 | 0,74 |
-| Leche, lácteos y huevos | 10 | 0,69 | 0,79 |
-| Aceites, grasas y manteca | 10 | 0,67 | 0,82 |
-| Frutas | 10 | -0,38 | 0,15 |
-| Verduras, tubérculos y legumbres | 10 | -0,33 | -0,87 |
-| Azúcar, dulces, chocolate, golosinas | 10 | 1,16 | 1,00 |
-| Otros alimentos (pescados, condimentos, etc.) | 10 | 1,40 | 0,76 |
-| Café, té, yerba y cacao | 10 | 1,30 | 0,27 |
-| Aguas, gaseosas y jugos | 10 | 0,46 | 2,93 |
-| Bebidas alcohólicas | 10 | 0,07 | 1,33 |
-| Limpieza y conservación del hogar | 10 | 0,61 | 0,33 |
-| Productos medicinales | 10 | 0,25 | 0,21 |
-| Cuidado personal | 10 | 0,45 | 1,09 |
+| Pan y cereales | 11 | 0,26 | 0,92 |
+| Carnes y derivados | 11 | -0,81 | 0,69 |
+| Leche, lácteos y huevos | 11 | 0,74 | 0,82 |
+| Aceites, grasas y manteca | 11 | 0,62 | 0,85 |
+| Frutas | 11 | -0,38 | 0,11 |
+| Verduras, tubérculos y legumbres | 11 | -0,22 | -0,88 |
+| Azúcar, dulces, chocolate, golosinas | 11 | 1,15 | 1,04 |
+| Otros alimentos (pescados, condimentos, etc.) | 11 | 1,37 | 0,82 |
+| Café, té, yerba y cacao | 11 | 1,33 | 0,34 |
+| Aguas, gaseosas y jugos | 11 | 0,46 | 2,94 |
+| Bebidas alcohólicas | 11 | 0,07 | 1,32 |
+| Limpieza y conservación del hogar | 11 | 0,61 | 0,35 |
+| Productos medicinales | 11 | 0,25 | 0,19 |
+| Cuidado personal | 11 | 0,45 | 1,10 |
