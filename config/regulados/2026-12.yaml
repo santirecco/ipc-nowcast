@@ -14,14 +14,14 @@ items:
     confianza: media
     fuente: https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/
 
-  - nombre: Gas natural por redes (promedio nacional 2,26%, ENRGE; falta resolución)
+  - nombre: Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)
     componente: "04.5"
     parte: 0.40
     regiones: [GBA, Pampeana, Noreste, Noroeste, Cuyo, Patagonia]
     variacion: 2.26
     vigencia: "2026-12-01"
-    confianza: media
-    fuente: https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/
+    confianza: alta
+    fuente: https://www.lanacion.com.ar/economia/el-gobierno-oficializo-los-nuevos-aumentos-en-las-tarifas-de-luz-y-gas-a-partir-de-diciembre-nid01122026/
 
   - nombre: Colectivos CABA (+4,2%, mínimo $996,60) y Provincia de Bs. As. (+5,7%, mínimo $1.348,71), promedio
     componente: "07.3"
@@ -76,3 +76,18 @@ items:
     vigencia: "2026-12-01"
     confianza: media
     fuente: https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/
+
+  - nombre: Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)
+    componente: "02.2"
+    parte: 0.9
+    regiones: [GBA, Pampeana, Noreste, Noroeste, Cuyo, Patagonia]
+    variacion: 7.1
+    vigencia: "2026-12-12"
+    confianza: media
+    fuente: https://www.iprofesional.com/actualidad/471858-aumentan-los-cigarrillos-la-lista-de-precios-actualizada
+
+  # No cargados (sin cifra concreta): combustibles (Decreto 1434/2026 posterga ICL/IDC al 1-ene-2027, YPF sin cambio
+  # informado; https://www.iprofesional.com/energia/470463-el-gobierno-postergo-los-impuestos-a-los-combustibles-hasta-enero),
+  # telefonía (Movistar 2,6% fue en noviembre; Personal y Claro sin dato), taxis, pan, colegios del interior,
+  # streaming (Netflix y Disney+ sin cambios según El Destape 3 y 4-dic; Max, Prime, Flow, DirecTV y cines sin dato).
+  # Peajes AUSA +4,2% desde el 1-dic, pero el modelo no tiene el componente 07.2.4.
