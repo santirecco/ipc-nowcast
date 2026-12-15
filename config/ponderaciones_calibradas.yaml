@@ -1,6 +1,6 @@
 _nota: Generado por scripts/replicar_indec.py. Pesos base dic-2016 en %, calibrados
   contra la serie oficial.
-_actualizado: '2026-11-18'
+_actualizado: '2026-12-15'
 region_en_nacional:
   GBA: 45.196
   Pampeana: 33.8298
@@ -63,7 +63,7 @@ division_en_region:
     Pampeana: 2.8607
     Noreste: 2.82
     Noroeste: 2.5927
-    Cuyo: 2.5293
+    Cuyo: 2.5292
     Patagonia: 3.1882
   09:
     GBA: 7.4595

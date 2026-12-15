@@ -1,6 +1,6 @@
 # Réplica del IPC de INDEC
 
-*Generado automáticamente el 18/11/2026 con datos hasta octubre 2026.*
+*Generado automáticamente el 15/12/2026 con datos hasta noviembre 2026.*
 
 ## Resultado
 
@@ -8,9 +8,9 @@ Con los pesos calibrados, el modelo reproduce **toda la serie oficial desde dic-
 el nacional reconstruido desde las 72 celdas región × división difiere del publicado en
 **0,0000%** como máximo en nivel, y en
 **0** de
-118 meses la variación mensual redondeada daría una décima distinta.
+119 meses la variación mensual redondeada daría una décima distinta.
 
-Control del último mes: variación nacional reconstruida **2,17%** vs publicada **2,2%**.
+Control del último mes: variación nacional reconstruida **1,52%** vs publicada **1,5%**.
 
 Hallazgos sobre cómo agrega INDEC:
 - El IPC de cada región es un Laspeyres de sus 12 divisiones (también de Bienes/Servicios y de Estacional/Núcleo/Regulados).
@@ -24,48 +24,48 @@ Hallazgos sobre cómo agrega INDEC:
 El peso efectivo es el que realmente pondera la variación del mes: el peso base ajustado por cuánto subió cada rubro
 respecto del resto desde dic-2016.
 
-| División | Peso dic-16 % | Peso oct-26 % | Cambio pp |
+| División | Peso dic-16 % | Peso nov-26 % | Cambio pp |
 |---|---|---|---|
-| Alimentos y bebidas no alcohólicas | 26,94 | 28,78 | 1,84 |
-| Transporte | 10,99 | 11,57 | 0,58 |
-| Restaurantes y hoteles | 8,99 | 11,02 | 2,03 |
-| Vivienda, agua, electricidad, gas y otros combustibles | 9,41 | 10,69 | 1,28 |
-| Salud | 8,01 | 9,06 | 1,05 |
-| Prendas de vestir y calzado | 9,89 | 6,57 | -3,32 |
-| Recreación y cultura | 7,25 | 6,56 | -0,70 |
-| Equipamiento y mantenimiento del hogar | 6,36 | 5,06 | -1,30 |
+| Alimentos y bebidas no alcohólicas | 26,94 | 28,72 | 1,79 |
+| Transporte | 10,99 | 11,56 | 0,57 |
+| Restaurantes y hoteles | 8,99 | 10,94 | 1,95 |
+| Vivienda, agua, electricidad, gas y otros combustibles | 9,41 | 10,91 | 1,49 |
+| Salud | 8,01 | 9,02 | 1,00 |
+| Recreación y cultura | 7,25 | 6,63 | -0,63 |
+| Prendas de vestir y calzado | 9,89 | 6,56 | -3,33 |
+| Equipamiento y mantenimiento del hogar | 6,36 | 5,02 | -1,34 |
 | Bienes y servicios varios | 3,52 | 3,42 | -0,10 |
-| Comunicación | 2,82 | 2,64 | -0,18 |
-| Bebidas alcohólicas y tabaco | 3,48 | 2,40 | -1,08 |
-| Educación | 2,32 | 2,23 | -0,08 |
+| Comunicación | 2,82 | 2,63 | -0,18 |
+| Bebidas alcohólicas y tabaco | 3,48 | 2,37 | -1,12 |
+| Educación | 2,32 | 2,21 | -0,10 |
 
 ## Peso de cada región en el índice nacional
 
-| Región | Base calibrada % | Efectivo oct-26 % |
+| Región | Base calibrada % | Efectivo nov-26 % |
 |---|---|---|
-| GBA | 45,20 | 45,23 |
-| Pampeana | 33,83 | 33,69 |
-| Noreste | 4,52 | 4,56 |
-| Noroeste | 6,80 | 6,87 |
-| Cuyo | 5,14 | 5,17 |
-| Patagonia | 4,51 | 4,48 |
+| GBA | 45,20 | 45,14 |
+| Pampeana | 33,83 | 33,82 |
+| Noreste | 4,52 | 4,53 |
+| Noroeste | 6,80 | 6,83 |
+| Cuyo | 5,14 | 5,18 |
+| Patagonia | 4,51 | 4,50 |
 
-## Peso de cada división dentro de su región (oct-26, %)
+## Peso de cada división dentro de su región (nov-26, %)
 
 | División | GBA | Pampeana | Noreste | Noroeste | Cuyo | Patagonia |
 |---|---|---|---|---|---|---|
-| Alimentos y bebidas no alcohólicas | 25,26 | 30,84 | 36,88 | 35,69 | 30,35 | 28,15 |
-| Bebidas alcohólicas y tabaco | 2,28 | 2,63 | 2,49 | 2,03 | 2,33 | 2,48 |
-| Prendas de vestir y calzado | 5,77 | 6,94 | 6,96 | 7,77 | 7,17 | 8,80 |
-| Vivienda, agua, electricidad, gas y otros combustibles | 10,96 | 9,49 | 13,36 | 10,52 | 11,21 | 13,98 |
-| Equipamiento y mantenimiento del hogar | 4,98 | 5,11 | 5,74 | 4,72 | 4,95 | 5,40 |
-| Salud | 9,53 | 9,67 | 6,12 | 7,27 | 8,75 | 5,81 |
-| Transporte | 11,76 | 11,21 | 10,46 | 8,75 | 13,67 | 15,29 |
-| Comunicación | 2,73 | 2,65 | 2,58 | 2,45 | 2,13 | 2,58 |
-| Recreación y cultura | 6,95 | 6,69 | 5,18 | 5,14 | 5,63 | 6,16 |
-| Educación | 3,03 | 1,37 | 1,25 | 2,43 | 1,77 | 1,92 |
-| Restaurantes y hoteles | 13,19 | 10,00 | 5,86 | 10,10 | 8,56 | 6,27 |
-| Bienes y servicios varios | 3,55 | 3,37 | 3,12 | 3,12 | 3,49 | 3,17 |
+| Alimentos y bebidas no alcohólicas | 25,23 | 30,69 | 37,18 | 35,74 | 30,44 | 27,92 |
+| Bebidas alcohólicas y tabaco | 2,25 | 2,59 | 2,48 | 2,01 | 2,28 | 2,42 |
+| Prendas de vestir y calzado | 5,85 | 6,85 | 6,95 | 7,74 | 7,05 | 8,64 |
+| Vivienda, agua, electricidad, gas y otros combustibles | 11,07 | 9,85 | 13,05 | 10,60 | 11,68 | 14,61 |
+| Equipamiento y mantenimiento del hogar | 4,96 | 5,06 | 5,71 | 4,71 | 4,89 | 5,35 |
+| Salud | 9,48 | 9,61 | 6,14 | 7,27 | 8,71 | 5,78 |
+| Transporte | 11,79 | 11,15 | 10,45 | 8,74 | 13,58 | 15,33 |
+| Comunicación | 2,73 | 2,64 | 2,58 | 2,46 | 2,11 | 2,55 |
+| Recreación y cultura | 7,00 | 6,85 | 5,19 | 5,18 | 5,61 | 6,10 |
+| Educación | 3,01 | 1,36 | 1,25 | 2,41 | 1,76 | 1,89 |
+| Restaurantes y hoteles | 13,06 | 9,98 | 5,87 | 10,02 | 8,41 | 6,26 |
+| Bienes y servicios varios | 3,56 | 3,37 | 3,14 | 3,13 | 3,47 | 3,14 |
 
 ## Precisión de cada réplica
 

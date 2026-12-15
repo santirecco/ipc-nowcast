@@ -335,6 +335,15 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   últimos meses), varios enero (mixto) y, en educación, usar solo las reglas estacionales en marzo (mejor en la
   historia larga, peor en 16m porque mar-25 fue excepcional). El salto de marzo en sí sigue siendo el mayor error de
   educación (mar-25: 16-32% contra 7-12% proyectado): lo resolvería un calendario de cuotas por provincia.
+- **Revisión de nov-26 (15-dic-2026).** INDEC 1,52%; fin de mes 1,44 (−0,09); último publicado 1,43. Lo que más
+  falló fue electricidad y gas (04.5): Cuyo 10,7%, Patagonia 8,4%, Pampeana 7,5% contra 2,3% de tarifas cargadas. La
+  causa es la reforma de Zona Fría (Ley 27.828, Decreto 1266/2026 y Res. SE 299/2026, desde fines de octubre): las
+  localidades sumadas en 2021 perdieron el descuento automático del 30% y en la Patagonia la bonificación pasó a
+  aplicarse solo sobre el precio del gas. No estaba en el calendario semanal. Probado y descartado: (1) la brecha de
+  subsidios al gas repartida en dos meses por la facturación bimestral (vivienda, regiones con gas, 16m 1,20 -> 1,27);
+  (2) el tamaño de la regla de subsidios estimado con los meses anteriores en vez de fijo (exceso del 04.5 1,93 -> 2,04:
+  las bajas pasan mucho menos que las subas). Arreglo: un ítem sobre un "resto" sin señal (01.1.resto en dic-26)
+  hacía fallar el pronóstico; ahora su base es la proyección del componente.
 - **Adoptado el 3-dic-2026: regla de Semana Santa para turismo (09.resto).** El "resto" de recreación es casi todo
   paquetes turísticos, y marzo y abril dependen de la fecha de Pascua: con Pascua tardía (después del 9 de abril:
   2017, 2019, 2022, 2025) marzo cae ~8 pp contra el IPC; con Pascua temprana marzo se sostiene y cae abril. Ajuste

@@ -7,170 +7,170 @@
     coef:
     - 0.716
     - 0.0
-    error_proyeccion: 2.174
-    error_con_fuente: 1.488
-    meses: 34
+    error_proyeccion: 2.12
+    error_con_fuente: 1.459
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.261
-    - 0.382
-    - 0.148
-    error_proyeccion: 0.7
-    error_con_fuente: 0.487
-    meses: 17
+    - 0.271
+    - 0.364
+    - 0.141
+    error_proyeccion: 0.677
+    error_con_fuente: 0.482
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.524
-    error_proyeccion: 0.7
-    error_con_fuente: 0.532
-    meses: 17
+    - 0.523
+    error_proyeccion: 0.677
+    error_con_fuente: 0.518
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
     - 0.545
-    - 0.028
+    - 0.029
     - 0.0
-    error_proyeccion: 0.7
-    error_con_fuente: 0.533
-    meses: 17
+    error_proyeccion: 0.677
+    error_con_fuente: 0.518
+    meses: 18
   01.1.2:
   - fuentes:
     - sepa_carne
     - hacr
     coef:
     - 0.0
-    - 0.32
-    - 0.235
+    - 0.321
+    - 0.237
     error_proyeccion: 1.9
-    error_con_fuente: 1.222
-    meses: 18
+    error_con_fuente: 1.191
+    meses: 19
   - fuentes:
     - sepa_carne
     - hacr
     - arrm
     coef:
-    - 0.075
-    - 0.198
-    - 0.135
-    - 0.552
+    - 0.096
+    - 0.196
+    - 0.139
+    - 0.555
     - 0.0
     error_proyeccion: 1.9
-    error_con_fuente: 1.152
-    meses: 18
+    error_con_fuente: 1.131
+    meses: 19
   - fuentes:
     - hacr
     coef:
     - 0.474
     - 0.291
-    error_proyeccion: 2.938
-    error_con_fuente: 1.683
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 1.644
+    meses: 35
   - fuentes:
     - sepa_carne
     - maya
     - arrm
     coef:
-    - 0.325
-    - 0.64
+    - 0.357
+    - 0.686
     - 0.0
-    - 0.147
+    - 0.129
     - 0.0
-    - 0.119
-    - 0.101
+    - 0.118
+    - 0.106
     error_proyeccion: 1.9
-    error_con_fuente: 1.284
-    meses: 18
+    error_con_fuente: 1.28
+    meses: 19
   - fuentes:
     - arrm
     coef:
-    - 0.898
+    - 0.899
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.703
-    meses: 34
-  - fuentes:
-    - sepa_carne
-    - maya
-    coef:
-    - 0.33
-    - 0.315
-    - 0.0
-    - 0.237
-    - 0.077
-    error_proyeccion: 1.9
-    error_con_fuente: 1.605
-    meses: 18
+    error_proyeccion: 2.908
+    error_con_fuente: 2.664
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.411
+    - 0.413
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.643
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.599
+    meses: 35
+  - fuentes:
+    - sepa_carne
+    - maya
+    coef:
+    - 0.379
+    - 0.305
+    - 0.0
+    - 0.249
+    - 0.085
+    error_proyeccion: 1.9
+    error_con_fuente: 1.622
+    meses: 19
   - fuentes:
     - sepa
     - propio
     coef:
     - 0.0
-    - 0.357
-    - 0.048
-    error_proyeccion: 1.925
-    error_con_fuente: 1.708
-    meses: 17
+    - 0.365
+    - 0.066
+    error_proyeccion: 1.923
+    error_con_fuente: 1.675
+    meses: 18
   - fuentes:
     - arr
     coef:
-    - 2.154
+    - 2.232
     - 0.0
-    error_proyeccion: 1.815
-    error_con_fuente: 1.772
-    meses: 14
+    error_proyeccion: 1.821
+    error_con_fuente: 1.758
+    meses: 15
   - fuentes:
     - sepa
     - may
     coef:
     - 0.0
-    - 0.169
-    - 0.225
-    error_proyeccion: 1.925
-    error_con_fuente: 1.871
-    meses: 17
+    - 0.162
+    - 0.232
+    error_proyeccion: 1.923
+    error_con_fuente: 1.872
+    meses: 18
   - fuentes:
     - maya
     - arrm
     coef:
-    - 0.211
+    - 0.216
     - 0.0
-    - 0.436
-    - 0.107
-    - 0.126
-    - 0.469
-    error_proyeccion: 2.938
-    error_con_fuente: 2.518
-    meses: 34
+    - 0.435
+    - 0.106
+    - 0.125
+    - 0.472
+    error_proyeccion: 2.908
+    error_con_fuente: 2.497
+    meses: 35
   - fuentes:
     - maya
     coef:
-    - 0.472
-    - 0.129
+    - 0.471
+    - 0.128
     - 0.171
-    - 0.449
-    error_proyeccion: 2.938
-    error_con_fuente: 2.553
-    meses: 34
+    - 0.452
+    error_proyeccion: 2.908
+    error_con_fuente: 2.538
+    meses: 35
   - fuentes:
     - may
     coef:
-    - 0.391
+    - 0.39
     - 0.231
-    error_proyeccion: 2.938
-    error_con_fuente: 2.463
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.455
+    meses: 35
   - fuentes:
     - may
     - may2
@@ -178,537 +178,571 @@
     - 0.393
     - 0.233
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.469
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.461
+    meses: 35
   01.1.4:
   - fuentes:
     - sepa
     coef:
-    - 0.562
-    error_proyeccion: 1.158
-    error_con_fuente: 0.681
-    meses: 17
+    - 0.577
+    error_proyeccion: 1.186
+    error_con_fuente: 0.694
+    meses: 18
+  - fuentes:
+    - sepa
+    - propio
+    coef:
+    - 0.414
+    - 0.253
+    - 0.004
+    error_proyeccion: 1.186
+    error_con_fuente: 0.696
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.562
+    - 0.577
     - 0.0
     - 0.0
-    error_proyeccion: 1.158
-    error_con_fuente: 0.684
-    meses: 17
-  - fuentes:
-    - sepa
-    - propio
-    coef:
-    - 0.406
-    - 0.24
-    - 0.008
-    error_proyeccion: 1.158
-    error_con_fuente: 0.685
-    meses: 17
+    error_proyeccion: 1.186
+    error_con_fuente: 0.697
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.583
+    - 0.585
     - 0.0
-    error_proyeccion: 1.956
-    error_con_fuente: 1.515
-    meses: 34
+    error_proyeccion: 1.947
+    error_con_fuente: 1.502
+    meses: 35
   01.1.5:
   - fuentes:
     - propio
     coef:
-    - 0.497
+    - 0.496
     - 0.0
-    error_proyeccion: 2.605
-    error_con_fuente: 2.101
-    meses: 34
+    error_proyeccion: 2.55
+    error_con_fuente: 2.064
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.055
-    - 0.202
-    - 0.339
-    error_proyeccion: 1.019
-    error_con_fuente: 0.985
-    meses: 17
+    - 0.058
+    - 0.181
+    - 0.358
+    error_proyeccion: 0.999
+    error_con_fuente: 0.966
+    meses: 18
   01.1.6:
   - fuentes:
     - sepaf
     - arrm
     coef:
-    - 0.535
-    - 0.145
+    - 0.573
+    - 0.14
     - 0.0
-    error_proyeccion: 2.848
-    error_con_fuente: 2.512
-    meses: 14
+    error_proyeccion: 2.995
+    error_con_fuente: 2.592
+    meses: 15
   - fuentes:
-    - may
-    - arrm
+    - sepa
+    - propio
     coef:
+    - 0.334
+    - 0.188
     - 0.0
-    - 0.0
-    - 0.227
-    - 0.0
-    error_proyeccion: 3.572
-    error_con_fuente: 3.241
-    meses: 6
-  - fuentes:
-    - arrm
-    coef:
-    - 0.135
-    - 0.0
-    error_proyeccion: 2.658
-    error_con_fuente: 2.529
-    meses: 19
-  - fuentes:
-    - sepaf
-    coef:
-    - 0.513
-    error_proyeccion: 2.818
-    error_con_fuente: 2.543
+    error_proyeccion: 2.938
+    error_con_fuente: 2.799
     meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.48
+    - 0.484
     - 0.0
-    error_proyeccion: 3.521
-    error_con_fuente: 3.389
-    meses: 34
+    error_proyeccion: 3.565
+    error_con_fuente: 3.346
+    meses: 35
+  - fuentes:
+    - sepa
+    coef:
+    - 0.413
+    error_proyeccion: 2.938
+    error_con_fuente: 2.898
+    meses: 18
+  - fuentes:
+    - sepaf
+    coef:
+    - 0.536
+    error_proyeccion: 2.936
+    error_con_fuente: 2.583
+    meses: 19
+  - fuentes:
+    - may
+    - arrm
+    coef:
+    - 0.017
+    - 0.0
+    - 0.193
+    - 0.0
+    error_proyeccion: 3.784
+    error_con_fuente: 3.606
+    meses: 7
+  - fuentes:
+    - arrm
+    coef:
+    - 0.127
+    - 0.0
+    error_proyeccion: 2.778
+    error_con_fuente: 2.678
+    meses: 20
   - fuentes:
     - may
     coef:
-    - 0.216
+    - 0.217
     - 0.0
-    error_proyeccion: 3.572
-    error_con_fuente: 3.356
-    meses: 6
+    error_proyeccion: 3.784
+    error_con_fuente: 3.596
+    meses: 7
   01.1.7:
   - fuentes:
     - arrm
     coef:
-    - 0.253
+    - 0.249
     - 0.0
-    error_proyeccion: 6.453
-    error_con_fuente: 5.328
-    meses: 21
+    error_proyeccion: 6.389
+    error_con_fuente: 5.356
+    meses: 22
   - fuentes:
     - may
     - arrm
     coef:
-    - 0.217
+    - 0.261
     - 0.0
-    - 0.225
+    - 0.188
     - 0.0
-    error_proyeccion: 5.693
-    error_con_fuente: 3.923
-    meses: 6
-  - fuentes:
-    - propio
-    coef:
-    - 0.213
-    - 0.0
-    error_proyeccion: 6.843
-    error_con_fuente: 6.513
-    meses: 34
+    error_proyeccion: 5.599
+    error_con_fuente: 4.028
+    meses: 7
   - fuentes:
     - may
     coef:
-    - 0.403
+    - 0.404
     - 0.06
-    error_proyeccion: 5.693
-    error_con_fuente: 4.14
-    meses: 6
+    error_proyeccion: 5.599
+    error_con_fuente: 4.078
+    meses: 7
+  - fuentes:
+    - propio
+    coef:
+    - 0.198
+    - 0.0
+    error_proyeccion: 6.792
+    error_con_fuente: 6.541
+    meses: 35
   - fuentes:
     - sepaf
     coef:
-    - 0.963
-    error_proyeccion: 6.827
-    error_con_fuente: 5.482
-    meses: 18
+    - 0.943
+    error_proyeccion: 6.733
+    error_con_fuente: 5.541
+    meses: 19
   - fuentes:
     - sepa
     coef:
-    - 0.497
-    error_proyeccion: 6.733
-    error_con_fuente: 6.561
-    meses: 17
+    - 0.443
+    error_proyeccion: 6.639
+    error_con_fuente: 6.569
+    meses: 18
   01.1.8:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.292
+    - 0.312
     - 0.0
-    - 0.258
-    error_proyeccion: 0.777
-    error_con_fuente: 0.719
-    meses: 17
+    - 0.239
+    error_proyeccion: 0.792
+    error_con_fuente: 0.728
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.309
-    error_proyeccion: 0.777
-    error_con_fuente: 0.727
-    meses: 17
+    - 0.327
+    error_proyeccion: 0.792
+    error_con_fuente: 0.734
+    meses: 18
   - fuentes:
     - arr
     coef:
-    - 0.673
+    - 0.683
     - 0.0
-    error_proyeccion: 0.748
-    error_con_fuente: 0.704
-    meses: 14
+    error_proyeccion: 0.767
+    error_con_fuente: 0.725
+    meses: 15
   - fuentes:
     - propio
     coef:
     - 0.685
     - 0.292
-    error_proyeccion: 2.308
-    error_con_fuente: 1.796
-    meses: 34
+    error_proyeccion: 2.272
+    error_con_fuente: 1.777
+    meses: 35
   01.2.1:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.557
-    - 0.0
-    - 0.192
-    error_proyeccion: 1.032
-    error_con_fuente: 0.804
-    meses: 17
+    - 0.558
+    - 0.031
+    - 0.164
+    error_proyeccion: 1.012
+    error_con_fuente: 0.79
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.675
-    error_proyeccion: 1.032
-    error_con_fuente: 0.809
-    meses: 17
+    - 0.679
+    error_proyeccion: 1.012
+    error_con_fuente: 0.794
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.678
+    - 0.685
     - 0.0
-    - 0.004
-    error_proyeccion: 1.032
-    error_con_fuente: 0.867
-    meses: 17
+    - 0.006
+    error_proyeccion: 1.012
+    error_con_fuente: 0.849
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.649
+    - 0.647
     - 0.0
-    error_proyeccion: 2.839
-    error_con_fuente: 2.063
-    meses: 34
+    error_proyeccion: 2.777
+    error_con_fuente: 2.03
+    meses: 35
   01.2.2:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.273
-    - 0.335
-    - 0.05
-    error_proyeccion: 0.772
-    error_con_fuente: 0.695
-    meses: 17
+    - 0.267
+    - 0.321
+    - 0.086
+    error_proyeccion: 0.775
+    error_con_fuente: 0.684
+    meses: 18
   - fuentes:
     - propio
     coef:
     - 0.608
     - 0.0
-    error_proyeccion: 2.188
-    error_con_fuente: 1.834
-    meses: 34
+    error_proyeccion: 2.149
+    error_con_fuente: 1.798
+    meses: 35
+  - fuentes:
+    - sepa
+    - fx
+    coef:
+    - 0.482
+    - 0.03
+    - 0.025
+    error_proyeccion: 0.775
+    error_con_fuente: 0.746
+    meses: 18
+  - fuentes:
+    - sepa
+    coef:
+    - 0.43
+    error_proyeccion: 0.775
+    error_con_fuente: 0.751
+    meses: 18
   '02.1':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.402
-    - 0.15
-    - 0.131
-    error_proyeccion: 0.885
-    error_con_fuente: 0.627
-    meses: 17
+    - 0.403
+    - 0.147
+    - 0.122
+    error_proyeccion: 0.861
+    error_con_fuente: 0.614
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.529
-    error_proyeccion: 0.885
-    error_con_fuente: 0.645
-    meses: 17
+    - 0.527
+    error_proyeccion: 0.861
+    error_con_fuente: 0.63
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.796
+    - 0.795
     - 0.0
-    error_proyeccion: 2.104
-    error_con_fuente: 1.588
-    meses: 34
+    error_proyeccion: 2.057
+    error_con_fuente: 1.562
+    meses: 35
   '02.2':
   - fuentes:
     - cal
     coef:
     - 0.871
-    error_proyeccion: 1.666
-    error_con_fuente: 0.692
-    meses: 24
+    error_proyeccion: 1.625
+    error_con_fuente: 0.667
+    meses: 25
   - fuentes:
     - cal
     - propio
     coef:
-    - 0.817
+    - 0.819
     - 0.0
-    - 0.208
-    error_proyeccion: 1.666
-    error_con_fuente: 0.715
-    meses: 24
+    - 0.203
+    error_proyeccion: 1.625
+    error_con_fuente: 0.699
+    meses: 25
   - fuentes:
     - ipc
     coef:
-    - 0.51
-    - 0.216
-    error_proyeccion: 2.184
-    error_con_fuente: 1.824
-    meses: 34
+    - 0.507
+    - 0.21
+    error_proyeccion: 2.14
+    error_con_fuente: 1.821
+    meses: 35
   '03.1':
   - fuentes:
     - propio
     coef:
-    - 0.453
+    - 0.454
     - 0.0
-    error_proyeccion: 2.22
-    error_con_fuente: 1.898
-    meses: 34
+    error_proyeccion: 2.185
+    error_con_fuente: 1.866
+    meses: 35
   '03.2':
   - fuentes:
     - propio
     coef:
     - 0.358
-    - 0.145
-    error_proyeccion: 2.394
-    error_con_fuente: 2.06
-    meses: 34
+    - 0.144
+    error_proyeccion: 2.336
+    error_con_fuente: 2.016
+    meses: 35
   - fuentes:
     - ipc
     coef:
-    - 0.79
+    - 0.788
     - 0.0
-    error_proyeccion: 2.394
-    error_con_fuente: 2.306
-    meses: 34
+    error_proyeccion: 2.336
+    error_con_fuente: 2.267
+    meses: 35
   04.1.1:
   - fuentes:
     - sal
     coef:
-    - 0.527
-    error_proyeccion: 2.625
-    error_con_fuente: 2.21
-    meses: 34
+    - 0.528
+    error_proyeccion: 2.585
+    error_con_fuente: 2.169
+    meses: 35
   - fuentes:
     - ipcl
     - sal
     coef:
-    - 0.492
-    - 0.034
-    error_proyeccion: 2.625
-    error_con_fuente: 2.222
-    meses: 34
+    - 0.493
+    - 0.035
+    error_proyeccion: 2.585
+    error_con_fuente: 2.18
+    meses: 35
   - fuentes:
     - icl
     - ipc
     coef:
     - 0.217
-    - 0.18
-    - 0.214
+    - 0.181
+    - 0.213
     - 0.0
-    error_proyeccion: 2.625
-    error_con_fuente: 2.293
-    meses: 34
+    error_proyeccion: 2.585
+    error_con_fuente: 2.246
+    meses: 35
   - fuentes:
     - ipc
     coef:
     - 0.188
-    - 0.099
-    error_proyeccion: 2.625
-    error_con_fuente: 2.314
-    meses: 34
+    - 0.101
+    error_proyeccion: 2.585
+    error_con_fuente: 2.274
+    meses: 35
   - fuentes:
     - icl
     coef:
     - 0.171
-    - 0.379
-    error_proyeccion: 2.625
-    error_con_fuente: 2.373
-    meses: 34
+    - 0.381
+    error_proyeccion: 2.585
+    error_con_fuente: 2.323
+    meses: 35
   - fuentes:
     - ipcl
     coef:
-    - 0.294
-    error_proyeccion: 2.625
-    error_con_fuente: 2.383
-    meses: 34
+    - 0.295
+    error_proyeccion: 2.585
+    error_con_fuente: 2.34
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.578
-    error_proyeccion: 2.625
-    error_con_fuente: 2.532
-    meses: 34
+    - 0.577
+    error_proyeccion: 2.585
+    error_con_fuente: 2.494
+    meses: 35
   '05':
   - fuentes:
     - propio
     coef:
     - 0.611
     - 0.0
-    error_proyeccion: 2.133
-    error_con_fuente: 1.626
-    meses: 34
+    error_proyeccion: 2.1
+    error_con_fuente: 1.61
+    meses: 35
   '05.6':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.185
+    - 0.192
     - 0.0
-    - 0.484
-    error_proyeccion: 0.78
-    error_con_fuente: 0.728
-    meses: 17
+    - 0.611
+    error_proyeccion: 0.888
+    error_con_fuente: 0.802
+    meses: 18
   - fuentes:
     - ipc
     coef:
-    - 1.307
+    - 1.311
     - 0.0
-    error_proyeccion: 2.182
-    error_con_fuente: 1.544
-    meses: 34
+    error_proyeccion: 2.197
+    error_con_fuente: 1.526
+    meses: 35
   '06.1':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.38
-    - 0.3
+    - 0.369
+    - 0.315
     - 0.215
-    error_proyeccion: 0.892
-    error_con_fuente: 0.473
-    meses: 17
+    error_proyeccion: 0.876
+    error_con_fuente: 0.475
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.66
-    error_proyeccion: 0.892
-    error_con_fuente: 0.525
-    meses: 17
+    - 0.657
+    error_proyeccion: 0.876
+    error_con_fuente: 0.532
+    meses: 18
   - fuentes:
     - propio
     coef:
     - 0.415
     - 0.0
-    error_proyeccion: 2.047
-    error_con_fuente: 1.794
-    meses: 34
+    error_proyeccion: 2.005
+    error_con_fuente: 1.756
+    meses: 35
   - fuentes:
     - ipc
     coef:
     - 0.689
     - 0.0
-    error_proyeccion: 2.047
-    error_con_fuente: 1.632
-    meses: 34
+    error_proyeccion: 2.005
+    error_con_fuente: 1.598
+    meses: 35
   '04.5':
   - fuentes:
     - ipc
     coef:
     - 0.0
-    - 1.088
-    error_proyeccion: 6.582
-    error_con_fuente: 4.81
-    meses: 34
+    - 1.087
+    error_proyeccion: 6.537
+    error_con_fuente: 4.806
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.816
-    error_proyeccion: 6.582
-    error_con_fuente: 5.149
-    meses: 34
+    - 0.817
+    error_proyeccion: 6.537
+    error_con_fuente: 5.122
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.407
-    error_proyeccion: 6.582
-    error_con_fuente: 6.451
-    meses: 34
+    - 0.411
+    error_proyeccion: 6.537
+    error_con_fuente: 6.386
+    meses: 35
   '07.1':
   - fuentes:
     - autos
     coef:
     - 0.646
-    - 0.296
-    error_proyeccion: 1.625
-    error_con_fuente: 0.822
-    meses: 17
+    - 0.298
+    error_proyeccion: 1.574
+    error_con_fuente: 0.806
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.298
-    - 0.203
-    error_proyeccion: 2.842
-    error_con_fuente: 2.601
-    meses: 34
+    - 0.297
+    - 0.204
+    error_proyeccion: 2.781
+    error_con_fuente: 2.55
+    meses: 35
   '07.3':
   - fuentes:
     - cal
     - propio
     coef:
-    - 0.702
+    - 0.707
     - 0.0
-    - 0.322
-    error_proyeccion: 2.07
-    error_con_fuente: 1.782
-    meses: 24
+    - 0.325
+    error_proyeccion: 2.056
+    error_con_fuente: 1.745
+    meses: 25
   - fuentes:
     - cal
     coef:
-    - 0.799
-    error_proyeccion: 2.07
-    error_con_fuente: 1.96
-    meses: 24
+    - 0.807
+    error_proyeccion: 2.056
+    error_con_fuente: 1.934
+    meses: 25
   - fuentes:
     - ipc
     coef:
     - 0.0
-    - 1.347
-    error_proyeccion: 4.803
-    error_con_fuente: 4.671
-    meses: 34
+    - 1.342
+    error_proyeccion: 4.711
+    error_con_fuente: 4.591
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.652
-    error_proyeccion: 4.803
-    error_con_fuente: 4.705
-    meses: 34
+    - 0.65
+    error_proyeccion: 4.711
+    error_con_fuente: 4.612
+    meses: 35
   07.2.2:
   - fuentes:
     - nafta
     coef:
     - 0.416
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   - fuentes:
     - nafta
     - fx
@@ -716,235 +750,235 @@
     - 0.416
     - 0.0
     - 0.0
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   - fuentes:
     - naftal
     coef:
     - 0.416
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   '08.3':
   - fuentes:
     - ipc
     coef:
     - 0.426
     - 0.579
-    error_proyeccion: 2.615
-    error_con_fuente: 1.362
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 1.331
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.498
-    error_proyeccion: 2.615
-    error_con_fuente: 1.832
-    meses: 34
+    - 0.497
+    error_proyeccion: 2.554
+    error_con_fuente: 1.804
+    meses: 35
   - fuentes:
     - fx
     coef:
     - 0.017
     - 0.157
-    error_proyeccion: 2.615
-    error_con_fuente: 2.097
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.049
+    meses: 35
   - fuentes:
     - ipcl
     coef:
     - 0.79
-    error_proyeccion: 2.615
-    error_con_fuente: 2.147
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.089
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.095
     - 0.324
-    error_proyeccion: 2.615
-    error_con_fuente: 2.269
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.211
+    meses: 35
   '09.4':
   - fuentes:
     - ipc
     coef:
     - 0.601
     - 0.394
-    error_proyeccion: 2.868
-    error_con_fuente: 2.363
-    meses: 34
+    error_proyeccion: 2.824
+    error_con_fuente: 2.329
+    meses: 35
   - fuentes:
     - ipcl
     coef:
-    - 0.602
-    error_proyeccion: 2.868
-    error_con_fuente: 2.701
-    meses: 34
+    - 0.601
+    error_proyeccion: 2.824
+    error_con_fuente: 2.659
+    meses: 35
   - fuentes:
     - sal
     coef:
     - 0.433
-    error_proyeccion: 2.868
-    error_con_fuente: 2.713
-    meses: 34
+    error_proyeccion: 2.824
+    error_con_fuente: 2.669
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.314
-    error_proyeccion: 2.868
-    error_con_fuente: 2.742
-    meses: 34
+    - 0.309
+    error_proyeccion: 2.824
+    error_con_fuente: 2.702
+    meses: 35
   '09.5':
   - fuentes:
     - ipc
     coef:
-    - 0.78
+    - 0.779
     - 0.0
-    error_proyeccion: 1.983
-    error_con_fuente: 1.636
-    meses: 34
+    error_proyeccion: 1.96
+    error_con_fuente: 1.619
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.364
-    - 0.24
-    error_proyeccion: 1.983
-    error_con_fuente: 1.811
-    meses: 34
+    - 0.363
+    - 0.236
+    error_proyeccion: 1.96
+    error_con_fuente: 1.798
+    meses: 35
   '11.1':
   - fuentes:
     - alim1
     coef:
     - 0.433
-    error_proyeccion: 1.922
-    error_con_fuente: 1.484
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.457
+    meses: 35
   - fuentes:
     - alim1
     - sal
     coef:
-    - 0.308
+    - 0.307
     - 0.471
-    error_proyeccion: 1.922
-    error_con_fuente: 1.442
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.42
+    meses: 35
   - fuentes:
     - ipc
     coef:
-    - 0.591
+    - 0.59
     - 0.0
-    error_proyeccion: 1.922
-    error_con_fuente: 1.491
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.466
+    meses: 35
   - fuentes:
     - alim
     coef:
-    - 0.331
-    - 0.006
-    error_proyeccion: 1.037
-    error_con_fuente: 0.875
-    meses: 17
+    - 0.326
+    - 0.011
+    error_proyeccion: 1.008
+    error_con_fuente: 0.853
+    meses: 18
   - fuentes:
     - ipc
     - sal
     coef:
-    - 0.263
-    - 0.621
+    - 0.262
+    - 0.62
     - 0.0
-    error_proyeccion: 1.922
-    error_con_fuente: 1.504
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.483
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.548
-    - 0.074
-    error_proyeccion: 1.922
-    error_con_fuente: 1.622
-    meses: 34
+    - 0.547
+    - 0.075
+    error_proyeccion: 1.882
+    error_con_fuente: 1.595
+    meses: 35
   '12.1':
   - fuentes:
     - ipc
     coef:
-    - 1.671
+    - 1.668
     - 0.0
-    error_proyeccion: 2.55
-    error_con_fuente: 1.886
-    meses: 34
+    error_proyeccion: 2.496
+    error_con_fuente: 1.866
+    meses: 35
   09.resto:
   - fuentes:
     - fx
     coef:
-    - 0.415
+    - 0.419
     - 0.0
-    error_proyeccion: 8.801
-    error_con_fuente: 8.664
-    meses: 34
+    error_proyeccion: 8.703
+    error_con_fuente: 8.558
+    meses: 35
   12.resto:
   - fuentes:
     - ipc
     coef:
-    - 0.862
+    - 0.863
     - 0.0
-    error_proyeccion: 2.776
-    error_con_fuente: 2.034
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.016
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.257
+    - 0.259
     - 0.0
-    error_proyeccion: 2.776
-    error_con_fuente: 2.657
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.637
+    meses: 35
   - fuentes:
     - sal
     coef:
-    - 0.387
-    error_proyeccion: 2.776
-    error_con_fuente: 2.694
-    meses: 34
+    - 0.39
+    error_proyeccion: 2.76
+    error_con_fuente: 2.669
+    meses: 35
   - fuentes:
     - fx
     coef:
-    - 0.102
+    - 0.103
     - 0.113
-    error_proyeccion: 2.776
-    error_con_fuente: 2.697
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.677
+    meses: 35
   06.4.1:
   - fuentes:
     - ipc
     coef:
     - 0.838
     - 0.205
-    error_proyeccion: 3.079
-    error_con_fuente: 2.148
-    meses: 34
-  - fuentes:
-    - ipcl
-    coef:
-    - 0.716
-    error_proyeccion: 3.079
-    error_con_fuente: 2.504
-    meses: 34
+    error_proyeccion: 3.056
+    error_con_fuente: 2.096
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.495
-    error_proyeccion: 3.079
-    error_con_fuente: 2.513
-    meses: 34
+    - 0.496
+    error_proyeccion: 3.056
+    error_con_fuente: 2.455
+    meses: 35
+  - fuentes:
+    - ipcl
+    coef:
+    - 0.719
+    error_proyeccion: 3.056
+    error_con_fuente: 2.456
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.137
-    - 0.078
-    error_proyeccion: 3.079
-    error_con_fuente: 3.017
-    meses: 34
+    - 0.138
+    - 0.084
+    error_proyeccion: 3.056
+    error_con_fuente: 2.982
+    meses: 35
 '22':
   01.1.1:
   - fuentes:
@@ -952,170 +986,170 @@
     coef:
     - 0.716
     - 0.0
-    error_proyeccion: 2.174
-    error_con_fuente: 1.488
-    meses: 34
+    error_proyeccion: 2.12
+    error_con_fuente: 1.459
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.294
-    - 0.372
-    - 0.123
-    error_proyeccion: 0.7
-    error_con_fuente: 0.483
-    meses: 17
+    - 0.305
+    - 0.354
+    - 0.115
+    error_proyeccion: 0.677
+    error_con_fuente: 0.477
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
     - 0.565
-    - 0.011
+    - 0.012
     - 0.0
-    error_proyeccion: 0.7
-    error_con_fuente: 0.508
-    meses: 17
+    error_proyeccion: 0.677
+    error_con_fuente: 0.493
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.558
-    error_proyeccion: 0.7
-    error_con_fuente: 0.508
-    meses: 17
+    - 0.556
+    error_proyeccion: 0.677
+    error_con_fuente: 0.494
+    meses: 18
   01.1.2:
   - fuentes:
     - sepa_carne
     - hacr
     - arrm
     coef:
-    - 0.155
-    - 0.178
-    - 0.134
-    - 0.574
+    - 0.175
+    - 0.176
+    - 0.139
+    - 0.575
     - 0.0
     error_proyeccion: 1.9
-    error_con_fuente: 1.137
-    meses: 18
+    error_con_fuente: 1.113
+    meses: 19
   - fuentes:
     - sepa_carne
     - hacr
     coef:
     - 0.0
-    - 0.32
-    - 0.235
+    - 0.321
+    - 0.237
     error_proyeccion: 1.9
-    error_con_fuente: 1.222
-    meses: 18
+    error_con_fuente: 1.191
+    meses: 19
   - fuentes:
     - hacr
     coef:
     - 0.474
     - 0.291
-    error_proyeccion: 2.938
-    error_con_fuente: 1.683
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 1.644
+    meses: 35
   - fuentes:
     - sepa_carne
     - maya
     - arrm
     coef:
-    - 0.371
-    - 0.646
+    - 0.405
+    - 0.688
     - 0.0
-    - 0.125
+    - 0.107
     - 0.0
-    - 0.115
-    - 0.099
+    - 0.114
+    - 0.103
     error_proyeccion: 1.9
-    error_con_fuente: 1.265
-    meses: 18
+    error_con_fuente: 1.258
+    meses: 19
   - fuentes:
     - arrm
     coef:
-    - 0.898
+    - 0.899
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.703
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.664
+    meses: 35
   - fuentes:
     - sepa_carne
     - maya
     coef:
-    - 0.368
-    - 0.295
+    - 0.42
+    - 0.283
     - 0.0
-    - 0.233
-    - 0.077
+    - 0.244
+    - 0.084
     error_proyeccion: 1.9
-    error_con_fuente: 1.585
-    meses: 18
+    error_con_fuente: 1.599
+    meses: 19
   - fuentes:
     - propio
     coef:
-    - 0.411
+    - 0.413
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.643
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.599
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
     - 0.0
-    - 0.357
-    - 0.048
-    error_proyeccion: 1.925
-    error_con_fuente: 1.708
-    meses: 17
+    - 0.365
+    - 0.066
+    error_proyeccion: 1.923
+    error_con_fuente: 1.675
+    meses: 18
   - fuentes:
     - arr
     coef:
-    - 2.154
+    - 2.232
     - 0.0
-    error_proyeccion: 1.815
-    error_con_fuente: 1.772
-    meses: 14
+    error_proyeccion: 1.821
+    error_con_fuente: 1.758
+    meses: 15
   - fuentes:
     - sepa
     - may
     coef:
-    - 0.0
-    - 0.169
-    - 0.225
-    error_proyeccion: 1.925
-    error_con_fuente: 1.853
-    meses: 17
+    - 0.004
+    - 0.162
+    - 0.233
+    error_proyeccion: 1.923
+    error_con_fuente: 1.855
+    meses: 18
   - fuentes:
     - maya
     - arrm
     coef:
-    - 0.211
+    - 0.216
     - 0.0
-    - 0.436
-    - 0.107
-    - 0.126
-    - 0.469
-    error_proyeccion: 2.938
-    error_con_fuente: 2.518
-    meses: 34
+    - 0.435
+    - 0.106
+    - 0.125
+    - 0.472
+    error_proyeccion: 2.908
+    error_con_fuente: 2.497
+    meses: 35
   - fuentes:
     - maya
     coef:
-    - 0.472
-    - 0.129
+    - 0.471
+    - 0.128
     - 0.171
-    - 0.449
-    error_proyeccion: 2.938
-    error_con_fuente: 2.553
-    meses: 34
+    - 0.452
+    error_proyeccion: 2.908
+    error_con_fuente: 2.538
+    meses: 35
   - fuentes:
     - may
     coef:
-    - 0.391
+    - 0.39
     - 0.231
-    error_proyeccion: 2.938
-    error_con_fuente: 2.463
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.455
+    meses: 35
   - fuentes:
     - may
     - may2
@@ -1123,564 +1157,581 @@
     - 0.393
     - 0.233
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.469
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.461
+    meses: 35
   01.1.4:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.405
-    - 0.258
-    - 0.005
-    error_proyeccion: 1.158
-    error_con_fuente: 0.692
-    meses: 17
+    - 0.421
+    - 0.262
+    - 0.0
+    error_proyeccion: 1.186
+    error_con_fuente: 0.697
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.576
-    error_proyeccion: 1.158
-    error_con_fuente: 0.701
-    meses: 17
+    - 0.592
+    error_proyeccion: 1.186
+    error_con_fuente: 0.706
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.576
+    - 0.592
     - 0.0
     - 0.0
-    error_proyeccion: 1.158
-    error_con_fuente: 0.702
-    meses: 17
+    error_proyeccion: 1.186
+    error_con_fuente: 0.707
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.583
+    - 0.585
     - 0.0
-    error_proyeccion: 1.956
-    error_con_fuente: 1.515
-    meses: 34
+    error_proyeccion: 1.947
+    error_con_fuente: 1.502
+    meses: 35
   01.1.5:
   - fuentes:
     - propio
     coef:
-    - 0.497
+    - 0.496
     - 0.0
-    error_proyeccion: 2.605
-    error_con_fuente: 2.101
-    meses: 34
+    error_proyeccion: 2.55
+    error_con_fuente: 2.064
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.102
-    - 0.194
-    - 0.333
-    error_proyeccion: 1.019
-    error_con_fuente: 0.98
-    meses: 17
+    - 0.106
+    - 0.173
+    - 0.351
+    error_proyeccion: 0.999
+    error_con_fuente: 0.961
+    meses: 18
   01.1.6:
   - fuentes:
     - sepaf
     - arrm
     coef:
-    - 0.536
-    - 0.132
+    - 0.589
+    - 0.126
     - 0.0
-    error_proyeccion: 2.848
-    error_con_fuente: 2.506
-    meses: 14
+    error_proyeccion: 2.995
+    error_con_fuente: 2.549
+    meses: 15
   - fuentes:
-    - may
-    - arrm
-    coef:
-    - 0.0
-    - 0.0
-    - 0.227
-    - 0.0
-    error_proyeccion: 3.572
-    error_con_fuente: 3.275
-    meses: 6
-  - fuentes:
-    - arrm
-    coef:
-    - 0.135
-    - 0.0
-    error_proyeccion: 2.658
-    error_con_fuente: 2.529
-    meses: 19
-  - fuentes:
-    - sepaf
-    coef:
-    - 0.54
-    error_proyeccion: 2.818
-    error_con_fuente: 2.511
-    meses: 18
-  - fuentes:
-    - may
-    coef:
-    - 0.215
-    - 0.0
-    error_proyeccion: 3.572
-    error_con_fuente: 3.35
-    meses: 6
-  - fuentes:
+    - sepa
     - propio
     coef:
-    - 0.48
+    - 0.368
+    - 0.177
     - 0.0
-    error_proyeccion: 3.521
-    error_con_fuente: 3.389
-    meses: 34
-  01.1.7:
-  - fuentes:
-    - arrm
-    coef:
-    - 0.253
-    - 0.0
-    error_proyeccion: 6.453
-    error_con_fuente: 5.328
-    meses: 21
-  - fuentes:
-    - may
-    - arrm
-    coef:
-    - 0.242
-    - 0.0
-    - 0.175
-    - 0.0
-    error_proyeccion: 5.693
-    error_con_fuente: 3.955
-    meses: 6
-  - fuentes:
-    - may
-    coef:
-    - 0.365
-    - 0.063
-    error_proyeccion: 5.693
-    error_con_fuente: 3.958
-    meses: 6
-  - fuentes:
-    - sepaf
-    coef:
-    - 1.057
-    error_proyeccion: 6.827
-    error_con_fuente: 5.121
+    error_proyeccion: 2.938
+    error_con_fuente: 2.787
     meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.213
+    - 0.484
     - 0.0
-    error_proyeccion: 6.843
-    error_con_fuente: 6.513
-    meses: 34
+    error_proyeccion: 3.565
+    error_con_fuente: 3.346
+    meses: 35
   - fuentes:
     - sepa
     coef:
-    - 0.542
+    - 0.449
+    error_proyeccion: 2.938
+    error_con_fuente: 2.875
+    meses: 18
+  - fuentes:
+    - sepaf
+    coef:
+    - 0.571
+    error_proyeccion: 2.936
+    error_con_fuente: 2.522
+    meses: 19
+  - fuentes:
+    - may
+    - arrm
+    coef:
+    - 0.002
+    - 0.0
+    - 0.203
+    - 0.0
+    error_proyeccion: 3.784
+    error_con_fuente: 3.636
+    meses: 7
+  - fuentes:
+    - arrm
+    coef:
+    - 0.127
+    - 0.0
+    error_proyeccion: 2.778
+    error_con_fuente: 2.678
+    meses: 20
+  - fuentes:
+    - may
+    coef:
+    - 0.198
+    - 0.0
+    error_proyeccion: 3.784
+    error_con_fuente: 3.643
+    meses: 7
+  01.1.7:
+  - fuentes:
+    - may
+    - arrm
+    coef:
+    - 0.262
+    - 0.004
+    - 0.154
+    - 0.0
+    error_proyeccion: 5.599
+    error_con_fuente: 3.969
+    meses: 7
+  - fuentes:
+    - may
+    coef:
+    - 0.359
+    - 0.065
+    error_proyeccion: 5.599
+    error_con_fuente: 3.897
+    meses: 7
+  - fuentes:
+    - arrm
+    coef:
+    - 0.249
+    - 0.0
+    error_proyeccion: 6.389
+    error_con_fuente: 5.356
+    meses: 22
+  - fuentes:
+    - sepaf
+    coef:
+    - 1.046
     error_proyeccion: 6.733
-    error_con_fuente: 6.514
-    meses: 17
+    error_con_fuente: 5.161
+    meses: 19
+  - fuentes:
+    - propio
+    coef:
+    - 0.198
+    - 0.0
+    error_proyeccion: 6.792
+    error_con_fuente: 6.541
+    meses: 35
+  - fuentes:
+    - sepa
+    coef:
+    - 0.487
+    error_proyeccion: 6.639
+    error_con_fuente: 6.531
+    meses: 18
   01.1.8:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.361
+    - 0.379
     - 0.0
-    - 0.22
-    error_proyeccion: 0.777
-    error_con_fuente: 0.697
-    meses: 17
+    - 0.2
+    error_proyeccion: 0.792
+    error_con_fuente: 0.707
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.379
-    error_proyeccion: 0.777
-    error_con_fuente: 0.701
-    meses: 17
+    - 0.395
+    error_proyeccion: 0.792
+    error_con_fuente: 0.71
+    meses: 18
   - fuentes:
     - arr
     coef:
-    - 0.673
+    - 0.683
     - 0.0
-    error_proyeccion: 0.748
-    error_con_fuente: 0.704
-    meses: 14
+    error_proyeccion: 0.767
+    error_con_fuente: 0.725
+    meses: 15
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.44
+    - 0.455
     - 0.0
-    - 0.07
-    error_proyeccion: 0.777
-    error_con_fuente: 0.756
-    meses: 17
+    - 0.069
+    error_proyeccion: 0.792
+    error_con_fuente: 0.763
+    meses: 18
   - fuentes:
     - propio
     coef:
     - 0.685
     - 0.292
-    error_proyeccion: 2.308
-    error_con_fuente: 1.796
-    meses: 34
+    error_proyeccion: 2.272
+    error_con_fuente: 1.777
+    meses: 35
   01.2.1:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.593
-    - 0.0
-    - 0.195
-    error_proyeccion: 1.032
-    error_con_fuente: 0.79
-    meses: 17
+    - 0.595
+    - 0.026
+    - 0.171
+    error_proyeccion: 1.012
+    error_con_fuente: 0.779
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.718
-    error_proyeccion: 1.032
-    error_con_fuente: 0.8
-    meses: 17
+    - 0.722
+    error_proyeccion: 1.012
+    error_con_fuente: 0.787
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.72
-    - 0.002
+    - 0.725
+    - 0.005
     - 0.0
-    error_proyeccion: 1.032
-    error_con_fuente: 0.84
-    meses: 17
+    error_proyeccion: 1.012
+    error_con_fuente: 0.824
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.649
+    - 0.647
     - 0.0
-    error_proyeccion: 2.839
-    error_con_fuente: 2.063
-    meses: 34
+    error_proyeccion: 2.777
+    error_con_fuente: 2.03
+    meses: 35
   01.2.2:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.335
-    - 0.312
-    - 0.049
-    error_proyeccion: 0.772
-    error_con_fuente: 0.682
-    meses: 17
+    - 0.328
+    - 0.296
+    - 0.085
+    error_proyeccion: 0.775
+    error_con_fuente: 0.671
+    meses: 18
   - fuentes:
     - propio
     coef:
     - 0.608
     - 0.0
-    error_proyeccion: 2.188
-    error_con_fuente: 1.834
-    meses: 34
+    error_proyeccion: 2.149
+    error_con_fuente: 1.798
+    meses: 35
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.532
+    - 0.54
     - 0.0
-    - 0.032
-    error_proyeccion: 0.772
-    error_con_fuente: 0.728
-    meses: 17
+    - 0.033
+    error_proyeccion: 0.775
+    error_con_fuente: 0.719
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.495
-    error_proyeccion: 0.772
-    error_con_fuente: 0.733
-    meses: 17
+    - 0.501
+    error_proyeccion: 0.775
+    error_con_fuente: 0.724
+    meses: 18
   '02.1':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.447
-    - 0.136
-    - 0.126
-    error_proyeccion: 0.885
-    error_con_fuente: 0.616
-    meses: 17
+    - 0.451
+    - 0.13
+    - 0.117
+    error_proyeccion: 0.861
+    error_con_fuente: 0.602
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.574
-    error_proyeccion: 0.885
-    error_con_fuente: 0.633
-    meses: 17
+    - 0.573
+    error_proyeccion: 0.861
+    error_con_fuente: 0.616
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.796
+    - 0.795
     - 0.0
-    error_proyeccion: 2.104
-    error_con_fuente: 1.588
-    meses: 34
+    error_proyeccion: 2.057
+    error_con_fuente: 1.562
+    meses: 35
   '02.2':
   - fuentes:
     - cal
     coef:
-    - 0.914
-    error_proyeccion: 1.666
-    error_con_fuente: 0.623
-    meses: 24
+    - 0.915
+    error_proyeccion: 1.625
+    error_con_fuente: 0.6
+    meses: 25
   - fuentes:
     - cal
     - propio
     coef:
-    - 0.873
+    - 0.875
     - 0.0
-    - 0.141
-    error_proyeccion: 1.666
-    error_con_fuente: 0.663
-    meses: 24
+    - 0.138
+    error_proyeccion: 1.625
+    error_con_fuente: 0.645
+    meses: 25
   - fuentes:
     - ipc
     coef:
-    - 0.51
-    - 0.216
-    error_proyeccion: 2.184
-    error_con_fuente: 1.824
-    meses: 34
+    - 0.507
+    - 0.21
+    error_proyeccion: 2.14
+    error_con_fuente: 1.821
+    meses: 35
   '03.1':
   - fuentes:
     - propio
     coef:
-    - 0.453
+    - 0.454
     - 0.0
-    error_proyeccion: 2.22
-    error_con_fuente: 1.898
-    meses: 34
+    error_proyeccion: 2.185
+    error_con_fuente: 1.866
+    meses: 35
   '03.2':
   - fuentes:
     - propio
     coef:
     - 0.358
-    - 0.145
-    error_proyeccion: 2.394
-    error_con_fuente: 2.06
-    meses: 34
+    - 0.144
+    error_proyeccion: 2.336
+    error_con_fuente: 2.016
+    meses: 35
   - fuentes:
     - ipc
     coef:
-    - 0.79
+    - 0.788
     - 0.0
-    error_proyeccion: 2.394
-    error_con_fuente: 2.306
-    meses: 34
+    error_proyeccion: 2.336
+    error_con_fuente: 2.267
+    meses: 35
   04.1.1:
   - fuentes:
     - sal
     coef:
-    - 0.527
-    error_proyeccion: 2.625
-    error_con_fuente: 2.21
-    meses: 34
+    - 0.528
+    error_proyeccion: 2.585
+    error_con_fuente: 2.169
+    meses: 35
   - fuentes:
     - ipcl
     - sal
     coef:
-    - 0.492
-    - 0.034
-    error_proyeccion: 2.625
-    error_con_fuente: 2.222
-    meses: 34
+    - 0.493
+    - 0.035
+    error_proyeccion: 2.585
+    error_con_fuente: 2.18
+    meses: 35
   - fuentes:
     - icl
     - ipc
     coef:
     - 0.217
-    - 0.18
-    - 0.214
+    - 0.181
+    - 0.213
     - 0.0
-    error_proyeccion: 2.625
-    error_con_fuente: 2.293
-    meses: 34
+    error_proyeccion: 2.585
+    error_con_fuente: 2.246
+    meses: 35
   - fuentes:
     - ipc
     coef:
     - 0.188
-    - 0.099
-    error_proyeccion: 2.625
-    error_con_fuente: 2.314
-    meses: 34
+    - 0.101
+    error_proyeccion: 2.585
+    error_con_fuente: 2.274
+    meses: 35
   - fuentes:
     - icl
     coef:
     - 0.171
-    - 0.379
-    error_proyeccion: 2.625
-    error_con_fuente: 2.373
-    meses: 34
+    - 0.381
+    error_proyeccion: 2.585
+    error_con_fuente: 2.323
+    meses: 35
   - fuentes:
     - ipcl
     coef:
-    - 0.294
-    error_proyeccion: 2.625
-    error_con_fuente: 2.383
-    meses: 34
+    - 0.295
+    error_proyeccion: 2.585
+    error_con_fuente: 2.34
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.578
-    error_proyeccion: 2.625
-    error_con_fuente: 2.532
-    meses: 34
+    - 0.577
+    error_proyeccion: 2.585
+    error_con_fuente: 2.494
+    meses: 35
   '05':
   - fuentes:
     - propio
     coef:
     - 0.611
     - 0.0
-    error_proyeccion: 2.133
-    error_con_fuente: 1.626
-    meses: 34
+    error_proyeccion: 2.1
+    error_con_fuente: 1.61
+    meses: 35
   '05.6':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.204
+    - 0.217
     - 0.0
-    - 0.465
-    error_proyeccion: 0.78
-    error_con_fuente: 0.73
-    meses: 17
+    - 0.585
+    error_proyeccion: 0.888
+    error_con_fuente: 0.802
+    meses: 18
   - fuentes:
     - ipc
     coef:
-    - 1.307
+    - 1.311
     - 0.0
-    error_proyeccion: 2.182
-    error_con_fuente: 1.544
-    meses: 34
+    error_proyeccion: 2.197
+    error_con_fuente: 1.526
+    meses: 35
   '06.1':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.37
-    - 0.34
+    - 0.361
+    - 0.353
     - 0.207
-    error_proyeccion: 0.892
+    error_proyeccion: 0.876
     error_con_fuente: 0.483
-    meses: 17
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.677
-    error_proyeccion: 0.892
-    error_con_fuente: 0.533
-    meses: 17
+    - 0.675
+    error_proyeccion: 0.876
+    error_con_fuente: 0.539
+    meses: 18
   - fuentes:
     - propio
     coef:
     - 0.415
     - 0.0
-    error_proyeccion: 2.047
-    error_con_fuente: 1.794
-    meses: 34
+    error_proyeccion: 2.005
+    error_con_fuente: 1.756
+    meses: 35
   - fuentes:
     - ipc
     coef:
     - 0.689
     - 0.0
-    error_proyeccion: 2.047
-    error_con_fuente: 1.632
-    meses: 34
+    error_proyeccion: 2.005
+    error_con_fuente: 1.598
+    meses: 35
   '04.5':
   - fuentes:
     - ipc
     coef:
     - 0.0
-    - 1.088
-    error_proyeccion: 6.582
-    error_con_fuente: 4.81
-    meses: 34
+    - 1.087
+    error_proyeccion: 6.537
+    error_con_fuente: 4.806
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.816
-    error_proyeccion: 6.582
-    error_con_fuente: 5.149
-    meses: 34
+    - 0.817
+    error_proyeccion: 6.537
+    error_con_fuente: 5.122
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.407
-    error_proyeccion: 6.582
-    error_con_fuente: 6.451
-    meses: 34
+    - 0.411
+    error_proyeccion: 6.537
+    error_con_fuente: 6.386
+    meses: 35
   '07.1':
   - fuentes:
     - autos
     coef:
     - 0.646
-    - 0.296
-    error_proyeccion: 1.625
-    error_con_fuente: 0.822
-    meses: 17
+    - 0.298
+    error_proyeccion: 1.574
+    error_con_fuente: 0.806
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.298
-    - 0.203
-    error_proyeccion: 2.842
-    error_con_fuente: 2.601
-    meses: 34
+    - 0.297
+    - 0.204
+    error_proyeccion: 2.781
+    error_con_fuente: 2.55
+    meses: 35
   '07.3':
   - fuentes:
     - cal
     - propio
     coef:
-    - 0.72
+    - 0.725
     - 0.0
-    - 0.3
-    error_proyeccion: 2.07
-    error_con_fuente: 1.783
-    meses: 24
+    - 0.303
+    error_proyeccion: 2.056
+    error_con_fuente: 1.748
+    meses: 25
   - fuentes:
     - cal
     coef:
-    - 0.835
-    error_proyeccion: 2.07
-    error_con_fuente: 1.958
-    meses: 24
+    - 0.843
+    error_proyeccion: 2.056
+    error_con_fuente: 1.932
+    meses: 25
   - fuentes:
     - ipc
     coef:
     - 0.0
-    - 1.347
-    error_proyeccion: 4.803
-    error_con_fuente: 4.671
-    meses: 34
+    - 1.342
+    error_proyeccion: 4.711
+    error_con_fuente: 4.591
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.652
-    error_proyeccion: 4.803
-    error_con_fuente: 4.705
-    meses: 34
+    - 0.65
+    error_proyeccion: 4.711
+    error_con_fuente: 4.612
+    meses: 35
   07.2.2:
   - fuentes:
     - nafta
     coef:
     - 0.416
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   - fuentes:
     - nafta
     - fx
@@ -1688,235 +1739,235 @@
     - 0.416
     - 0.0
     - 0.0
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   - fuentes:
     - naftal
     coef:
     - 0.416
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   '08.3':
   - fuentes:
     - ipc
     coef:
     - 0.426
     - 0.579
-    error_proyeccion: 2.615
-    error_con_fuente: 1.362
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 1.331
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.498
-    error_proyeccion: 2.615
-    error_con_fuente: 1.832
-    meses: 34
+    - 0.497
+    error_proyeccion: 2.554
+    error_con_fuente: 1.804
+    meses: 35
   - fuentes:
     - fx
     coef:
     - 0.016
     - 0.157
-    error_proyeccion: 2.615
-    error_con_fuente: 2.095
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.046
+    meses: 35
   - fuentes:
     - ipcl
     coef:
     - 0.79
-    error_proyeccion: 2.615
-    error_con_fuente: 2.147
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.089
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.095
     - 0.324
-    error_proyeccion: 2.615
-    error_con_fuente: 2.269
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.211
+    meses: 35
   '09.4':
   - fuentes:
     - ipc
     coef:
     - 0.601
     - 0.394
-    error_proyeccion: 2.868
-    error_con_fuente: 2.363
-    meses: 34
+    error_proyeccion: 2.824
+    error_con_fuente: 2.329
+    meses: 35
   - fuentes:
     - ipcl
     coef:
-    - 0.602
-    error_proyeccion: 2.868
-    error_con_fuente: 2.701
-    meses: 34
+    - 0.601
+    error_proyeccion: 2.824
+    error_con_fuente: 2.659
+    meses: 35
   - fuentes:
     - sal
     coef:
     - 0.433
-    error_proyeccion: 2.868
-    error_con_fuente: 2.713
-    meses: 34
+    error_proyeccion: 2.824
+    error_con_fuente: 2.669
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.314
-    error_proyeccion: 2.868
-    error_con_fuente: 2.742
-    meses: 34
+    - 0.309
+    error_proyeccion: 2.824
+    error_con_fuente: 2.702
+    meses: 35
   '09.5':
   - fuentes:
     - ipc
     coef:
-    - 0.78
+    - 0.779
     - 0.0
-    error_proyeccion: 1.983
-    error_con_fuente: 1.636
-    meses: 34
+    error_proyeccion: 1.96
+    error_con_fuente: 1.619
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.364
-    - 0.24
-    error_proyeccion: 1.983
-    error_con_fuente: 1.811
-    meses: 34
+    - 0.363
+    - 0.236
+    error_proyeccion: 1.96
+    error_con_fuente: 1.798
+    meses: 35
   '11.1':
   - fuentes:
     - alim1
     coef:
     - 0.433
-    error_proyeccion: 1.922
-    error_con_fuente: 1.484
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.457
+    meses: 35
   - fuentes:
     - alim1
     - sal
     coef:
-    - 0.308
+    - 0.307
     - 0.471
-    error_proyeccion: 1.922
-    error_con_fuente: 1.442
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.42
+    meses: 35
   - fuentes:
     - ipc
     coef:
-    - 0.591
+    - 0.59
     - 0.0
-    error_proyeccion: 1.922
-    error_con_fuente: 1.491
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.466
+    meses: 35
   - fuentes:
     - alim
     coef:
-    - 0.326
-    - 0.012
-    error_proyeccion: 1.037
-    error_con_fuente: 0.878
-    meses: 17
+    - 0.322
+    - 0.016
+    error_proyeccion: 1.008
+    error_con_fuente: 0.856
+    meses: 18
   - fuentes:
     - ipc
     - sal
     coef:
-    - 0.263
-    - 0.621
+    - 0.262
+    - 0.62
     - 0.0
-    error_proyeccion: 1.922
-    error_con_fuente: 1.504
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.483
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.548
-    - 0.074
-    error_proyeccion: 1.922
-    error_con_fuente: 1.622
-    meses: 34
+    - 0.547
+    - 0.075
+    error_proyeccion: 1.882
+    error_con_fuente: 1.595
+    meses: 35
   '12.1':
   - fuentes:
     - ipc
     coef:
-    - 1.671
+    - 1.668
     - 0.0
-    error_proyeccion: 2.55
-    error_con_fuente: 1.886
-    meses: 34
+    error_proyeccion: 2.496
+    error_con_fuente: 1.866
+    meses: 35
   09.resto:
   - fuentes:
     - fx
     coef:
-    - 0.356
+    - 0.359
     - 0.0
-    error_proyeccion: 8.801
-    error_con_fuente: 8.684
-    meses: 34
+    error_proyeccion: 8.703
+    error_con_fuente: 8.574
+    meses: 35
   12.resto:
   - fuentes:
     - ipc
     coef:
-    - 0.862
+    - 0.863
     - 0.0
-    error_proyeccion: 2.776
-    error_con_fuente: 2.034
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.016
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.257
+    - 0.259
     - 0.0
-    error_proyeccion: 2.776
-    error_con_fuente: 2.657
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.637
+    meses: 35
   - fuentes:
     - sal
     coef:
-    - 0.387
-    error_proyeccion: 2.776
-    error_con_fuente: 2.694
-    meses: 34
+    - 0.39
+    error_proyeccion: 2.76
+    error_con_fuente: 2.669
+    meses: 35
   - fuentes:
     - fx
     coef:
     - 0.082
     - 0.119
-    error_proyeccion: 2.776
-    error_con_fuente: 2.694
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.674
+    meses: 35
   06.4.1:
   - fuentes:
     - ipc
     coef:
     - 0.838
     - 0.205
-    error_proyeccion: 3.079
-    error_con_fuente: 2.148
-    meses: 34
-  - fuentes:
-    - ipcl
-    coef:
-    - 0.716
-    error_proyeccion: 3.079
-    error_con_fuente: 2.504
-    meses: 34
+    error_proyeccion: 3.056
+    error_con_fuente: 2.096
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.495
-    error_proyeccion: 3.079
-    error_con_fuente: 2.513
-    meses: 34
+    - 0.496
+    error_proyeccion: 3.056
+    error_con_fuente: 2.455
+    meses: 35
+  - fuentes:
+    - ipcl
+    coef:
+    - 0.719
+    error_proyeccion: 3.056
+    error_con_fuente: 2.456
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.137
-    - 0.078
-    error_proyeccion: 3.079
-    error_con_fuente: 3.017
-    meses: 34
+    - 0.138
+    - 0.084
+    error_proyeccion: 3.056
+    error_con_fuente: 2.982
+    meses: 35
 completo:
   01.1.1:
   - fuentes:
@@ -1924,36 +1975,36 @@ completo:
     coef:
     - 0.716
     - 0.0
-    error_proyeccion: 2.174
-    error_con_fuente: 1.488
-    meses: 34
+    error_proyeccion: 2.12
+    error_con_fuente: 1.459
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.308
-    - 0.397
-    - 0.105
-    error_proyeccion: 0.7
-    error_con_fuente: 0.484
-    meses: 17
+    - 0.32
+    - 0.38
+    - 0.094
+    error_proyeccion: 0.677
+    error_con_fuente: 0.48
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.597
-    error_proyeccion: 0.7
-    error_con_fuente: 0.494
-    meses: 17
+    - 0.595
+    error_proyeccion: 0.677
+    error_con_fuente: 0.482
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.597
+    - 0.595
     - 0.0
     - 0.0
-    error_proyeccion: 0.7
-    error_con_fuente: 0.494
-    meses: 17
+    error_proyeccion: 0.677
+    error_con_fuente: 0.482
+    meses: 18
   - fuentes:
     - sepai
     - propio
@@ -1975,192 +2026,192 @@ completo:
   - fuentes:
     - sepa_carne
     - hacr
-    - arrm
     coef:
-    - 0.263
-    - 0.125
-    - 0.132
-    - 0.589
-    - 0.0
+    - 0.112
+    - 0.235
+    - 0.239
     error_proyeccion: 1.9
-    error_con_fuente: 1.133
-    meses: 18
+    error_con_fuente: 1.224
+    meses: 19
   - fuentes:
     - sepa_carne
     - hacr
+    - arrm
     coef:
-    - 0.104
-    - 0.236
-    - 0.239
+    - 0.274
+    - 0.125
+    - 0.134
+    - 0.588
+    - 0.0
     error_proyeccion: 1.9
-    error_con_fuente: 1.272
-    meses: 18
+    error_con_fuente: 1.099
+    meses: 19
   - fuentes:
     - hacr
     coef:
     - 0.386
     - 0.301
-    error_proyeccion: 2.938
-    error_con_fuente: 1.94
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 1.909
+    meses: 35
   - fuentes:
     - sepa_carne
     - maya
     - arrm
     coef:
-    - 0.388
-    - 0.684
+    - 0.414
+    - 0.703
     - 0.0
-    - 0.086
+    - 0.081
     - 0.0
-    - 0.09
-    - 0.131
+    - 0.088
+    - 0.136
     error_proyeccion: 1.9
-    error_con_fuente: 1.226
-    meses: 18
+    error_con_fuente: 1.212
+    meses: 19
   - fuentes:
     - sepa_carne
     - maya
     coef:
-    - 0.399
-    - 0.197
+    - 0.438
+    - 0.194
     - 0.0
-    - 0.23
-    - 0.11
+    - 0.233
+    - 0.12
     error_proyeccion: 1.9
-    error_con_fuente: 1.579
-    meses: 18
+    error_con_fuente: 1.569
+    meses: 19
   - fuentes:
     - arrm
     coef:
-    - 0.898
+    - 0.899
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.703
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.664
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.411
+    - 0.413
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.643
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.599
+    meses: 35
   - fuentes:
     - sepa_carne
     - may
     coef:
-    - 0.298
-    - 0.119
-    - 0.236
+    - 0.343
+    - 0.115
+    - 0.241
     error_proyeccion: 1.9
-    error_con_fuente: 1.795
-    meses: 18
+    error_con_fuente: 1.768
+    meses: 19
   - fuentes:
     - maya
     - arrm
     coef:
-    - 0.368
+    - 0.37
     - 0.0
     - 0.297
     - 0.023
-    - 0.087
-    - 0.556
-    error_proyeccion: 2.938
-    error_con_fuente: 2.456
-    meses: 34
-  - fuentes:
-    - sepa
-    - may
-    coef:
-    - 0.0
-    - 0.148
-    - 0.219
-    error_proyeccion: 1.925
-    error_con_fuente: 1.747
-    meses: 17
+    - 0.086
+    - 0.558
+    error_proyeccion: 2.908
+    error_con_fuente: 2.42
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
     - 0.0
-    - 0.357
-    - 0.048
-    error_proyeccion: 1.925
-    error_con_fuente: 1.728
-    meses: 17
+    - 0.365
+    - 0.066
+    error_proyeccion: 1.923
+    error_con_fuente: 1.694
+    meses: 18
+  - fuentes:
+    - sepa
+    - may
+    coef:
+    - 0.059
+    - 0.146
+    - 0.228
+    error_proyeccion: 1.923
+    error_con_fuente: 1.738
+    meses: 18
   - fuentes:
     - arr
     coef:
-    - 2.154
+    - 2.232
     - 0.0
-    error_proyeccion: 1.815
-    error_con_fuente: 1.772
-    meses: 14
+    error_proyeccion: 1.821
+    error_con_fuente: 1.758
+    meses: 15
   - fuentes:
     - maya
     coef:
     - 0.34
     - 0.048
     - 0.163
-    - 0.536
-    error_proyeccion: 2.938
-    error_con_fuente: 2.555
-    meses: 34
+    - 0.538
+    error_proyeccion: 2.908
+    error_con_fuente: 2.522
+    meses: 35
   - fuentes:
     - may
     coef:
     - 0.297
     - 0.235
-    error_proyeccion: 2.938
-    error_con_fuente: 2.502
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.474
+    meses: 35
   - fuentes:
     - may
     - may2
     coef:
     - 0.298
-    - 0.236
+    - 0.237
     - 0.0
-    error_proyeccion: 2.938
-    error_con_fuente: 2.506
-    meses: 34
+    error_proyeccion: 2.908
+    error_con_fuente: 2.478
+    meses: 35
   01.1.4:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.363
-    - 0.314
-    - 0.018
-    error_proyeccion: 1.158
-    error_con_fuente: 0.699
-    meses: 17
+    - 0.392
+    - 0.319
+    - 0.0
+    error_proyeccion: 1.186
+    error_con_fuente: 0.702
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.592
-    error_proyeccion: 1.158
-    error_con_fuente: 0.734
-    meses: 17
+    - 0.609
+    error_proyeccion: 1.186
+    error_con_fuente: 0.732
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.592
+    - 0.609
     - 0.0
     - 0.0
-    error_proyeccion: 1.158
-    error_con_fuente: 0.734
-    meses: 17
+    error_proyeccion: 1.186
+    error_con_fuente: 0.732
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.583
+    - 0.585
     - 0.0
-    error_proyeccion: 1.956
-    error_con_fuente: 1.515
-    meses: 34
+    error_proyeccion: 1.947
+    error_con_fuente: 1.502
+    meses: 35
   - fuentes:
     - sepai
     - propio
@@ -2199,198 +2250,215 @@ completo:
   - fuentes:
     - propio
     coef:
-    - 0.497
+    - 0.496
     - 0.0
-    error_proyeccion: 2.605
-    error_con_fuente: 2.101
-    meses: 34
+    error_proyeccion: 2.55
+    error_con_fuente: 2.064
+    meses: 35
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.218
-    - 0.174
-    - 0.31
-    error_proyeccion: 1.019
-    error_con_fuente: 0.971
-    meses: 17
+    - 0.223
+    - 0.156
+    - 0.327
+    error_proyeccion: 0.999
+    error_con_fuente: 0.952
+    meses: 18
   01.1.6:
   - fuentes:
     - sepaf
     - arrm
     coef:
-    - 0.539
-    - 0.119
+    - 0.595
+    - 0.112
     - 0.0
-    error_proyeccion: 2.848
-    error_con_fuente: 2.477
-    meses: 14
+    error_proyeccion: 2.995
+    error_con_fuente: 2.496
+    meses: 15
   - fuentes:
     - sepaf
     - may
     coef:
-    - 0.079
+    - 0.075
     - 0.0
-    - 0.531
-    error_proyeccion: 2.818
-    error_con_fuente: 2.426
-    meses: 18
-  - fuentes:
-    - sepaf
-    - may
-    - arrm
-    coef:
-    - 0.006
-    - 0.0
-    - 0.537
-    - 0.114
-    - 0.0
-    error_proyeccion: 2.848
-    error_con_fuente: 2.532
-    meses: 14
-  - fuentes:
-    - sepaf
-    coef:
-    - 0.533
-    error_proyeccion: 2.818
-    error_con_fuente: 2.449
-    meses: 18
-  - fuentes:
-    - may
-    - arrm
-    coef:
-    - 0.061
-    - 0.0
-    - 0.088
-    - 0.0
-    error_proyeccion: 2.658
-    error_con_fuente: 2.516
+    - 0.567
+    error_proyeccion: 2.936
+    error_con_fuente: 2.439
     meses: 19
   - fuentes:
+    - sepaf
+    - may
     - arrm
     coef:
-    - 0.135
     - 0.0
-    error_proyeccion: 2.658
-    error_con_fuente: 2.529
-    meses: 19
+    - 0.0
+    - 0.595
+    - 0.112
+    - 0.0
+    error_proyeccion: 2.995
+    error_con_fuente: 2.548
+    meses: 15
   - fuentes:
-    - may
+    - sepaf
     coef:
-    - 0.082
-    - 0.0
-    error_proyeccion: 2.757
-    error_con_fuente: 2.693
-    meses: 23
+    - 0.566
+    error_proyeccion: 2.936
+    error_con_fuente: 2.447
+    meses: 19
   - fuentes:
     - propio
     coef:
-    - 0.48
+    - 0.484
     - 0.0
-    error_proyeccion: 3.521
-    error_con_fuente: 3.389
-    meses: 34
+    error_proyeccion: 3.565
+    error_con_fuente: 3.346
+    meses: 35
+  - fuentes:
+    - may
+    - arrm
+    coef:
+    - 0.058
+    - 0.0
+    - 0.082
+    - 0.0
+    error_proyeccion: 2.778
+    error_con_fuente: 2.667
+    meses: 20
+  - fuentes:
+    - arrm
+    coef:
+    - 0.127
+    - 0.0
+    error_proyeccion: 2.778
+    error_con_fuente: 2.678
+    meses: 20
+  - fuentes:
+    - sepa
+    - propio
+    coef:
+    - 0.398
+    - 0.166
+    - 0.0
+    error_proyeccion: 2.938
+    error_con_fuente: 2.773
+    meses: 18
+  - fuentes:
+    - may
+    coef:
+    - 0.075
+    - 0.0
+    error_proyeccion: 2.853
+    error_con_fuente: 2.802
+    meses: 24
+  - fuentes:
+    - sepa
+    coef:
+    - 0.478
+    error_proyeccion: 2.938
+    error_con_fuente: 2.85
+    meses: 18
   01.1.7:
   - fuentes:
     - sepaf
     - may
     coef:
-    - 0.324
-    - 0.057
-    - 0.715
+    - 0.317
+    - 0.058
+    - 0.724
+    error_proyeccion: 6.639
+    error_con_fuente: 4.359
+    meses: 18
+  - fuentes:
+    - sepaf
+    - may
+    - arrm
+    coef:
+    - 0.309
+    - 0.053
+    - 0.688
+    - 0.05
+    - 0.0
+    error_proyeccion: 5.953
+    error_con_fuente: 4.011
+    meses: 15
+  - fuentes:
+    - sepaf
+    coef:
+    - 1.107
     error_proyeccion: 6.733
-    error_con_fuente: 4.427
-    meses: 17
+    error_con_fuente: 5.014
+    meses: 19
   - fuentes:
-    - sepaf
     - may
+    coef:
+    - 0.358
+    - 0.117
+    error_proyeccion: 6.389
+    error_con_fuente: 5.007
+    meses: 22
+  - fuentes:
     - arrm
     coef:
-    - 0.319
-    - 0.054
-    - 0.69
-    - 0.042
+    - 0.249
     - 0.0
-    error_proyeccion: 6.018
-    error_con_fuente: 4.071
-    meses: 14
-  - fuentes:
-    - sepaf
-    coef:
-    - 1.111
-    error_proyeccion: 6.827
-    error_con_fuente: 4.988
-    meses: 18
-  - fuentes:
-    - may
-    coef:
-    - 0.365
-    - 0.114
-    error_proyeccion: 6.453
-    error_con_fuente: 5.048
-    meses: 21
-  - fuentes:
-    - arrm
-    coef:
-    - 0.253
-    - 0.0
-    error_proyeccion: 6.453
-    error_con_fuente: 5.328
-    meses: 21
+    error_proyeccion: 6.389
+    error_con_fuente: 5.356
+    meses: 22
   - fuentes:
     - may
     - arrm
     coef:
-    - 0.278
+    - 0.276
     - 0.051
-    - 0.157
+    - 0.159
     - 0.0
-    error_proyeccion: 5.85
-    error_con_fuente: 5.099
-    meses: 18
+    error_proyeccion: 5.808
+    error_con_fuente: 5.012
+    meses: 19
   - fuentes:
     - sepa
     coef:
-    - 0.603
-    error_proyeccion: 6.733
-    error_con_fuente: 6.482
-    meses: 17
+    - 0.541
+    error_proyeccion: 6.639
+    error_con_fuente: 6.513
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.213
+    - 0.198
     - 0.0
-    error_proyeccion: 6.843
-    error_con_fuente: 6.513
-    meses: 34
+    error_proyeccion: 6.792
+    error_con_fuente: 6.541
+    meses: 35
   01.1.8:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.467
+    - 0.482
     - 0.0
-    - 0.131
-    error_proyeccion: 0.777
-    error_con_fuente: 0.653
-    meses: 17
+    - 0.11
+    error_proyeccion: 0.792
+    error_con_fuente: 0.666
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.483
-    error_proyeccion: 0.777
-    error_con_fuente: 0.654
-    meses: 17
+    - 0.496
+    error_proyeccion: 0.792
+    error_con_fuente: 0.667
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.494
+    - 0.507
     - 0.0
-    - 0.037
-    error_proyeccion: 0.777
-    error_con_fuente: 0.708
-    meses: 17
+    - 0.034
+    error_proyeccion: 0.792
+    error_con_fuente: 0.719
+    meses: 18
   - fuentes:
     - sepai
     - propio
@@ -2404,11 +2472,11 @@ completo:
   - fuentes:
     - arr
     coef:
-    - 0.673
+    - 0.683
     - 0.0
-    error_proyeccion: 0.748
-    error_con_fuente: 0.704
-    meses: 14
+    error_proyeccion: 0.767
+    error_con_fuente: 0.725
+    meses: 15
   - fuentes:
     - sepai
     coef:
@@ -2421,20 +2489,20 @@ completo:
     coef:
     - 0.685
     - 0.292
-    error_proyeccion: 2.308
-    error_con_fuente: 1.796
-    meses: 34
+    error_proyeccion: 2.272
+    error_con_fuente: 1.777
+    meses: 35
   01.2.1:
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.671
-    - 0.0
-    - 0.187
-    error_proyeccion: 1.032
-    error_con_fuente: 0.758
-    meses: 17
+    - 0.676
+    - 0.008
+    - 0.178
+    error_proyeccion: 1.012
+    error_con_fuente: 0.751
+    meses: 18
   - fuentes:
     - sepai
     - propio
@@ -2448,20 +2516,20 @@ completo:
   - fuentes:
     - sepa
     coef:
-    - 0.799
-    error_proyeccion: 1.032
-    error_con_fuente: 0.773
-    meses: 17
+    - 0.802
+    error_proyeccion: 1.012
+    error_con_fuente: 0.763
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.799
+    - 0.802
     - 0.0
     - 0.0
-    error_proyeccion: 1.032
-    error_con_fuente: 0.798
-    meses: 17
+    error_proyeccion: 1.012
+    error_con_fuente: 0.786
+    meses: 18
   - fuentes:
     - sepai
     coef:
@@ -2472,11 +2540,11 @@ completo:
   - fuentes:
     - propio
     coef:
-    - 0.649
+    - 0.647
     - 0.0
-    error_proyeccion: 2.839
-    error_con_fuente: 2.063
-    meses: 34
+    error_proyeccion: 2.777
+    error_con_fuente: 2.03
+    meses: 35
   01.2.2:
   - fuentes:
     - sepai
@@ -2492,12 +2560,12 @@ completo:
     - sepa
     - propio
     coef:
-    - 0.402
-    - 0.291
-    - 0.06
-    error_proyeccion: 0.772
-    error_con_fuente: 0.677
-    meses: 17
+    - 0.394
+    - 0.276
+    - 0.094
+    error_proyeccion: 0.775
+    error_con_fuente: 0.666
+    meses: 18
   - fuentes:
     - sepai
     coef:
@@ -2510,307 +2578,314 @@ completo:
     coef:
     - 0.608
     - 0.0
-    error_proyeccion: 2.188
-    error_con_fuente: 1.834
-    meses: 34
+    error_proyeccion: 2.149
+    error_con_fuente: 1.798
+    meses: 35
   - fuentes:
     - sepa
     coef:
-    - 0.579
-    error_proyeccion: 0.772
-    error_con_fuente: 0.718
-    meses: 17
+    - 0.585
+    error_proyeccion: 0.775
+    error_con_fuente: 0.708
+    meses: 18
   - fuentes:
     - sepa
     - fx
     coef:
-    - 0.585
+    - 0.592
     - 0.0
-    - 0.006
-    error_proyeccion: 0.772
-    error_con_fuente: 0.721
-    meses: 17
+    - 0.007
+    error_proyeccion: 0.775
+    error_con_fuente: 0.711
+    meses: 18
   '02.1':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.526
-    - 0.12
-    - 0.138
-    error_proyeccion: 0.885
-    error_con_fuente: 0.622
-    meses: 17
+    - 0.531
+    - 0.112
+    - 0.13
+    error_proyeccion: 0.861
+    error_con_fuente: 0.608
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.661
-    error_proyeccion: 0.885
-    error_con_fuente: 0.645
-    meses: 17
+    - 0.66
+    error_proyeccion: 0.861
+    error_con_fuente: 0.626
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.796
+    - 0.795
     - 0.0
-    error_proyeccion: 2.104
-    error_con_fuente: 1.588
-    meses: 34
+    error_proyeccion: 2.057
+    error_con_fuente: 1.562
+    meses: 35
   '02.2':
   - fuentes:
     - cal
     coef:
-    - 0.909
-    error_proyeccion: 1.666
-    error_con_fuente: 0.616
-    meses: 24
+    - 0.91
+    error_proyeccion: 1.625
+    error_con_fuente: 0.593
+    meses: 25
   - fuentes:
     - cal
     - propio
     coef:
-    - 0.865
+    - 0.867
     - 0.0
-    - 0.156
-    error_proyeccion: 1.666
-    error_con_fuente: 0.646
-    meses: 24
+    - 0.153
+    error_proyeccion: 1.625
+    error_con_fuente: 0.629
+    meses: 25
   - fuentes:
     - ipc
     coef:
-    - 0.51
-    - 0.216
-    error_proyeccion: 2.184
-    error_con_fuente: 1.824
-    meses: 34
+    - 0.507
+    - 0.21
+    error_proyeccion: 2.14
+    error_con_fuente: 1.821
+    meses: 35
   '03.1':
   - fuentes:
     - propio
     coef:
-    - 0.453
+    - 0.454
     - 0.0
-    error_proyeccion: 2.22
-    error_con_fuente: 1.898
-    meses: 34
+    error_proyeccion: 2.185
+    error_con_fuente: 1.866
+    meses: 35
   '03.2':
   - fuentes:
     - propio
     coef:
     - 0.358
-    - 0.145
-    error_proyeccion: 2.394
-    error_con_fuente: 2.06
-    meses: 34
+    - 0.144
+    error_proyeccion: 2.336
+    error_con_fuente: 2.016
+    meses: 35
   - fuentes:
     - ipc
     coef:
-    - 0.79
+    - 0.788
     - 0.0
-    error_proyeccion: 2.394
-    error_con_fuente: 2.306
-    meses: 34
+    error_proyeccion: 2.336
+    error_con_fuente: 2.267
+    meses: 35
   04.1.1:
   - fuentes:
     - sal
     coef:
-    - 0.527
-    error_proyeccion: 2.625
-    error_con_fuente: 2.21
-    meses: 34
+    - 0.528
+    error_proyeccion: 2.585
+    error_con_fuente: 2.169
+    meses: 35
   - fuentes:
     - ipcl
     - sal
     coef:
-    - 0.492
-    - 0.034
-    error_proyeccion: 2.625
-    error_con_fuente: 2.222
-    meses: 34
+    - 0.493
+    - 0.035
+    error_proyeccion: 2.585
+    error_con_fuente: 2.18
+    meses: 35
   - fuentes:
     - icl
     - ipc
     coef:
     - 0.217
-    - 0.18
-    - 0.214
+    - 0.181
+    - 0.213
     - 0.0
-    error_proyeccion: 2.625
-    error_con_fuente: 2.293
-    meses: 34
+    error_proyeccion: 2.585
+    error_con_fuente: 2.246
+    meses: 35
   - fuentes:
     - ipc
     coef:
     - 0.188
-    - 0.099
-    error_proyeccion: 2.625
-    error_con_fuente: 2.314
-    meses: 34
+    - 0.101
+    error_proyeccion: 2.585
+    error_con_fuente: 2.274
+    meses: 35
   - fuentes:
     - icl
     coef:
     - 0.171
-    - 0.379
-    error_proyeccion: 2.625
-    error_con_fuente: 2.373
-    meses: 34
+    - 0.381
+    error_proyeccion: 2.585
+    error_con_fuente: 2.323
+    meses: 35
   - fuentes:
     - ipcl
     coef:
-    - 0.294
-    error_proyeccion: 2.625
-    error_con_fuente: 2.383
-    meses: 34
+    - 0.295
+    error_proyeccion: 2.585
+    error_con_fuente: 2.34
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.578
-    error_proyeccion: 2.625
-    error_con_fuente: 2.532
-    meses: 34
+    - 0.577
+    error_proyeccion: 2.585
+    error_con_fuente: 2.494
+    meses: 35
   '05':
   - fuentes:
     - propio
     coef:
     - 0.611
     - 0.0
-    error_proyeccion: 2.133
-    error_con_fuente: 1.626
-    meses: 34
+    error_proyeccion: 2.1
+    error_con_fuente: 1.61
+    meses: 35
   '05.6':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.229
+    - 0.246
     - 0.0
-    - 0.441
-    error_proyeccion: 0.78
-    error_con_fuente: 0.741
-    meses: 17
+    - 0.557
+    error_proyeccion: 0.888
+    error_con_fuente: 0.811
+    meses: 18
   - fuentes:
     - ipc
     coef:
-    - 1.307
+    - 1.311
     - 0.0
-    error_proyeccion: 2.182
-    error_con_fuente: 1.544
-    meses: 34
+    error_proyeccion: 2.197
+    error_con_fuente: 1.526
+    meses: 35
+  - fuentes:
+    - sepa
+    coef:
+    - 0.377
+    error_proyeccion: 0.888
+    error_con_fuente: 0.862
+    meses: 18
   '06.1':
   - fuentes:
     - sepa
     - propio
     coef:
-    - 0.332
-    - 0.403
-    - 0.231
-    error_proyeccion: 0.892
-    error_con_fuente: 0.497
-    meses: 17
+    - 0.325
+    - 0.413
+    - 0.23
+    error_proyeccion: 0.876
+    error_con_fuente: 0.495
+    meses: 18
   - fuentes:
     - sepa
     coef:
-    - 0.694
-    error_proyeccion: 0.892
-    error_con_fuente: 0.583
-    meses: 17
+    - 0.692
+    error_proyeccion: 0.876
+    error_con_fuente: 0.587
+    meses: 18
   - fuentes:
     - propio
     coef:
     - 0.415
     - 0.0
-    error_proyeccion: 2.047
-    error_con_fuente: 1.794
-    meses: 34
+    error_proyeccion: 2.005
+    error_con_fuente: 1.756
+    meses: 35
   - fuentes:
     - ipc
     coef:
     - 0.689
     - 0.0
-    error_proyeccion: 2.047
-    error_con_fuente: 1.632
-    meses: 34
+    error_proyeccion: 2.005
+    error_con_fuente: 1.598
+    meses: 35
   '04.5':
   - fuentes:
     - ipc
     coef:
     - 0.0
-    - 1.088
-    error_proyeccion: 6.582
-    error_con_fuente: 4.81
-    meses: 34
+    - 1.087
+    error_proyeccion: 6.537
+    error_con_fuente: 4.806
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.816
-    error_proyeccion: 6.582
-    error_con_fuente: 5.149
-    meses: 34
+    - 0.817
+    error_proyeccion: 6.537
+    error_con_fuente: 5.122
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.407
-    error_proyeccion: 6.582
-    error_con_fuente: 6.451
-    meses: 34
+    - 0.411
+    error_proyeccion: 6.537
+    error_con_fuente: 6.386
+    meses: 35
   '07.1':
   - fuentes:
     - autos
     coef:
     - 0.646
-    - 0.296
-    error_proyeccion: 1.625
-    error_con_fuente: 0.822
-    meses: 17
+    - 0.298
+    error_proyeccion: 1.574
+    error_con_fuente: 0.806
+    meses: 18
   - fuentes:
     - propio
     coef:
-    - 0.298
-    - 0.203
-    error_proyeccion: 2.842
-    error_con_fuente: 2.601
-    meses: 34
+    - 0.297
+    - 0.204
+    error_proyeccion: 2.781
+    error_con_fuente: 2.55
+    meses: 35
   '07.3':
   - fuentes:
     - cal
     - propio
     coef:
-    - 0.728
+    - 0.733
     - 0.0
-    - 0.295
-    error_proyeccion: 2.07
-    error_con_fuente: 1.786
-    meses: 24
+    - 0.298
+    error_proyeccion: 2.056
+    error_con_fuente: 1.751
+    meses: 25
   - fuentes:
     - cal
     coef:
-    - 0.846
-    error_proyeccion: 2.07
-    error_con_fuente: 1.961
-    meses: 24
+    - 0.854
+    error_proyeccion: 2.056
+    error_con_fuente: 1.934
+    meses: 25
   - fuentes:
     - ipc
     coef:
     - 0.0
-    - 1.347
-    error_proyeccion: 4.803
-    error_con_fuente: 4.671
-    meses: 34
+    - 1.342
+    error_proyeccion: 4.711
+    error_con_fuente: 4.591
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.652
-    error_proyeccion: 4.803
-    error_con_fuente: 4.705
-    meses: 34
+    - 0.65
+    error_proyeccion: 4.711
+    error_con_fuente: 4.612
+    meses: 35
   07.2.2:
   - fuentes:
     - nafta
     coef:
     - 0.416
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   - fuentes:
     - nafta
     - fx
@@ -2818,232 +2893,232 @@ completo:
     - 0.416
     - 0.0
     - 0.0
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   - fuentes:
     - naftal
     coef:
     - 0.416
-    error_proyeccion: 2.098
-    error_con_fuente: 1.585
-    meses: 29
+    error_proyeccion: 2.037
+    error_con_fuente: 1.543
+    meses: 30
   '08.3':
   - fuentes:
     - ipc
     coef:
     - 0.426
     - 0.579
-    error_proyeccion: 2.615
-    error_con_fuente: 1.362
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 1.331
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.498
-    error_proyeccion: 2.615
-    error_con_fuente: 1.832
-    meses: 34
+    - 0.497
+    error_proyeccion: 2.554
+    error_con_fuente: 1.804
+    meses: 35
   - fuentes:
     - fx
     coef:
     - 0.017
     - 0.156
-    error_proyeccion: 2.615
-    error_con_fuente: 2.095
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.047
+    meses: 35
   - fuentes:
     - ipcl
     coef:
     - 0.79
-    error_proyeccion: 2.615
-    error_con_fuente: 2.147
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.089
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.095
     - 0.324
-    error_proyeccion: 2.615
-    error_con_fuente: 2.269
-    meses: 34
+    error_proyeccion: 2.554
+    error_con_fuente: 2.211
+    meses: 35
   '09.4':
   - fuentes:
     - ipc
     coef:
     - 0.601
     - 0.394
-    error_proyeccion: 2.868
-    error_con_fuente: 2.363
-    meses: 34
+    error_proyeccion: 2.824
+    error_con_fuente: 2.329
+    meses: 35
   - fuentes:
     - ipcl
     coef:
-    - 0.602
-    error_proyeccion: 2.868
-    error_con_fuente: 2.701
-    meses: 34
+    - 0.601
+    error_proyeccion: 2.824
+    error_con_fuente: 2.659
+    meses: 35
   - fuentes:
     - sal
     coef:
     - 0.433
-    error_proyeccion: 2.868
-    error_con_fuente: 2.713
-    meses: 34
+    error_proyeccion: 2.824
+    error_con_fuente: 2.669
+    meses: 35
   - fuentes:
     - propio
     coef:
     - 0.0
-    - 0.314
-    error_proyeccion: 2.868
-    error_con_fuente: 2.742
-    meses: 34
+    - 0.309
+    error_proyeccion: 2.824
+    error_con_fuente: 2.702
+    meses: 35
   '09.5':
   - fuentes:
     - ipc
     coef:
-    - 0.78
+    - 0.779
     - 0.0
-    error_proyeccion: 1.983
-    error_con_fuente: 1.636
-    meses: 34
+    error_proyeccion: 1.96
+    error_con_fuente: 1.619
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.364
-    - 0.24
-    error_proyeccion: 1.983
-    error_con_fuente: 1.811
-    meses: 34
+    - 0.363
+    - 0.236
+    error_proyeccion: 1.96
+    error_con_fuente: 1.798
+    meses: 35
   '11.1':
   - fuentes:
     - alim1
     coef:
     - 0.433
-    error_proyeccion: 1.922
-    error_con_fuente: 1.484
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.457
+    meses: 35
   - fuentes:
     - alim1
     - sal
     coef:
-    - 0.308
+    - 0.307
     - 0.471
-    error_proyeccion: 1.922
-    error_con_fuente: 1.442
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.42
+    meses: 35
   - fuentes:
     - ipc
     coef:
-    - 0.591
+    - 0.59
     - 0.0
-    error_proyeccion: 1.922
-    error_con_fuente: 1.491
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.466
+    meses: 35
   - fuentes:
     - alim
     coef:
-    - 0.318
-    - 0.023
-    error_proyeccion: 1.037
-    error_con_fuente: 0.882
-    meses: 17
+    - 0.314
+    - 0.028
+    error_proyeccion: 1.008
+    error_con_fuente: 0.858
+    meses: 18
   - fuentes:
     - ipc
     - sal
     coef:
-    - 0.263
-    - 0.621
+    - 0.262
+    - 0.62
     - 0.0
-    error_proyeccion: 1.922
-    error_con_fuente: 1.504
-    meses: 34
+    error_proyeccion: 1.882
+    error_con_fuente: 1.483
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.548
-    - 0.074
-    error_proyeccion: 1.922
-    error_con_fuente: 1.622
-    meses: 34
+    - 0.547
+    - 0.075
+    error_proyeccion: 1.882
+    error_con_fuente: 1.595
+    meses: 35
   '12.1':
   - fuentes:
     - ipc
     coef:
-    - 1.671
+    - 1.668
     - 0.0
-    error_proyeccion: 2.55
-    error_con_fuente: 1.886
-    meses: 34
+    error_proyeccion: 2.496
+    error_con_fuente: 1.866
+    meses: 35
   09.resto:
   - fuentes:
     - fx
     coef:
-    - 0.309
+    - 0.312
     - 0.0
-    error_proyeccion: 8.801
-    error_con_fuente: 8.705
-    meses: 34
+    error_proyeccion: 8.703
+    error_con_fuente: 8.591
+    meses: 35
   12.resto:
   - fuentes:
     - ipc
     coef:
-    - 0.862
+    - 0.863
     - 0.0
-    error_proyeccion: 2.776
-    error_con_fuente: 2.034
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.016
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.257
+    - 0.259
     - 0.0
-    error_proyeccion: 2.776
-    error_con_fuente: 2.657
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.637
+    meses: 35
   - fuentes:
     - sal
     coef:
-    - 0.387
-    error_proyeccion: 2.776
-    error_con_fuente: 2.694
-    meses: 34
+    - 0.39
+    error_proyeccion: 2.76
+    error_con_fuente: 2.669
+    meses: 35
   - fuentes:
     - fx
     coef:
     - 0.073
     - 0.12
-    error_proyeccion: 2.776
-    error_con_fuente: 2.7
-    meses: 34
+    error_proyeccion: 2.76
+    error_con_fuente: 2.678
+    meses: 35
   06.4.1:
   - fuentes:
     - ipc
     coef:
     - 0.838
     - 0.205
-    error_proyeccion: 3.079
-    error_con_fuente: 2.148
-    meses: 34
-  - fuentes:
-    - ipcl
-    coef:
-    - 0.716
-    error_proyeccion: 3.079
-    error_con_fuente: 2.504
-    meses: 34
+    error_proyeccion: 3.056
+    error_con_fuente: 2.096
+    meses: 35
   - fuentes:
     - ipc2
     coef:
-    - 0.495
-    error_proyeccion: 3.079
-    error_con_fuente: 2.513
-    meses: 34
+    - 0.496
+    error_proyeccion: 3.056
+    error_con_fuente: 2.455
+    meses: 35
+  - fuentes:
+    - ipcl
+    coef:
+    - 0.719
+    error_proyeccion: 3.056
+    error_con_fuente: 2.456
+    meses: 35
   - fuentes:
     - propio
     coef:
-    - 0.137
-    - 0.078
-    error_proyeccion: 3.079
-    error_con_fuente: 3.017
-    meses: 34
+    - 0.138
+    - 0.084
+    error_proyeccion: 3.056
+    error_con_fuente: 2.982
+    meses: 35

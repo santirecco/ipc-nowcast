@@ -505,7 +505,7 @@ class Nowcast:
                     base_c = self.base_coherente(r, c, mes, metodo=METODO_EST_COHERENTES)
                 elif it.get("fuente") in FUENTES_COHERENTES:
                     base_c = self.base_coherente(r, c, mes, metodo="p1")
-                elif it.get("senal"):
+                elif it.get("senal") or c.endswith(".resto"):  # los "resto" no tienen columna propia en Vap
                     base_c = self.proy_comp(r, c, mes)
                 else:
                     base_c = float(proyeccion_componente(self.Vap[r][[c]], mes).iloc[0])

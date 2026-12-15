@@ -30939,3 +30939,263 @@ Codigo;Descripcion_aperturas;Clasificador;Periodo;Indice_IPC;v_m_IPC;v_i_a_IPC;R
 04.1.1;Alquiler de la vivienda;Clase;202610;12526,7851;2,4;39,1;GBA
 06.4.1;Gastos de prepagas;Clase;202610;12559,6013;2,1;34,3;GBA
 07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202610;11638,1732;2,3;45;GBA
+0;Nivel general;Nivel general y divisiones COICOP;202611;12963,8374;1,4;32;Pampeana
+0;Nivel general;Nivel general y divisiones COICOP;202611;12880,0822;0,6;33,6;Noreste
+0;Nivel general;Nivel general y divisiones COICOP;202611;12921,2854;0,6;30,8;Noroeste
+0;Nivel general;Nivel general y divisiones COICOP;202611;13091,1246;1,6;31,4;Cuyo
+0;Nivel general;Nivel general y divisiones COICOP;202611;13019,5509;2,2;30,2;Patagonia
+01;Alimentos y bebidas no alcohólicas;Nivel general y divisiones COICOP;202611;13704,6675;0,1;31,7;Pampeana
+01;Alimentos y bebidas no alcohólicas;Nivel general y divisiones COICOP;202611;13333,8023;-1,1;35,2;Noreste
+01;Alimentos y bebidas no alcohólicas;Nivel general y divisiones COICOP;202611;13145,7837;-0,7;30,9;Noroeste
+01;Alimentos y bebidas no alcohólicas;Nivel general y divisiones COICOP;202611;13729,2699;-0,5;29,6;Cuyo
+01;Alimentos y bebidas no alcohólicas;Nivel general y divisiones COICOP;202611;13195,0425;1,7;29,4;Patagonia
+02;Bebidas alcohólicas y tabaco;Nivel general y divisiones COICOP;202611;8749,1505;0,5;19,5;Pampeana
+02;Bebidas alcohólicas y tabaco;Nivel general y divisiones COICOP;202611;8774,8813;0,5;19,4;Noreste
+02;Bebidas alcohólicas y tabaco;Nivel general y divisiones COICOP;202611;8268,0911;0,4;18,4;Noroeste
+02;Bebidas alcohólicas y tabaco;Nivel general y divisiones COICOP;202611;8296,5309;0,8;19,7;Cuyo
+02;Bebidas alcohólicas y tabaco;Nivel general y divisiones COICOP;202611;8905,7512;1;20,8;Patagonia
+03;Prendas de vestir y calzado;Nivel general y divisiones COICOP;202611;8496,6191;1,1;10,5;Pampeana
+03;Prendas de vestir y calzado;Nivel general y divisiones COICOP;202611;7954,8115;3,7;13,4;Noreste
+03;Prendas de vestir y calzado;Nivel general y divisiones COICOP;202611;8116,6176;1;10,5;Noroeste
+03;Prendas de vestir y calzado;Nivel general y divisiones COICOP;202611;8078,8337;1,2;14,3;Cuyo
+03;Prendas de vestir y calzado;Nivel general y divisiones COICOP;202611;8645,8638;0,7;11,7;Patagonia
+04;Vivienda, agua, electricidad, gas y otros combustibles;Nivel general y divisiones COICOP;202611;15200,7495;4,6;55,6;Pampeana
+04;Vivienda, agua, electricidad, gas y otros combustibles;Nivel general y divisiones COICOP;202611;20551,9675;-0,2;68,4;Noreste
+04;Vivienda, agua, electricidad, gas y otros combustibles;Nivel general y divisiones COICOP;202611;19774,5562;1,7;49,8;Noroeste
+04;Vivienda, agua, electricidad, gas y otros combustibles;Nivel general y divisiones COICOP;202611;18118,5497;7;55,4;Cuyo
+04;Vivienda, agua, electricidad, gas y otros combustibles;Nivel general y divisiones COICOP;202611;19368,9446;4,6;52,1;Patagonia
+05;Equipamiento y mantenimiento del hogar;Nivel general y divisiones COICOP;202611;10440,7848;2,3;25,6;Pampeana
+05;Equipamiento y mantenimiento del hogar;Nivel general y divisiones COICOP;202611;9613,5407;2,4;21,2;Noreste
+05;Equipamiento y mantenimiento del hogar;Nivel general y divisiones COICOP;202611;10068,8125;2;24,5;Noroeste
+05;Equipamiento y mantenimiento del hogar;Nivel general y divisiones COICOP;202611;10344,8525;3,2;24,2;Cuyo
+05;Equipamiento y mantenimiento del hogar;Nivel general y divisiones COICOP;202611;10587,3147;1,7;19,4;Patagonia
+06;Salud;Nivel general y divisiones COICOP;202611;15287,882;1,6;32;Pampeana
+06;Salud;Nivel general y divisiones COICOP;202611;15184,1772;1,8;30,7;Noreste
+06;Salud;Nivel general y divisiones COICOP;202611;14932,5153;1,2;30,2;Noroeste
+06;Salud;Nivel general y divisiones COICOP;202611;15454,9616;1,9;30,8;Cuyo
+06;Salud;Nivel general y divisiones COICOP;202611;15286,2176;2,7;33,6;Patagonia
+07;Transporte;Nivel general y divisiones COICOP;202611;13882,8856;1,3;30,8;Pampeana
+07;Transporte;Nivel general y divisiones COICOP;202611;14046,9066;1,1;24,1;Noreste
+07;Transporte;Nivel general y divisiones COICOP;202611;13480,9677;1;34,6;Noroeste
+07;Transporte;Nivel general y divisiones COICOP;202611;14533,0278;0,5;34;Cuyo
+07;Transporte;Nivel general y divisiones COICOP;202611;14817,8763;1,8;31,1;Patagonia
+08;Comunicación;Nivel general y divisiones COICOP;202611;12004,6054;1,9;35,4;Pampeana
+08;Comunicación;Nivel general y divisiones COICOP;202611;11950,7761;1,9;33,9;Noreste
+08;Comunicación;Nivel general y divisiones COICOP;202611;12422,9066;1,9;34,4;Noroeste
+08;Comunicación;Nivel general y divisiones COICOP;202611;10951,8953;1,8;33;Cuyo
+08;Comunicación;Nivel general y divisiones COICOP;202611;10387,4877;1,8;32,4;Patagonia
+09;Recreación y cultura;Nivel general y divisiones COICOP;202611;12127,3413;2,4;37,9;Pampeana
+09;Recreación y cultura;Nivel general y divisiones COICOP;202611;11018,2132;3,3;31,3;Noreste
+09;Recreación y cultura;Nivel general y divisiones COICOP;202611;11425,0154;2,2;32,8;Noroeste
+09;Recreación y cultura;Nivel general y divisiones COICOP;202611;11139,0613;3,5;31,9;Cuyo
+09;Recreación y cultura;Nivel general y divisiones COICOP;202611;10325,4526;3,1;28;Patagonia
+10;Educación;Nivel general y divisiones COICOP;202611;10972,4744;1,7;37,2;Pampeana
+10;Educación;Nivel general y divisiones COICOP;202611;12000,4462;1,8;48,3;Noreste
+10;Educación;Nivel general y divisiones COICOP;202611;15360,5116;1,2;41;Noroeste
+10;Educación;Nivel general y divisiones COICOP;202611;10358,8209;2,3;38;Cuyo
+10;Educación;Nivel general y divisiones COICOP;202611;11676,8646;1,4;36,5;Patagonia
+11;Restaurantes y hoteles;Nivel general y divisiones COICOP;202611;15930,0421;1,2;33,6;Pampeana
+11;Restaurantes y hoteles;Nivel general y divisiones COICOP;202611;15427,3202;1,8;34,9;Noreste
+11;Restaurantes y hoteles;Nivel general y divisiones COICOP;202611;16277,5447;1;31,2;Noroeste
+11;Restaurantes y hoteles;Nivel general y divisiones COICOP;202611;16074,6535;1,6;28,4;Cuyo
+11;Restaurantes y hoteles;Nivel general y divisiones COICOP;202611;15895,1038;1,2;27,9;Patagonia
+12;Bienes y servicios varios;Nivel general y divisiones COICOP;202611;12275,3714;2;30,1;Pampeana
+12;Bienes y servicios varios;Nivel general y divisiones COICOP;202611;12482,3723;2,5;29,1;Noreste
+12;Bienes y servicios varios;Nivel general y divisiones COICOP;202611;11941,8975;1,1;27,1;Noroeste
+12;Bienes y servicios varios;Nivel general y divisiones COICOP;202611;12507,3145;1,5;29;Cuyo
+12;Bienes y servicios varios;Nivel general y divisiones COICOP;202611;12994,1774;2;26,1;Patagonia
+01.1;Alimentos;Grupos;202611;13877,5498;-0,1;32,4;Pampeana
+01.1;Alimentos;Grupos;202611;13642,3133;-1,2;36,3;Noreste
+01.1;Alimentos;Grupos;202611;13501,995;-0,9;31,6;Noroeste
+01.1;Alimentos;Grupos;202611;13874,2857;-0,8;30,1;Cuyo
+01.1;Alimentos;Grupos;202611;13183,299;1,7;30;Patagonia
+01.2;Bebidas no alcohólicas;Grupos;202611;12181,4066;1,5;25;Pampeana
+01.2;Bebidas no alcohólicas;Grupos;202611;10647,2982;0,4;24;Noreste
+01.2;Bebidas no alcohólicas;Grupos;202611;10668,3288;1,5;24,9;Noroeste
+01.2;Bebidas no alcohólicas;Grupos;202611;12476,7748;2,9;24,8;Cuyo
+01.2;Bebidas no alcohólicas;Grupos;202611;13304,4852;1,6;24,9;Patagonia
+02.1;Bebidas alcohólicas;Grupos;202611;8851,8194;1,1;14,9;Pampeana
+02.1;Bebidas alcohólicas;Grupos;202611;9241,1537;0,9;17;Noreste
+02.1;Bebidas alcohólicas;Grupos;202611;8181,0328;1;12,8;Noroeste
+02.1;Bebidas alcohólicas;Grupos;202611;8159,8513;2,2;13,6;Cuyo
+02.1;Bebidas alcohólicas;Grupos;202611;9353,5684;2,4;17,5;Patagonia
+02.2;Tabaco;Grupos;202611;8657,4803;0;24;Pampeana
+02.2;Tabaco;Grupos;202611;8181,7798;0;23,1;Noreste
+02.2;Tabaco;Grupos;202611;8335,9994;0;23,1;Noroeste
+02.2;Tabaco;Grupos;202611;8387,0634;0;24;Cuyo
+02.2;Tabaco;Grupos;202611;8607,8166;0;23,4;Patagonia
+03.1;Prendas de vestir y materiales;Grupos;202611;8721,1685;1,1;11,1;Pampeana
+03.1;Prendas de vestir y materiales;Grupos;202611;8274,7379;4,4;13,1;Noreste
+03.1;Prendas de vestir y materiales;Grupos;202611;8481,0593;0,7;9,2;Noroeste
+03.1;Prendas de vestir y materiales;Grupos;202611;7798,9172;1,5;14,5;Cuyo
+03.1;Prendas de vestir y materiales;Grupos;202611;8839,7759;0,8;10,4;Patagonia
+03.2;Calzado;Grupos;202611;7869,843;1,1;8,6;Pampeana
+03.2;Calzado;Grupos;202611;7252,3032;1,9;13,9;Noreste
+03.2;Calzado;Grupos;202611;7352,6765;1,8;13,9;Noroeste
+03.2;Calzado;Grupos;202611;8818,715;0,4;13,8;Cuyo
+03.2;Calzado;Grupos;202611;8195,906;0,5;15;Patagonia
+04.1;Alquiler de la vivienda y gastos conexos;Grupos;202611;12250,8764;2,1;49,4;Pampeana
+04.1;Alquiler de la vivienda y gastos conexos;Grupos;202611;12205,0911;2;57,8;Noreste
+04.1;Alquiler de la vivienda y gastos conexos;Grupos;202611;10750,7413;1,8;49,9;Noroeste
+04.1;Alquiler de la vivienda y gastos conexos;Grupos;202611;11993,2769;2,4;47,6;Cuyo
+04.1;Alquiler de la vivienda y gastos conexos;Grupos;202611;11765,5252;1,1;63,8;Patagonia
+04.5;Electricidad, gas y otros combustibles;Grupos;202611;21087,8785;7,5;70,1;Pampeana
+04.5;Electricidad, gas y otros combustibles;Grupos;202611;28406,7758;-2,3;81,3;Noreste
+04.5;Electricidad, gas y otros combustibles;Grupos;202611;27218,0048;1,7;53,6;Noroeste
+04.5;Electricidad, gas y otros combustibles;Grupos;202611;28357,0938;10,7;68,6;Cuyo
+04.5;Electricidad, gas y otros combustibles;Grupos;202611;33663,3389;8,4;61,5;Patagonia
+05.6;bienes y servicios para la conservación del hogar;Grupos;202611;11136,941;3,2;33,1;Pampeana
+05.6;bienes y servicios para la conservación del hogar;Grupos;202611;11048,3019;3,4;33,2;Noreste
+05.6;bienes y servicios para la conservación del hogar;Grupos;202611;11061,6326;3,2;33,5;Noroeste
+05.6;bienes y servicios para la conservación del hogar;Grupos;202611;10920,6885;3,8;33,1;Cuyo
+05.6;bienes y servicios para la conservación del hogar;Grupos;202611;11211,5721;3,3;31,3;Patagonia
+06.1;Productos medicinales, artefactos y equipos para la salud;Grupos;202611;17074,253;1,7;29,7;Pampeana
+06.1;Productos medicinales, artefactos y equipos para la salud;Grupos;202611;16672,3871;1,9;29,7;Noreste
+06.1;Productos medicinales, artefactos y equipos para la salud;Grupos;202611;16601,7237;1,4;28,1;Noroeste
+06.1;Productos medicinales, artefactos y equipos para la salud;Grupos;202611;16562,658;1,9;29,1;Cuyo
+06.1;Productos medicinales, artefactos y equipos para la salud;Grupos;202611;16983,8294;2,5;27,5;Patagonia
+07.1;Adquisición de vehículos;Grupos;202611;14784,2162;1;12,4;Pampeana
+07.1;Adquisición de vehículos;Grupos;202611;13684,8468;2,1;8,4;Noreste
+07.1;Adquisición de vehículos;Grupos;202611;14793,909;0,6;8,6;Noroeste
+07.1;Adquisición de vehículos;Grupos;202611;15957,9052;0,6;14,3;Cuyo
+07.1;Adquisición de vehículos;Grupos;202611;15817,6356;1,3;16,3;Patagonia
+07.2;Funcionamiento de equipos de transporte personal;Grupos;202611;12299,1645;1,2;35,5;Pampeana
+07.2;Funcionamiento de equipos de transporte personal;Grupos;202611;12560,7576;0,8;36,9;Noreste
+07.2;Funcionamiento de equipos de transporte personal;Grupos;202611;12286,8756;1,1;38,5;Noroeste
+07.2;Funcionamiento de equipos de transporte personal;Grupos;202611;11884,5135;0,5;39,6;Cuyo
+07.2;Funcionamiento de equipos de transporte personal;Grupos;202611;15024,7165;1,4;42,6;Patagonia
+07.3;Transporte público;Grupos;202611;16992,4275;1,9;51,6;Pampeana
+07.3;Transporte público;Grupos;202611;18287,6518;0,4;23,2;Noreste
+07.3;Transporte público;Grupos;202611;14876,0941;1,1;52,3;Noroeste
+07.3;Transporte público;Grupos;202611;20769,515;0,5;49,6;Cuyo
+07.3;Transporte público;Grupos;202611;12289,7964;4,3;43,3;Patagonia
+08.3;Servicios  de telefonía e internet;Grupos;202611;11806,2509;1,9;35,4;Pampeana
+08.3;Servicios  de telefonía e internet;Grupos;202611;11117,5327;1,7;34,2;Noreste
+08.3;Servicios  de telefonía e internet;Grupos;202611;12019,8511;1,7;34,5;Noroeste
+08.3;Servicios  de telefonía e internet;Grupos;202611;10621,8012;1,8;34,3;Cuyo
+08.3;Servicios  de telefonía e internet;Grupos;202611;9924,1325;1,7;31,6;Patagonia
+09.4;Servicios recreativos y culturales;Grupos;202611;11595,8655;-1,3;45,8;Pampeana
+09.4;Servicios recreativos y culturales;Grupos;202611;9383,3472;2,6;33,9;Noreste
+09.4;Servicios recreativos y culturales;Grupos;202611;11894,1849;3,7;38,1;Noroeste
+09.4;Servicios recreativos y culturales;Grupos;202611;9882,0773;2,8;28,9;Cuyo
+09.4;Servicios recreativos y culturales;Grupos;202611;8345,8678;2,5;25,7;Patagonia
+09.5;Periódicos, diarios, revistas, libros y artículos de papelería;Grupos;202611;14335,7749;1,8;40,5;Pampeana
+09.5;Periódicos, diarios, revistas, libros y artículos de papelería;Grupos;202611;14725,701;3,7;29,6;Noreste
+09.5;Periódicos, diarios, revistas, libros y artículos de papelería;Grupos;202611;12962,0746;-0,3;26,9;Noroeste
+09.5;Periódicos, diarios, revistas, libros y artículos de papelería;Grupos;202611;14144,8088;0,2;31,2;Cuyo
+09.5;Periódicos, diarios, revistas, libros y artículos de papelería;Grupos;202611;13367,3375;2,2;28,6;Patagonia
+11.1;Restaurantes y comidas fuera del hogar;Grupos;202611;16116,6239;1;33,9;Pampeana
+11.1;Restaurantes y comidas fuera del hogar;Grupos;202611;15547,0007;1,7;35,2;Noreste
+11.1;Restaurantes y comidas fuera del hogar;Grupos;202611;16402,2274;0,9;31,4;Noroeste
+11.1;Restaurantes y comidas fuera del hogar;Grupos;202611;16357,777;1,4;28,7;Cuyo
+11.1;Restaurantes y comidas fuera del hogar;Grupos;202611;16081,7885;1;28,1;Patagonia
+12.1;Cuidado personal;Grupos;202611;12938,8512;1,8;29,5;Pampeana
+12.1;Cuidado personal;Grupos;202611;12736,5934;2,4;28,3;Noreste
+12.1;Cuidado personal;Grupos;202611;12007,3717;1;26,9;Noroeste
+12.1;Cuidado personal;Grupos;202611;12377,9312;1,1;27,3;Cuyo
+12.1;Cuidado personal;Grupos;202611;13235,387;1,7;24,6;Patagonia
+01.1.1;Pan y cereales;Clase;202611;12781,5473;1,6;25;Pampeana
+01.1.1;Pan y cereales;Clase;202611;10369,8115;0,8;22;Noreste
+01.1.1;Pan y cereales;Clase;202611;11696,3556;0,8;22,7;Noroeste
+01.1.1;Pan y cereales;Clase;202611;12349,3905;1,3;24,2;Cuyo
+01.1.1;Pan y cereales;Clase;202611;12241,0503;2;22,9;Patagonia
+01.1.2;Carnes y derivados;Clase;202611;14921,5398;0,3;33,6;Pampeana
+01.1.2;Carnes y derivados;Clase;202611;15636,141;0;39,5;Noreste
+01.1.2;Carnes y derivados;Clase;202611;14832,3244;0;31,7;Noroeste
+01.1.2;Carnes y derivados;Clase;202611;14490,723;0,2;26,9;Cuyo
+01.1.2;Carnes y derivados;Clase;202611;13152,0804;1,2;30,7;Patagonia
+01.1.4;Leche, productos lácteos y huevos;Clase;202611;12839,9903;1,3;22,8;Pampeana
+01.1.4;Leche, productos lácteos y huevos;Clase;202611;12668,9555;1;24,8;Noreste
+01.1.4;Leche, productos lácteos y huevos;Clase;202611;11919,8409;1,7;20,4;Noroeste
+01.1.4;Leche, productos lácteos y huevos;Clase;202611;12660,9681;2,6;20,8;Cuyo
+01.1.4;Leche, productos lácteos y huevos;Clase;202611;13708,6288;1,8;20,9;Patagonia
+01.1.5;Aceites, grasas y manteca;Clase;202611;13919,6761;1,3;25,4;Pampeana
+01.1.5;Aceites, grasas y manteca;Clase;202611;15182,8278;0,2;31,3;Noreste
+01.1.5;Aceites, grasas y manteca;Clase;202611;15788,5431;1,1;26,6;Noroeste
+01.1.5;Aceites, grasas y manteca;Clase;202611;15286,7037;2,8;26,5;Cuyo
+01.1.5;Aceites, grasas y manteca;Clase;202611;14220,1196;1,2;25,1;Patagonia
+01.1.6;Frutas;Clase;202611;12205,0346;1,8;14,4;Pampeana
+01.1.6;Frutas;Clase;202611;11629,8178;0,6;18,3;Noreste
+01.1.6;Frutas;Clase;202611;11292,6125;2,3;12,4;Noroeste
+01.1.6;Frutas;Clase;202611;12000,6261;3,7;6,5;Cuyo
+01.1.6;Frutas;Clase;202611;12063,8768;2,5;17,1;Patagonia
+01.1.7;Verduras, tubérculos y legumbres;Clase;202611;14954,1859;-6,7;71,7;Pampeana
+01.1.7;Verduras, tubérculos y legumbres;Clase;202611;14532,3562;-11,3;74,7;Noreste
+01.1.7;Verduras, tubérculos y legumbres;Clase;202611;14806,0592;-9,9;74,9;Noroeste
+01.1.7;Verduras, tubérculos y legumbres;Clase;202611;17316,5767;-11,1;80,9;Cuyo
+01.1.7;Verduras, tubérculos y legumbres;Clase;202611;14981,4055;3,1;66,2;Patagonia
+01.1.8;Azúcar, dulces, chocolate, golosinas, etc.;Clase;202611;13089,4681;1,4;29;Pampeana
+01.1.8;Azúcar, dulces, chocolate, golosinas, etc.;Clase;202611;12085,2452;0,8;33,9;Noreste
+01.1.8;Azúcar, dulces, chocolate, golosinas, etc.;Clase;202611;12248,9524;-0,6;29,2;Noroeste
+01.1.8;Azúcar, dulces, chocolate, golosinas, etc.;Clase;202611;12479,1606;0,7;26,8;Cuyo
+01.1.8;Azúcar, dulces, chocolate, golosinas, etc.;Clase;202611;12753,3536;1,7;27,1;Patagonia
+01.2.1;Café, té, yerba y cacao;Clase;202611;11617,9692;1,5;16,8;Pampeana
+01.2.1;Café, té, yerba y cacao;Clase;202611;9928,6939;0,9;18,1;Noreste
+01.2.1;Café, té, yerba y cacao;Clase;202611;11282,3719;1,2;16,1;Noroeste
+01.2.1;Café, té, yerba y cacao;Clase;202611;12177,8033;3,1;17,6;Cuyo
+01.2.1;Café, té, yerba y cacao;Clase;202611;11965,2199;0,8;15,1;Patagonia
+01.2.2;Aguas minerales, bebidas gaseosas y jugos;Clase;202611;12403,0273;1,5;28,3;Pampeana
+01.2.2;Aguas minerales, bebidas gaseosas y jugos;Clase;202611;10894,0215;0,3;26;Noreste
+01.2.2;Aguas minerales, bebidas gaseosas y jugos;Clase;202611;10563,5934;1,5;26,6;Noroeste
+01.2.2;Aguas minerales, bebidas gaseosas y jugos;Clase;202611;12563,5731;2,9;26,9;Cuyo
+01.2.2;Aguas minerales, bebidas gaseosas y jugos;Clase;202611;13776,5129;1,8;28,2;Patagonia
+04.1.1;Alquiler de la vivienda;Clase;202611;12789,8253;2,1;49,8;Pampeana
+04.1.1;Alquiler de la vivienda;Clase;202611;12563,3774;2;58,2;Noreste
+04.1.1;Alquiler de la vivienda;Clase;202611;11011,5565;1,8;50,2;Noroeste
+04.1.1;Alquiler de la vivienda;Clase;202611;12193,6379;2,4;47,7;Cuyo
+04.1.1;Alquiler de la vivienda;Clase;202611;11898,5071;1,1;64,1;Patagonia
+06.4.1;Gastos de prepagas;Clase;202611;12598,4349;1,9;34,2;Pampeana
+06.4.1;Gastos de prepagas;Clase;202611;11267,4585;1,8;36,7;Noreste
+06.4.1;Gastos de prepagas;Clase;202611;10820,9064;1,8;30,6;Noroeste
+06.4.1;Gastos de prepagas;Clase;202611;12671,6562;2,8;36;Cuyo
+06.4.1;Gastos de prepagas;Clase;202611;12806,4862;2,4;31,7;Patagonia
+07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202611;12303,6745;1,1;38,6;Pampeana
+07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202611;12610,9135;0,8;39,5;Noreste
+07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202611;12293,9524;1;40,9;Noroeste
+07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202611;11975,0174;0,7;43,9;Cuyo
+07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202611;15391,5122;1,7;47;Patagonia
+0;Nivel general;Nivel general y divisiones COICOP;202611;12995,8494;1,8;32,1;GBA
+01;Alimentos y bebidas no alcohólicas;Nivel general y divisiones COICOP;202611;13775,0457;0,2;30,5;GBA
+02;Bebidas alcohólicas y tabaco;Nivel general y divisiones COICOP;202611;8856,2153;0,7;20,5;GBA
+03;Prendas de vestir y calzado;Nivel general y divisiones COICOP;202611;8937,6088;1,5;10,7;GBA
+04;Vivienda, agua, electricidad, gas y otros combustibles;Nivel general y divisiones COICOP;202611;13916,7764;3;45,9;GBA
+05;Equipamiento y mantenimiento del hogar;Nivel general y divisiones COICOP;202611;10395,5051;2,9;26,2;GBA
+06;Salud;Nivel general y divisiones COICOP;202611;14091,1293;2,4;33,8;GBA
+07;Transporte;Nivel general y divisiones COICOP;202611;13243,5115;1,9;34,3;GBA
+08;Comunicación;Nivel general y divisiones COICOP;202611;12699,2384;2,3;37,8;GBA
+09;Recreación y cultura;Nivel general y divisiones COICOP;202611;12319,8534;2,8;33,8;GBA
+10;Educación;Nivel general y divisiones COICOP;202611;12976,9482;1,9;38,9;GBA
+11;Restaurantes y hoteles;Nivel general y divisiones COICOP;202611;15730,06;2,3;32,8;GBA
+12;Bienes y servicios varios;Nivel general y divisiones COICOP;202611;13043,7536;1,8;34,3;GBA
+01.1;Alimentos;Grupos;202611;14063,988;0;31,2;GBA
+01.2;Bebidas no alcohólicas;Grupos;202611;11882,8881;1,7;25,6;GBA
+02.1;Bebidas alcohólicas;Grupos;202611;9534,2552;1,5;17,6;GBA
+02.2;Tabaco;Grupos;202611;8336,2043;0;23;GBA
+03.1;Prendas de vestir y materiales;Grupos;202611;9108,9432;1,7;9,9;GBA
+03.2;Calzado;Grupos;202611;8432,9461;0,6;13,2;GBA
+04.1;Alquiler de la vivienda y gastos conexos;Grupos;202611;10238,7447;1,9;39,2;GBA
+04.3;Mantenimiento y reparación de la vivienda;Grupos;202611;13577,1442;1,4;29,6;GBA
+04.5;Electricidad, gas y otros combustibles;Grupos;202611;22009,0086;4,7;60,8;GBA
+05.6;bienes y servicios para la conservación del hogar;Grupos;202611;11013,3278;4,2;34,9;GBA
+06.1;Productos medicinales, artefactos y equipos para la salud;Grupos;202611;16349,4965;2,4;30,8;GBA
+07.1;Adquisición de vehículos;Grupos;202611;16071,3252;0,1;11,1;GBA
+07.2;Funcionamiento de equipos de transporte personal;Grupos;202611;12423,6737;1,2;36,4;GBA
+07.3;Transporte público;Grupos;202611;12532,6358;4,4;57,2;GBA
+08.3;Servicios  de telefonía e internet;Grupos;202611;12652,3896;2,2;37,9;GBA
+09.1;Equipos audiovisuales, fotográficos y de procesamiento de la información;Grupos;202611;9279,8244;2;35,1;GBA
+09.4;Servicios recreativos y culturales;Grupos;202611;12674,2271;1,7;39,8;GBA
+09.5;Periódicos, diarios, revistas, libros y artículos de papelería;Grupos;202611;14870,3293;2,1;31,9;GBA
+11.1;Restaurantes y comidas fuera del hogar;Grupos;202611;16008,3142;2,1;33,2;GBA
+12.1;Cuidado personal;Grupos;202611;13001,2092;1,5;32,8;GBA
+01.1.1;Pan y cereales;Clase;202611;13074,8763;1,5;28,1;GBA
+01.1.2;Carnes y derivados;Clase;202611;14786,4399;0;30,2;GBA
+01.1.4;Leche, productos lácteos y huevos;Clase;202611;14022,0497;2,2;24,6;GBA
+01.1.5;Aceites, grasas y manteca;Clase;202611;14497,2193;1,4;29,4;GBA
+01.1.6;Frutas;Clase;202611;11875,8256;2,9;4,9;GBA
+01.1.7;Verduras, tubérculos y legumbres;Clase;202611;16000,8362;-7,2;70,3;GBA
+01.1.8;Azúcar, dulces, chocolate, golosinas, etc.;Clase;202611;12516,1721;1,7;32,8;GBA
+01.2.1;Café, té, yerba y cacao;Clase;202611;12525,3856;1,3;21,9;GBA
+01.2.2;Aguas minerales, bebidas gaseosas y jugos;Clase;202611;11702,7193;1,9;26,7;GBA
+04.1.1;Alquiler de la vivienda;Clase;202611;12766,4043;1,9;37,7;GBA
+06.4.1;Gastos de prepagas;Clase;202611;12844,6619;2,3;34,5;GBA
+07.2.2;Combustibles y lubricantes para vehículos de uso del hogar;Clase;202611;11765,494;1,1;41,6;GBA
