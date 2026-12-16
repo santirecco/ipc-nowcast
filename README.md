@@ -364,8 +364,16 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
     la Ciudad da 1,34 (−0,18) porque la Ciudad midió ropa −1,2% y alimentos +0,1% contra 1,45% y 0,21% de INDEC GBA.
     En la historia la Ciudad anticipa mejor que el modelo justo en esos rubros (alimentos 0,40 contra 0,75; ropa 0,84
     contra 1,26), así que los pesos de la víspera no se tocan (ropa pasa sola de 1,00 a 0,95).
-  - *Zona Fría*: la tarea semanal de regulados ahora busca también cambios de régimen de subsidios por zona (Zona
-    Fría, tarifa social, bloques subsidiados) y los carga en `subsidios_gas.csv` como brecha de factura.
+  - *Tablero: las correcciones estadísticas a la vista.* `nowcast.py` descartaba de `ultimo_informacion.csv` las
+    correcciones que se conocen el día 1 sin precios del mes (arrastre del mayorista, inercia del propio rubro), y
+    el tablero las sumaba en silencio a la "historia". En dic-26 eso escondía la más grande de alimentos (verduras
+    −17% por el arrastre del Mercado Central, −1,0 pp del rubro) y la cuenta del rubro no cerraba a la vista. Ahora
+    se guardan con la marca `estadistica` y la medición por rubro del JSON público las muestra como "Estimado sin
+    precios de este mes" (sin sumar a lo medido). `informacion.csv` sigue sin ellas, porque el tablero del artifact
+    parte de "sin datos del mes", que ya las incluye. El pronóstico no cambia.
+  - *Zona Fría* (pendiente): sumar a la tarea semanal de regulados la búsqueda de cambios de régimen de subsidios
+    por zona (Zona Fría, tarifa social, bloques subsidiados), cargados en `subsidios_gas.csv` como brecha de factura
+    (brecha = 2 × aumento % de la factura promedio de gas de la región). Falta aprobar el cambio de la tarea.
   - *Tiendas en prueba paralela* (`tiendas.py`, `scripts/indice_tiendas.py`, paso diario sin efecto en el pronóstico):
     índice diario por rubro (ropa, calzado, electro, hogar) con el precio de lista; el precio final queda de referencia
     porque lo dominan las promociones (Black Friday 27 a 29-nov: 95-100% de los productos de Legacy, Tascani y Port Said

@@ -1,25 +1,31 @@
 region,componente,fuente,valor,parte,aditivo,detalle,division,proyeccion_estadistica,con_informacion,peso_en_division,efecto_en_division_pp,estadistica,senal,peso_celda_%,efecto_nacional_pp
-Noroeste,01.1.1,arrastre del mes anterior,0.1667,0.3000,True,"Pan francés Tucumán (Centro Industriales Panaderos, +5%)",01,1.6658,1.7158,0.1727,0.0086,,,2.3888,0.0002
-Cuyo,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.4056,4.2631,0.6081,1.7377,,,0.1173,0.0020
-Cuyo,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,3.8317,3.2030,0.6979,-0.4388,,,0.6370,-0.0028
-Cuyo,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.6489,2.3300,0.2992,0.2038,,,0.4528,0.0009
-GBA,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.2135,4.2439,0.5327,1.6144,,,1.0099,0.0163
-GBA,04.5,calendario de regulados,2.2137,0.9500,,"Electricidad AMBA (Edenor 2,21%, Edesur 2,14%; promedio, Res. ENRGE 1035 y 1036/2026); Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,2.5358,2.2298,0.5114,-0.1565,,,5.0686,-0.0079
-GBA,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.7895,2.3300,0.4380,0.2367,,,4.3196,0.0102
-GBA,07.3,calendario de regulados,2.7858,0.9500,,"Colectivos CABA (+4,2%, mínimo $996,60) y Provincia de Bs. As. (+5,7%, mínimo $1.348,71), promedio; Colectivos de jurisdicción nacional AMBA (sin aumento, mínimo $742,81); Subte de Buenos Aires ($1.887 a $1.966; fórmula 2% + IPC octubre 2,2%); Trenes metropolitanos AMBA (sin cambios; $450/$640/$790 con SUBE registrada)",07,3.4737,2.8202,0.3286,-0.2148,,,5.3427,-0.0115
-GBA,10,calendario de regulados,2.8500,0.5000,,"Cuotas de colegios privados (CABA 2,7%, Provincia hasta 3%)",10,1.0500,1.9500,1.0000,0.9000,,,1.3625,0.0123
-Noreste,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.4367,4.2662,0.4104,1.1612,,,0.1112,0.0013
-Noreste,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,1.4464,1.7718,0.7020,0.2285,,,0.5806,0.0013
-Noreste,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.6395,2.3300,0.3311,0.2286,,,0.2784,0.0006
-Noroeste,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.1515,4.2377,0.5664,1.7480,,,0.1356,0.0024
-Noroeste,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,1.7197,1.9358,0.7801,0.1686,,,0.7256,0.0012
-Noroeste,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.0636,2.3300,0.2777,0.3517,,,0.4950,0.0017
-Pampeana,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.3283,4.2554,0.5228,1.5302,,,0.8665,0.0133
-Pampeana,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,3.7350,3.1450,0.6455,-0.3808,,,3.4340,-0.0131
-Pampeana,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.5126,2.3300,0.3690,0.3016,,,3.2530,0.0098
-Patagonia,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.2538,4.2480,0.5804,1.7378,,,0.1085,0.0019
-Patagonia,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,3.7067,3.1280,0.6808,-0.3940,,,0.6771,-0.0027
-Patagonia,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.3608,2.3300,0.4428,0.4292,,,0.2630,0.0011
+Noroeste,01.1.1,arrastre del mes anterior,0.1667,0.3000,True,"Pan francés Tucumán (Centro Industriales Panaderos, +5%)",01,1.6658,1.7158,0.1727,0.0086,False,,2.3888,0.0002
+Cuyo,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.4056,4.2631,0.6081,1.7377,False,,0.1173,0.0020
+Cuyo,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,3.8317,3.2030,0.6979,-0.4388,False,,0.6370,-0.0028
+Cuyo,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.6489,2.3300,0.2992,0.2038,False,,0.4528,0.0009
+GBA,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.2135,4.2439,0.5327,1.6144,False,,1.0099,0.0163
+GBA,04.5,calendario de regulados,2.2137,0.9500,,"Electricidad AMBA (Edenor 2,21%, Edesur 2,14%; promedio, Res. ENRGE 1035 y 1036/2026); Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,2.5358,2.2298,0.5114,-0.1565,False,,5.0686,-0.0079
+GBA,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.7895,2.3300,0.4380,0.2367,False,,4.3196,0.0102
+GBA,07.3,calendario de regulados,2.7858,0.9500,,"Colectivos CABA (+4,2%, mínimo $996,60) y Provincia de Bs. As. (+5,7%, mínimo $1.348,71), promedio; Colectivos de jurisdicción nacional AMBA (sin aumento, mínimo $742,81); Subte de Buenos Aires ($1.887 a $1.966; fórmula 2% + IPC octubre 2,2%); Trenes metropolitanos AMBA (sin cambios; $450/$640/$790 con SUBE registrada)",07,3.4737,2.8202,0.3286,-0.2148,False,,5.3427,-0.0115
+GBA,10,calendario de regulados,2.8500,0.5000,,"Cuotas de colegios privados (CABA 2,7%, Provincia hasta 3%)",10,1.0500,1.9500,1.0000,0.9000,False,,1.3625,0.0123
+Noreste,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.4367,4.2662,0.4104,1.1612,False,,0.1112,0.0013
+Noreste,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,1.4464,1.7718,0.7020,0.2285,False,,0.5806,0.0013
+Noreste,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.6395,2.3300,0.3311,0.2286,False,,0.2784,0.0006
+Noroeste,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.1515,4.2377,0.5664,1.7480,False,,0.1356,0.0024
+Noroeste,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,1.7197,1.9358,0.7801,0.1686,False,,0.7256,0.0012
+Noroeste,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.0636,2.3300,0.2777,0.3517,False,,0.4950,0.0017
+Pampeana,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.3283,4.2554,0.5228,1.5302,False,,0.8665,0.0133
+Pampeana,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,3.7350,3.1450,0.6455,-0.3808,False,,3.4340,-0.0131
+Pampeana,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.5126,2.3300,0.3690,0.3016,False,,3.2530,0.0098
+Patagonia,02.2,calendario de regulados,4.5806,0.9000,,"Cigarrillos Massalin (promedio 7,1%, rango 4,4% a 11,1%; BAT sin dato)",02,1.2538,4.2480,0.5804,1.7378,False,,0.1085,0.0019
+Patagonia,04.5,calendario de regulados,2.2600,0.4000,,"Gas natural por redes (promedio nacional 2,26%; cuadros oficializados por ENRGE, Res. 1009/2026 Metrogas y 1014/2026 Naturgy NOA)",04,3.7067,3.1280,0.6808,-0.3940,False,,0.6771,-0.0027
+Patagonia,06.4.1,calendario de regulados,2.3300,1.0000,,"Prepagas (OSDE 2,2-2,4%, Swiss Medical 2,5%, Galeno 2,2%; Medifé sin dato; promedio)",06,1.3608,2.3300,0.4428,0.4292,False,,0.2630,0.0011
+GBA,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),1.4504,1.0000,,,01,1.0850,1.4504,0.1356,0.0496,True,True,11.2423,0.0056
+Pampeana,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),1.4141,1.0000,,,01,0.3847,1.4141,0.1658,0.1707,True,True,10.2318,0.0175
+Noreste,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.7366,1.0000,,,01,-0.7107,0.7366,0.1483,0.2146,True,True,1.6392,0.0035
+Noroeste,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.6657,1.0000,,,01,-0.9683,0.6657,0.1727,0.2821,True,True,2.3888,0.0067
+Cuyo,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),1.0246,1.0000,,,01,0.1032,1.0246,0.1809,0.1667,True,True,1.5445,0.0026
+Patagonia,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),1.6764,1.0000,,,01,1.7313,1.6764,0.1652,-0.0091,True,True,1.2581,-0.0001
 GBA,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago),1.5712,1.0000,,"Cortes de carne fresca en góndola (SEPA) −0,2% en lo que va del mes; hacienda (Cañuelas) −1,6% este mes y −1,6% el anterior",01,5.5942,1.5712,0.3210,-1.2913,False,True,11.2423,-0.1452
 Pampeana,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago),1.7919,1.0000,,"Cortes de carne fresca en góndola (SEPA) +0,1% en lo que va del mes; hacienda (Cañuelas) −1,6% este mes y −1,6% el anterior",01,6.0935,1.7919,0.3738,-1.6081,False,True,10.2318,-0.1645
 Noreste,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago),1.3407,1.0000,,"Cortes de carne fresca en góndola (SEPA) −0,2% en lo que va del mes; hacienda (Cañuelas) −1,6% este mes y −1,6% el anterior",01,5.0727,1.3407,0.4415,-1.6478,False,True,1.6392,-0.0270
@@ -32,12 +38,24 @@ Noreste,01.1.4,Góndolas (SEPA),0.3877,1.0000,,"Góndolas de todo el país (SEPA
 Noroeste,01.1.4,Góndolas (SEPA),0.1676,1.0000,,"Góndolas de todo el país (SEPA) +1,1% en lo que va del mes",01,-1.0809,0.1676,0.1018,0.1271,False,True,2.3888,0.0030
 Cuyo,01.1.4,Góndolas (SEPA),0.7013,1.0000,,"Góndolas de todo el país (SEPA) +1,2% en lo que va del mes",01,0.0055,0.7013,0.1174,0.0817,False,True,1.5445,0.0013
 Patagonia,01.1.4,Góndolas (SEPA),0.5589,1.0000,,"Góndolas de todo el país (SEPA) +0,9% en lo que va del mes",01,0.0523,0.5589,0.1371,0.0694,False,True,1.2581,0.0009
+GBA,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.6395,1.0000,,,01,-0.2534,0.6395,0.0387,0.0346,True,True,11.2423,0.0039
+Pampeana,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.5502,1.0000,,,01,-0.6900,0.5502,0.0406,0.0504,True,True,10.2318,0.0052
+Noreste,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.9125,1.0000,,,01,0.2884,0.9125,0.0344,0.0215,True,True,1.6392,0.0004
+Noroeste,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.5987,1.0000,,,01,-1.1281,0.5987,0.0301,0.0520,True,True,2.3888,0.0012
+Cuyo,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),1.2424,1.0000,,,01,-0.6784,1.2424,0.0303,0.0583,True,True,1.5445,0.0009
+Patagonia,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.7556,1.0000,,,01,1.1865,0.7556,0.0404,-0.0174,True,True,1.2581,-0.0002
 GBA,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,-1.7425,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,0.1689,-1.7425,0.0490,-0.0937,False,True,11.2423,-0.0105
 Pampeana,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,0.0975,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,2.0177,0.0975,0.0436,-0.0838,False,True,10.2318,-0.0086
 Noreste,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,0.5381,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,2.4585,0.5381,0.0372,-0.0715,False,True,1.6392,-0.0012
 Noroeste,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,4.2669,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,5.7135,4.2669,0.0364,-0.0527,False,True,2.3888,-0.0013
 Cuyo,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,2.5734,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,1.8346,2.5734,0.0343,0.0253,False,True,1.5445,0.0004
 Patagonia,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,5.8892,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,2.9239,5.8892,0.0461,0.1366,False,True,1.2581,0.0017
+GBA,01.1.7,Arrastre mayorista del mes anterior,-18.1631,1.0000,,"El mayorista terminó el mes pasado −37,5% respecto de cómo lo empezó",01,-8.9468,-18.1631,0.1120,-1.0320,True,True,11.2423,-0.1160
+Pampeana,01.1.7,Arrastre mayorista del mes anterior,-16.7906,1.0000,,"El mayorista terminó el mes pasado −37,5% respecto de cómo lo empezó",01,-7.9485,-16.7906,0.1133,-1.0019,True,True,10.2318,-0.1025
+Noreste,01.1.7,Arrastre mayorista del mes anterior,-11.3877,1.0000,,"El mayorista terminó el mes pasado −37,5% respecto de cómo lo empezó",01,-3.3360,-11.3877,0.1124,-0.9047,True,True,1.6392,-0.0148
+Noroeste,01.1.7,Arrastre mayorista del mes anterior,-14.3344,1.0000,,"El mayorista terminó el mes pasado −37,5% respecto de cómo lo empezó",01,-6.2229,-14.3344,0.1171,-0.9502,True,True,2.3888,-0.0227
+Cuyo,01.1.7,Arrastre mayorista del mes anterior,-23.1964,1.0000,,"El mayorista terminó el mes pasado −37,5% respecto de cómo lo empezó",01,-14.1991,-23.1964,0.1257,-1.1307,True,True,1.5445,-0.0175
+Patagonia,01.1.7,Arrastre mayorista del mes anterior,-15.8886,1.0000,,"El mayorista terminó el mes pasado −37,5% respecto de cómo lo empezó",01,-5.6983,-15.8886,0.1127,-1.1480,True,True,1.2581,-0.0144
 GBA,01.1.8,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4772,1.0000,,"Góndolas de todo el país (SEPA) +1,0% en lo que va del mes",01,1.5975,1.4772,0.0608,-0.0073,False,True,11.2423,-0.0008
 Pampeana,01.1.8,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4736,1.0000,,"Góndolas de todo el país (SEPA) +0,9% en lo que va del mes",01,1.7106,1.4736,0.0455,-0.0108,False,True,10.2318,-0.0011
 Noreste,01.1.8,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.5860,1.0000,,"Góndolas de todo el país (SEPA) +1,3% en lo que va del mes",01,1.8452,1.5860,0.0267,-0.0069,False,True,1.6392,-0.0001
@@ -68,6 +86,30 @@ Noreste,02.2,Aumentos anunciados (listas de precios y tarifas),0.1416,0.1000,,,0
 Noroeste,02.2,Aumentos anunciados (listas de precios y tarifas),0.0515,0.1000,,,02,0.3992,0.3645,0.5664,-0.0197,False,True,0.1356,-0.0000
 Cuyo,02.2,Aumentos anunciados (listas de precios y tarifas),0.0712,0.1000,,,02,0.5522,0.5041,0.6081,-0.0292,False,True,0.1173,-0.0000
 Patagonia,02.2,Aumentos anunciados (listas de precios y tarifas),0.0392,0.1000,,,02,0.3037,0.2772,0.5804,-0.0154,False,True,0.1085,-0.0000
+GBA,03.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.7008,1.0000,,,03,0.1561,0.7008,0.7609,0.4145,True,True,2.6406,0.0109
+Pampeana,03.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.4192,1.0000,,,03,0.4251,0.4192,0.7557,-0.0045,True,True,2.3087,-0.0001
+Noreste,03.1,Inercia del propio rubro (mes anterior y últimos 3 meses),2.4066,1.0000,,,03,1.1694,2.4066,0.7147,0.8842,True,True,0.3214,0.0028
+Noroeste,03.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.6179,1.0000,,,03,0.5317,0.6179,0.7074,0.0610,True,True,0.5263,0.0003
+Cuyo,03.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.8736,1.0000,,,03,0.8617,0.8736,0.7004,0.0083,True,True,0.3639,0.0000
+Patagonia,03.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.7384,1.0000,,,03,0.6884,0.7384,0.7145,0.0357,True,True,0.3854,0.0001
+GBA,03.2,Inercia del propio rubro (mes anterior y últimos 3 meses),0.6250,1.0000,,,03,0.7150,0.6250,0.2391,-0.0215,True,True,2.6406,-0.0006
+Pampeana,03.2,Inercia del propio rubro (mes anterior y últimos 3 meses),0.4993,1.0000,,,03,0.5891,0.4993,0.2443,-0.0219,True,True,2.3087,-0.0005
+Noreste,03.2,Inercia del propio rubro (mes anterior y últimos 3 meses),1.1581,1.0000,,,03,1.2173,1.1581,0.2853,-0.0169,True,True,0.3214,-0.0001
+Noroeste,03.2,Inercia del propio rubro (mes anterior y últimos 3 meses),1.1870,1.0000,,,03,0.4633,1.1870,0.2926,0.2117,True,True,0.5263,0.0011
+Cuyo,03.2,Inercia del propio rubro (mes anterior y últimos 3 meses),0.5342,1.0000,,,03,0.9515,0.5342,0.2996,-0.1250,True,True,0.3639,-0.0005
+Patagonia,03.2,Inercia del propio rubro (mes anterior y últimos 3 meses),0.2006,1.0000,,,03,0.1169,0.2006,0.2855,0.0239,True,True,0.3854,0.0001
+GBA,04.1.1,Salarios registrados (INDEC),2.4546,1.0000,,,04,0.8510,2.4546,0.3458,0.5545,True,True,5.0686,0.0281
+Pampeana,04.1.1,Salarios registrados (INDEC),2.8761,1.0000,,,04,5.7605,2.8761,0.2830,-0.8162,True,True,3.4340,-0.0280
+Noreste,04.1.1,Salarios registrados (INDEC),2.8633,1.0000,,,04,-0.0719,2.8633,0.1895,0.5561,True,True,0.5806,0.0032
+Noroeste,04.1.1,Salarios registrados (INDEC),2.5509,1.0000,,,04,1.5654,2.5509,0.1280,0.1261,True,True,0.7256,0.0009
+Cuyo,04.1.1,Salarios registrados (INDEC),2.7244,1.0000,,,04,6.4683,2.7244,0.2404,-0.9000,True,True,0.6370,-0.0057
+Patagonia,04.1.1,Salarios registrados (INDEC),2.5367,1.0000,,,04,2.6677,2.5367,0.2319,-0.0304,True,True,0.6771,-0.0002
+GBA,05,Inercia del propio rubro (mes anterior y últimos 3 meses),2.3947,1.0000,,,05,1.8261,2.3947,1.0000,0.5686,True,True,2.2681,0.0129
+Pampeana,05,Inercia del propio rubro (mes anterior y últimos 3 meses),2.0585,1.0000,,,05,1.5918,2.0585,1.0000,0.4667,True,True,1.7255,0.0081
+Noreste,05,Inercia del propio rubro (mes anterior y últimos 3 meses),2.0438,1.0000,,,05,1.5626,2.0438,1.0000,0.4812,True,True,0.2606,0.0013
+Noroeste,05,Inercia del propio rubro (mes anterior y últimos 3 meses),1.8877,1.0000,,,05,1.5096,1.8877,1.0000,0.3782,True,True,0.3231,0.0012
+Cuyo,05,Inercia del propio rubro (mes anterior y últimos 3 meses),2.2840,1.0000,,,05,1.8148,2.2840,1.0000,0.4692,True,True,0.2571,0.0012
+Patagonia,05,Inercia del propio rubro (mes anterior y últimos 3 meses),1.2653,1.0000,,,05,1.1522,1.2653,1.0000,0.1131,True,True,0.2411,0.0003
 GBA,05.6,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),2.0182,1.0000,,"Góndolas de todo el país (SEPA) +1,0% en lo que va del mes",05,0.9131,2.0182,0.6009,0.6640,False,True,2.2681,0.0151
 Pampeana,05.6,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.7938,1.0000,,"Góndolas de todo el país (SEPA) +0,9% en lo que va del mes",05,0.9782,1.7938,0.6183,0.5043,False,True,1.7255,0.0087
 Noreste,05.6,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.6990,1.0000,,"Góndolas de todo el país (SEPA) +1,1% en lo que va del mes",05,0.9524,1.6990,0.4967,0.3708,False,True,0.2606,0.0010
@@ -80,6 +122,12 @@ Noreste,06.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y último
 Noroeste,06.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.1473,1.0000,,"Góndolas de todo el país (SEPA) +0,6% en lo que va del mes",06,1.2446,1.1473,0.4704,-0.0458,False,True,0.4950,-0.0002
 Cuyo,06.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.3679,1.0000,,"Góndolas de todo el país (SEPA) +0,7% en lo que va del mes",06,1.1620,1.3679,0.5057,0.1041,False,True,0.4528,0.0005
 Patagonia,06.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4584,1.0000,,"Góndolas de todo el país (SEPA) +0,3% en lo que va del mes",06,0.9576,1.4584,0.2386,0.1195,False,True,0.2630,0.0003
+GBA,04.5,Inflación reciente,1.7846,0.0500,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",04,1.3941,1.4137,0.5114,0.0100,True,True,5.0686,0.0005
+Pampeana,04.5,Inflación reciente,2.1042,0.6000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",04,1.7373,1.9574,0.6455,0.1421,True,True,3.4340,0.0049
+Noreste,04.5,Inflación reciente,1.6351,0.6000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",04,1.3235,1.5105,0.7020,0.1313,True,True,0.5806,0.0008
+Noroeste,04.5,Inflación reciente,1.8213,0.6000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",04,1.4835,1.6861,0.7801,0.1581,True,True,0.7256,0.0011
+Cuyo,04.5,Inflación reciente,2.0907,0.6000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",04,2.9217,2.4231,0.6979,-0.3480,True,True,0.6370,-0.0022
+Patagonia,04.5,Inflación reciente,1.7323,0.6000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",04,3.6378,2.4945,0.6808,-0.7784,True,True,0.6771,-0.0053
 GBA,07.1,Listas de precios de autos 0 km,1.8076,1.0000,,"Las automotrices subieron sus listas +2,3% este mes y +0,7% el anterior",07,2.0208,1.8076,0.2602,-0.0555,False,True,5.3427,-0.0030
 Pampeana,07.1,Listas de precios de autos 0 km,1.7469,1.0000,,"Las automotrices subieron sus listas +2,3% este mes y +0,7% el anterior",07,0.9382,1.7469,0.2958,0.2392,False,True,3.7655,0.0090
 Noreste,07.1,Listas de precios de autos 0 km,1.7548,1.0000,,"Las automotrices subieron sus listas +2,3% este mes y +0,7% el anterior",07,1.0785,1.7548,0.2791,0.1887,False,True,0.4709,0.0009
@@ -88,6 +136,7 @@ Cuyo,07.1,Listas de precios de autos 0 km,1.7474,1.0000,,"Las automotrices subie
 Patagonia,07.1,Listas de precios de autos 0 km,1.7651,1.0000,,"Las automotrices subieron sus listas +2,3% este mes y +0,7% el anterior",07,1.2627,1.7651,0.3909,0.1964,False,True,0.6914,0.0014
 GBA,07.3,Aumentos anunciados (listas de precios y tarifas) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4866,0.0500,,,07,2.0093,1.9832,0.3286,-0.0086,False,True,5.3427,-0.0005
 Pampeana,07.3,Aumentos anunciados (listas de precios y tarifas) + inercia del propio rubro (mes anterior y últimos 3 meses),2.1904,1.0000,,,07,2.4017,2.1904,0.2330,-0.0492,False,True,3.7655,-0.0019
+Noreste,07.3,Inflación reciente,2.0353,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",07,1.8147,2.0353,0.2646,0.0584,True,True,0.4709,0.0003
 Noroeste,07.3,Aumentos anunciados (listas de precios y tarifas) + inercia del propio rubro (mes anterior y últimos 3 meses),1.6497,1.0000,,,07,2.6421,1.6497,0.3082,-0.3058,False,True,0.5940,-0.0018
 Cuyo,07.3,Aumentos anunciados (listas de precios y tarifas) + inercia del propio rubro (mes anterior y últimos 3 meses),2.2055,1.0000,,,07,3.4366,2.2055,0.2662,-0.3277,False,True,0.6961,-0.0023
 Patagonia,07.3,Aumentos anunciados (listas de precios y tarifas) + inercia del propio rubro (mes anterior y últimos 3 meses),3.1938,1.0000,,,07,3.6614,3.1938,0.1508,-0.0705,False,True,0.6914,-0.0005
@@ -97,13 +146,49 @@ Noreste,07.2.2,Precio de surtidor (YPF),1.1612,1.0000,,"Surtidor YPF +1,5% el me
 Noroeste,07.2.2,Precio de surtidor (YPF),1.3205,1.0000,,"Surtidor YPF +1,5% el mes anterior",07,1.1587,1.3205,0.4857,0.0786,False,True,0.5940,0.0005
 Cuyo,07.2.2,Precio de surtidor (YPF),1.2989,1.0000,,"Surtidor YPF +1,5% el mes anterior",07,1.1217,1.2989,0.4660,0.0825,False,True,0.6961,0.0006
 Patagonia,07.2.2,Precio de surtidor (YPF),1.2380,1.0000,,"Surtidor YPF +1,5% el mes anterior",07,1.0175,1.2380,0.4578,0.1009,False,True,0.6914,0.0007
+GBA,08.3,Inflación reciente,1.7234,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",08,2.0803,1.7234,0.9639,-0.3441,True,True,1.2436,-0.0043
+Pampeana,08.3,Inflación reciente,1.7290,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",08,1.6380,1.7290,0.9654,0.0878,True,True,0.8950,0.0008
+Noreste,08.3,Inflación reciente,1.7337,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",08,1.5299,1.7337,0.9614,0.1959,True,True,0.1174,0.0002
+Noroeste,08.3,Inflación reciente,1.7258,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",08,1.8929,1.7258,0.9608,-0.1605,True,True,0.1688,-0.0003
+Cuyo,08.3,Inflación reciente,1.7235,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",08,1.7470,1.7235,0.9588,-0.0225,True,True,0.1096,-0.0000
+Patagonia,08.3,Inflación reciente,1.7349,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",08,1.5258,1.7349,0.9676,0.2023,True,True,0.1151,0.0002
+GBA,09.4,Inflación reciente,1.6645,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,2.7920,1.6645,0.0000,-0.0000,True,True,3.1998,-0.0000
+Pampeana,09.4,Inflación reciente,1.6475,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,0.1120,1.6475,0.0000,0.0000,True,True,2.3364,0.0000
+Noreste,09.4,Inflación reciente,1.6586,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,1.9431,1.6586,0.0011,-0.0003,True,True,0.2392,-0.0000
+Noroeste,09.4,Inflación reciente,1.6695,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,3.1489,1.6695,0.1209,-0.1789,True,True,0.3561,-0.0006
+Cuyo,09.4,Inflación reciente,1.6570,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,2.4996,1.6570,0.0758,-0.0639,True,True,0.2962,-0.0002
+Patagonia,09.4,Inflación reciente,1.6653,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,3.4095,1.6653,0.0000,-0.0000,True,True,0.2788,-0.0000
+GBA,09.5,Inflación reciente,1.2504,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,1.1026,1.2504,0.8168,0.1207,True,True,3.1998,0.0039
+Pampeana,09.5,Inflación reciente,1.2317,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,1.7357,1.2317,0.7983,-0.4023,True,True,2.3364,-0.0094
+Noreste,09.5,Inflación reciente,1.2840,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,1.5877,1.2840,0.9118,-0.2769,True,True,0.2392,-0.0007
+Noroeste,09.5,Inflación reciente,1.2656,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,0.5276,1.2656,0.7254,0.5354,True,True,0.3561,0.0019
+Cuyo,09.5,Inflación reciente,1.1898,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,2.0354,1.1898,0.7463,-0.6311,True,True,0.2962,-0.0019
+Patagonia,09.5,Inflación reciente,1.3826,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",09,2.1669,1.3826,0.8767,-0.6877,True,True,0.2788,-0.0019
+GBA,11.1,Alimentos del mes anterior (INDEC),1.1352,1.0000,,,11,1.4998,1.1352,0.9548,-0.3481,True,True,5.9374,-0.0207
+Pampeana,11.1,Alimentos del mes anterior (INDEC),1.0250,1.0000,,,11,1.4165,1.0250,0.9634,-0.3772,True,True,3.3646,-0.0127
+Noreste,11.1,Alimentos del mes anterior (INDEC),0.4402,1.0000,,,11,1.6599,0.4402,0.9603,-1.1713,True,True,0.2664,-0.0031
+Noroeste,11.1,Alimentos del mes anterior (INDEC),0.4938,1.0000,,,11,0.9551,0.4938,0.9752,-0.4498,True,True,0.6816,-0.0031
+Cuyo,11.1,Alimentos del mes anterior (INDEC),1.0640,1.0000,,,11,1.6533,1.0640,0.9567,-0.5638,True,True,0.4356,-0.0025
+Patagonia,11.1,Alimentos del mes anterior (INDEC),1.7027,1.0000,,,11,1.1339,1.7027,0.9614,0.5469,True,True,0.2806,0.0015
+GBA,12.1,Inflación reciente,1.1178,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,2.1305,1.1178,0.7774,-0.7873,True,True,1.6138,-0.0127
+Pampeana,12.1,Inflación reciente,1.7977,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,1.6079,1.7977,0.8672,0.1646,True,True,1.1437,0.0019
+Noreste,12.1,Inflación reciente,2.0389,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,1.6101,2.0389,0.9401,0.4031,True,True,0.1436,0.0006
+Noroeste,12.1,Inflación reciente,2.0381,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,1.3877,2.0381,0.9413,0.6123,True,True,0.2131,0.0013
+Cuyo,12.1,Inflación reciente,1.7399,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,1.4433,1.7399,0.8598,0.2550,True,True,0.1796,0.0005
+Patagonia,12.1,Inflación reciente,1.6076,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,1.4772,1.6076,0.8731,0.1138,True,True,0.1420,0.0002
 GBA,09.resto,Dólar mayorista,7.0391,1.0000,,"Dólar mayorista +3,6% este mes y +2,7% el anterior",09,5.5190,7.0391,0.1832,0.2784,False,True,3.1998,0.0089
 Pampeana,09.resto,Dólar mayorista,2.3548,1.0000,,"Dólar mayorista +3,6% este mes y +2,7% el anterior",09,0.8347,2.3548,0.2017,0.3066,False,True,2.3364,0.0072
 Noreste,09.resto,Dólar mayorista,6.5366,1.0000,,"Dólar mayorista +3,6% este mes y +2,7% el anterior",09,5.0165,6.5366,0.0871,0.1324,False,True,0.2392,0.0003
 Noroeste,09.resto,Dólar mayorista,6.6958,1.0000,,"Dólar mayorista +3,6% este mes y +2,7% el anterior",09,5.1757,6.6958,0.1537,0.2336,False,True,0.3561,0.0008
 Cuyo,09.resto,Dólar mayorista,1.1202,1.0000,,"Dólar mayorista +3,6% este mes y +2,7% el anterior",09,-0.3999,1.1202,0.1779,0.2704,False,True,0.2962,0.0008
 Patagonia,09.resto,Dólar mayorista,-1.0996,1.0000,,"Dólar mayorista +3,6% este mes y +2,7% el anterior",09,-2.6197,-1.0996,0.1233,0.1874,False,True,0.2788,0.0005
-Pampeana,04.5,regla: subsidios al gas,-0.2500,0.2250,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,4.4453,4.3890,0.6455,-0.0363,,,3.4340,-0.0012
-Cuyo,04.5,regla: subsidios al gas,-0.2500,0.2250,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,2.1845,2.1282,0.6979,-0.0393,,,0.6370,-0.0003
-Patagonia,04.5,regla: subsidios al gas,-0.2500,0.2750,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,3.5294,3.4607,0.6808,-0.0468,,,0.6771,-0.0003
-GBA,01.1.resto,supermercados online,0.9908,0.6000,,14 días,01,2.8780,1.7457,0.0032,-0.0036,,,11.2423,-0.0004
+GBA,12.resto,Inflación reciente,1.3812,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,0.4881,1.3812,0.2226,0.1988,True,True,1.6138,0.0032
+Pampeana,12.resto,Inflación reciente,1.4248,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,1.3009,1.4248,0.1328,0.0164,True,True,1.1437,0.0002
+Noreste,12.resto,Inflación reciente,1.7337,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,3.9191,1.7337,0.0599,-0.1308,True,True,0.1436,-0.0002
+Noroeste,12.resto,Inflación reciente,1.2132,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,-0.1035,1.2132,0.0587,0.0773,True,True,0.2131,0.0002
+Cuyo,12.resto,Inflación reciente,1.4017,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,0.8814,1.4017,0.1402,0.0730,True,True,0.1796,0.0001
+Patagonia,12.resto,Inflación reciente,1.5901,1.0000,,"Inflación general +1,5% el mes pasado y +1,9% promedio de 3 meses",12,2.0924,1.5901,0.1269,-0.0638,True,True,0.1420,-0.0001
+Pampeana,04.5,regla: subsidios al gas,-0.2500,0.2250,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,4.4453,4.3890,0.6455,-0.0363,False,,3.4340,-0.0012
+Cuyo,04.5,regla: subsidios al gas,-0.2500,0.2250,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,2.1845,2.1282,0.6979,-0.0393,False,,0.6370,-0.0003
+Patagonia,04.5,regla: subsidios al gas,-0.2500,0.2750,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,3.5294,3.4607,0.6808,-0.0468,False,,0.6771,-0.0003
+GBA,01.1.resto,supermercados online,0.9908,0.6000,,14 días,01,2.8780,1.7457,0.0032,-0.0036,False,,11.2423,-0.0004

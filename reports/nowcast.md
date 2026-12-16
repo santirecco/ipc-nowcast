@@ -156,6 +156,91 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Cuyo | 04.5 | regla: subsidios al gas | -0,25 | 2,18 | -0,04 |
 | Patagonia | 04.5 | regla: subsidios al gas | -0,25 | 3,53 | -0,05 |
 | GBA | 01.1.resto | supermercados online | 0,99 | 2,88 | -0,00 |
+| GBA | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,45 | 1,08 | 0,05 |
+| Pampeana | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,41 | 0,38 | 0,17 |
+| Noreste | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,74 | -0,71 | 0,21 |
+| Noroeste | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,67 | -0,97 | 0,28 |
+| Cuyo | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,02 | 0,10 | 0,17 |
+| Patagonia | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,68 | 1,73 | -0,01 |
+| GBA | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,64 | -0,25 | 0,03 |
+| Pampeana | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,55 | -0,69 | 0,05 |
+| Noreste | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,91 | 0,29 | 0,02 |
+| Noroeste | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,60 | -1,13 | 0,05 |
+| Cuyo | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,24 | -0,68 | 0,06 |
+| Patagonia | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,76 | 1,19 | -0,02 |
+| GBA | 01.1.7 | Arrastre mayorista del mes anterior (estimado sin precios del mes) | -18,16 | -8,95 | -1,03 |
+| Pampeana | 01.1.7 | Arrastre mayorista del mes anterior (estimado sin precios del mes) | -16,79 | -7,95 | -1,00 |
+| Noreste | 01.1.7 | Arrastre mayorista del mes anterior (estimado sin precios del mes) | -11,39 | -3,34 | -0,90 |
+| Noroeste | 01.1.7 | Arrastre mayorista del mes anterior (estimado sin precios del mes) | -14,33 | -6,22 | -0,95 |
+| Cuyo | 01.1.7 | Arrastre mayorista del mes anterior (estimado sin precios del mes) | -23,20 | -14,20 | -1,13 |
+| Patagonia | 01.1.7 | Arrastre mayorista del mes anterior (estimado sin precios del mes) | -15,89 | -5,70 | -1,15 |
+| GBA | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,70 | 0,16 | 0,41 |
+| Pampeana | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,42 | 0,43 | -0,00 |
+| Noreste | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 2,41 | 1,17 | 0,88 |
+| Noroeste | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,62 | 0,53 | 0,06 |
+| Cuyo | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,87 | 0,86 | 0,01 |
+| Patagonia | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,74 | 0,69 | 0,04 |
+| GBA | 03.2 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,63 | 0,72 | -0,02 |
+| Pampeana | 03.2 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,50 | 0,59 | -0,02 |
+| Noreste | 03.2 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,16 | 1,22 | -0,02 |
+| Noroeste | 03.2 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,19 | 0,46 | 0,21 |
+| Cuyo | 03.2 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,53 | 0,95 | -0,13 |
+| Patagonia | 03.2 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,20 | 0,12 | 0,02 |
+| GBA | 04.1.1 | Salarios registrados (INDEC) (estimado sin precios del mes) | 2,45 | 0,85 | 0,55 |
+| Pampeana | 04.1.1 | Salarios registrados (INDEC) (estimado sin precios del mes) | 2,88 | 5,76 | -0,82 |
+| Noreste | 04.1.1 | Salarios registrados (INDEC) (estimado sin precios del mes) | 2,86 | -0,07 | 0,56 |
+| Noroeste | 04.1.1 | Salarios registrados (INDEC) (estimado sin precios del mes) | 2,55 | 1,57 | 0,13 |
+| Cuyo | 04.1.1 | Salarios registrados (INDEC) (estimado sin precios del mes) | 2,72 | 6,47 | -0,90 |
+| Patagonia | 04.1.1 | Salarios registrados (INDEC) (estimado sin precios del mes) | 2,54 | 2,67 | -0,03 |
+| GBA | 05 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 2,39 | 1,83 | 0,57 |
+| Pampeana | 05 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 2,06 | 1,59 | 0,47 |
+| Noreste | 05 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 2,04 | 1,56 | 0,48 |
+| Noroeste | 05 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,89 | 1,51 | 0,38 |
+| Cuyo | 05 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 2,28 | 1,81 | 0,47 |
+| Patagonia | 05 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,27 | 1,15 | 0,11 |
+| GBA | 04.5 | Inflación reciente (estimado sin precios del mes) | 1,78 | 1,39 | 0,01 |
+| Pampeana | 04.5 | Inflación reciente (estimado sin precios del mes) | 2,10 | 1,74 | 0,14 |
+| Noreste | 04.5 | Inflación reciente (estimado sin precios del mes) | 1,64 | 1,32 | 0,13 |
+| Noroeste | 04.5 | Inflación reciente (estimado sin precios del mes) | 1,82 | 1,48 | 0,16 |
+| Cuyo | 04.5 | Inflación reciente (estimado sin precios del mes) | 2,09 | 2,92 | -0,35 |
+| Patagonia | 04.5 | Inflación reciente (estimado sin precios del mes) | 1,73 | 3,64 | -0,78 |
+| Noreste | 07.3 | Inflación reciente (estimado sin precios del mes) | 2,04 | 1,81 | 0,06 |
+| GBA | 08.3 | Inflación reciente (estimado sin precios del mes) | 1,72 | 2,08 | -0,34 |
+| Pampeana | 08.3 | Inflación reciente (estimado sin precios del mes) | 1,73 | 1,64 | 0,09 |
+| Noreste | 08.3 | Inflación reciente (estimado sin precios del mes) | 1,73 | 1,53 | 0,20 |
+| Noroeste | 08.3 | Inflación reciente (estimado sin precios del mes) | 1,73 | 1,89 | -0,16 |
+| Cuyo | 08.3 | Inflación reciente (estimado sin precios del mes) | 1,72 | 1,75 | -0,02 |
+| Patagonia | 08.3 | Inflación reciente (estimado sin precios del mes) | 1,73 | 1,53 | 0,20 |
+| GBA | 09.4 | Inflación reciente (estimado sin precios del mes) | 1,66 | 2,79 | -0,00 |
+| Pampeana | 09.4 | Inflación reciente (estimado sin precios del mes) | 1,65 | 0,11 | 0,00 |
+| Noreste | 09.4 | Inflación reciente (estimado sin precios del mes) | 1,66 | 1,94 | -0,00 |
+| Noroeste | 09.4 | Inflación reciente (estimado sin precios del mes) | 1,67 | 3,15 | -0,18 |
+| Cuyo | 09.4 | Inflación reciente (estimado sin precios del mes) | 1,66 | 2,50 | -0,06 |
+| Patagonia | 09.4 | Inflación reciente (estimado sin precios del mes) | 1,67 | 3,41 | -0,00 |
+| GBA | 09.5 | Inflación reciente (estimado sin precios del mes) | 1,25 | 1,10 | 0,12 |
+| Pampeana | 09.5 | Inflación reciente (estimado sin precios del mes) | 1,23 | 1,74 | -0,40 |
+| Noreste | 09.5 | Inflación reciente (estimado sin precios del mes) | 1,28 | 1,59 | -0,28 |
+| Noroeste | 09.5 | Inflación reciente (estimado sin precios del mes) | 1,27 | 0,53 | 0,54 |
+| Cuyo | 09.5 | Inflación reciente (estimado sin precios del mes) | 1,19 | 2,04 | -0,63 |
+| Patagonia | 09.5 | Inflación reciente (estimado sin precios del mes) | 1,38 | 2,17 | -0,69 |
+| GBA | 11.1 | Alimentos del mes anterior (INDEC) (estimado sin precios del mes) | 1,14 | 1,50 | -0,35 |
+| Pampeana | 11.1 | Alimentos del mes anterior (INDEC) (estimado sin precios del mes) | 1,02 | 1,42 | -0,38 |
+| Noreste | 11.1 | Alimentos del mes anterior (INDEC) (estimado sin precios del mes) | 0,44 | 1,66 | -1,17 |
+| Noroeste | 11.1 | Alimentos del mes anterior (INDEC) (estimado sin precios del mes) | 0,49 | 0,96 | -0,45 |
+| Cuyo | 11.1 | Alimentos del mes anterior (INDEC) (estimado sin precios del mes) | 1,06 | 1,65 | -0,56 |
+| Patagonia | 11.1 | Alimentos del mes anterior (INDEC) (estimado sin precios del mes) | 1,70 | 1,13 | 0,55 |
+| GBA | 12.1 | Inflación reciente (estimado sin precios del mes) | 1,12 | 2,13 | -0,79 |
+| Pampeana | 12.1 | Inflación reciente (estimado sin precios del mes) | 1,80 | 1,61 | 0,16 |
+| Noreste | 12.1 | Inflación reciente (estimado sin precios del mes) | 2,04 | 1,61 | 0,40 |
+| Noroeste | 12.1 | Inflación reciente (estimado sin precios del mes) | 2,04 | 1,39 | 0,61 |
+| Cuyo | 12.1 | Inflación reciente (estimado sin precios del mes) | 1,74 | 1,44 | 0,26 |
+| Patagonia | 12.1 | Inflación reciente (estimado sin precios del mes) | 1,61 | 1,48 | 0,11 |
+| GBA | 12.resto | Inflación reciente (estimado sin precios del mes) | 1,38 | 0,49 | 0,20 |
+| Pampeana | 12.resto | Inflación reciente (estimado sin precios del mes) | 1,42 | 1,30 | 0,02 |
+| Noreste | 12.resto | Inflación reciente (estimado sin precios del mes) | 1,73 | 3,92 | -0,13 |
+| Noroeste | 12.resto | Inflación reciente (estimado sin precios del mes) | 1,21 | -0,10 | 0,08 |
+| Cuyo | 12.resto | Inflación reciente (estimado sin precios del mes) | 1,40 | 0,88 | 0,07 |
+| Patagonia | 12.resto | Inflación reciente (estimado sin precios del mes) | 1,59 | 2,09 | -0,06 |
 
 ## Supermercados online (último mes con datos)
 

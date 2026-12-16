@@ -43,6 +43,11 @@ def main():
     ruta = NC / "ultimo_informacion.csv"
     if ruta.exists():
         i = pd.read_csv(ruta, dtype={"componente": str})
+        # informacion.csv (tablero del artifact y HTML descargable) lleva solo los datos del mes: esas páginas parten
+        # de "sin datos del mes" (solo_modelo), que ya incluye las correcciones estadísticas; sumarlas acá las
+        # contaría dos veces. Las estadísticas se muestran en la medición por rubro del JSON público.
+        if "estadistica" in i:
+            i = i[~i.estadistica.fillna(False).astype(bool)].copy()
         from ipc_nowcast.adelantados import NOMBRES
         i["nombre_componente"] = i.componente.map(COMPONENTES).fillna(i.componente.map(NOMBRES)).fillna(i.componente)
         def grupo(c, f):
@@ -190,6 +195,9 @@ def _fuente_corta(fuente: str, detalle: str, tipo: str) -> str:
     fl = f.lower()
     if tipo == "regla":
         return "Regla: " + f.split(":", 1)[-1].strip()
+    if tipo == "estadistica":
+        # se conoce el día 1, sin precios de este mes (arrastre del mes anterior, inercia del propio rubro)
+        return f"Estimado sin precios de este mes: {f[:1].lower()}{f[1:]}"
     if tipo == "anunciado":
         if fl == "arrastre del mes anterior":
             return "Aumentos del mes anterior que siguen pegando"

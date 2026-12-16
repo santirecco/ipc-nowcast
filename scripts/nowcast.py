@@ -125,9 +125,12 @@ def main():
             if not prev_v.empty:
                 prev_v = prev_v[prev_v.fecha != hoy.strftime("%Y-%m-%d")]
             pd.concat([prev_v, rc.astype(str)]).to_csv(ruta_v, index=False)
-    if not info.empty and "estadistica" in info:
-        info = info[~info.estadistica.fillna(False).astype(bool)].copy()
+    # Las correcciones estadísticas (arrastre del mayorista, inercia del propio rubro: se conocen el día 1, sin
+    # precios del mes) también se guardan, marcadas en la columna `estadistica`: en dic-26 el arrastre de verduras
+    # (−18%) era la corrección más grande de alimentos y el tablero no la mostraba. exportar_tablero decide dónde van.
     if not info.empty:
+        info = info.copy()
+        info["estadistica"] = info.estadistica.fillna(False).astype(bool) if "estadistica" in info else False
         # efecto de cada dato sobre el IPC nacional: efecto en la división de esa región x peso de la celda
         w = r["celdas"]["peso_%"]
         info["peso_celda_%"] = [float(w.get((rr, dd), 0.0)) for rr, dd in zip(info.region, info.division)]
@@ -139,7 +142,7 @@ def main():
             "rango_bajo": round(r["estimacion"] - b, 4), "rango_alto": round(r["estimacion"] + b, 4),
             "solo_modelo_estadistico": round(sin_info, 4), "proyeccion_pura": round(pura, 4), "abajo_arriba": round(r["abajo_arriba"], 4),
             "ipc_caba": None if r["caba"] is None else round(r["caba"], 4), "ajuste_caba": round(r["ajuste_caba"], 4), "rem": rem,
-            "datos_incorporados": len(info), "dias_supermercados": int(panel.fecha.nunique()) if not panel.empty else 0,
+            "datos_incorporados": int((~info.estadistica).sum()) if not info.empty else 0, "dias_supermercados": int(panel.fecha.nunique()) if not panel.empty else 0,
             "momento": momento}
     ruta_h = OUT / "historial.csv"
     h = pd.read_csv(ruta_h, dtype=str) if ruta_h.exists() else pd.DataFrame(columns=list(fila))
@@ -153,8 +156,9 @@ def main():
     t_div = "\n".join(f"| {f.nombre} | {n(f['peso_%'], 1)} | {n(f['variacion_%'])} | {n(f.incidencia_pp)} |"
                       for _, f in div.sort_values("incidencia_pp", ascending=False).iterrows())
     t_reg = "\n".join(f"| {f.region} | {n(f['peso_%'], 1)} | {n(f['variacion_%'])} |" for _, f in reg.iterrows())
-    t_info = "\n".join(f"| {f.region} | {f.componente} | {f.fuente} | {n(f.valor)} | {n(f.proyeccion_estadistica)} | {n(f.efecto_en_division_pp)} |"
-                       for _, f in info.iterrows()) if not info.empty else "| — | — | — | — | — | — |"
+    t_info = "\n".join(f"| {f.region} | {f.componente} | {f.fuente}{' (estimado sin precios del mes)' if f.estadistica else ''} | "
+                       f"{n(f.valor)} | {n(f.proyeccion_estadistica)} | {n(f.efecto_en_division_pp)} |"
+                       for _, f in info.sort_values("estadistica", kind="stable").iterrows()) if not info.empty else "| — | — | — | — | — | — |"
     if not sm.empty:
         u = sm[sm.mes == sm.mes.max()]
         t_sm = "\n".join(f"| {supermercados.NOMBRES.get(f.clase, f.clase)} | {int(f.dias)} | {n(f['en_el_mes_%'])} | {n(f['var_mensual_%'])} |"
