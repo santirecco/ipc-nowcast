@@ -585,6 +585,33 @@ def _err(p: pd.DataFrame, col: str) -> pd.Series:
     return e.abs().groupby(p.mes).mean()
 
 
+# Orden de las opciones útiles de una clase:
+#  "comunes": error en los meses que tienen TODAS las opciones útiles (si una fuente tiene poca historia, la
+#             comparación entera se reduce a esos pocos meses: en nov-26, verduras a mitad de mes comparó 4 meses).
+#  "pares":   cada par de opciones se compara en sus propios meses comunes; gana la que más duelos gana
+#             (desempate: error en sus meses).
+ORDEN = os.environ.get("IPC_ORDEN", "comunes")
+
+
+def _ordenar_por_pares(utiles: list) -> list[dict]:
+    n = len(utiles)
+    gana = [0] * n
+    for i in range(n):
+        for j in range(i + 1, n):
+            pi, pj = utiles[i][1], utiles[j][1]
+            com = set(pi.mes) & set(pj.mes)
+            if not com:
+                continue
+            ei = float((pi.real - pi.pred)[pi.mes.isin(com)].abs().mean())
+            ej = float((pj.real - pj.pred)[pj.mes.isin(com)].abs().mean())
+            if ei < ej:
+                gana[i] += 1
+            elif ej < ei:
+                gana[j] += 1
+    orden = sorted(range(n), key=lambda k: (-gana[k], utiles[k][3]))
+    return [dict(utiles[k][0], error_proyeccion=utiles[k][2], error_con_fuente=utiles[k][3]) for k in orden]
+
+
 def _elegir(opciones: list[dict], hasta=None) -> list[dict]:
     """La regla única: opciones que bajan el error de su clase (meses EVAL_DESDE..hasta, sin incluir `hasta`),
     ordenadas por error en los meses comunes."""
@@ -605,6 +632,8 @@ def _elegir(opciones: list[dict], hasta=None) -> list[dict]:
             utiles.append((o, p, ep, ef))
     if not utiles:
         return []
+    if ORDEN == "pares":
+        return _ordenar_por_pares(utiles)
     comunes = set.intersection(*[set(p.mes) for _, p, _, _ in utiles])
 
     def err_comun(x):

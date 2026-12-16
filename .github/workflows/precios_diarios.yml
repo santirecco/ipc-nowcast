@@ -66,6 +66,9 @@ jobs:
       - name: IPC Ciudad de Buenos Aires
         continue-on-error: true
         run: python scripts/actualizar_ipcba.py
+      - name: Índice de tiendas online (prueba paralela, no entra al pronóstico)
+        continue-on-error: true
+        run: python scripts/indice_tiendas.py
       - name: Pronóstico del mes
         run: |
           python scripts/nowcast.py

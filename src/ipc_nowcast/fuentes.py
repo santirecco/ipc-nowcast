@@ -50,9 +50,99 @@ def series(ids: dict[str, str]) -> pd.DataFrame:
 
 def actualizar_ipcba() -> pd.DataFrame:
     df = series(IPCBA)
+    # La API de datos.gob.ar tarda semanas en sumar el mes (nov-26: la Ciudad publicó el 10-dic, INDEC el 15-dic y
+    # la API seguía en octubre). Si falta el mes siguiente al último de la API, se lee del informe en PDF.
+    try:
+        df = completar_ipcba_pdf(df)
+    except Exception as e:  # noqa: BLE001 - el complemento nunca debe romper la descarga principal
+        print(f"IPCBA: no se pudo completar con el PDF de la Ciudad ({e})")
     destino = DATA / "raw" / "caba"
     destino.mkdir(parents=True, exist_ok=True)
     df.to_csv(destino / "ipcba.csv")
+    return df
+
+
+# ------------------------------------------------------------------ IPCBA desde el informe en PDF de la Ciudad
+IDECBA_BUSQUEDA = "https://www.estadisticaciudad.gob.ar/eyc/?s=IPCBA"
+MESES_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+            "noviembre", "diciembre"]
+# filas del cuadro C.1 (divisiones COICOP 2018 de la Ciudad) -> columnas de ipcba.csv
+_C1 = {"Nivel General": "00", **{f"{i:02d}": f"{i:02d}" for i in range(1, 12)}, "12": "12a", "13": "12b"}
+_AGRUP = {"Estacionales": "Estacional", "Regulados": "Regulados", "Resto IPCBA": "Resto"}
+
+
+def _num(s: str) -> float:
+    return float(s.replace(".", "").replace(",", "."))
+
+
+def leer_informe_ipcba(texto: str, mes: pd.Timestamp) -> dict[str, tuple[float, float, float]]:
+    """Cuadro C.1 (divisiones) y cuadro de estacionales/regulados/resto del informe mensual del IPCBA.
+    Devuelve {columna: (índice del mes, índice del mes anterior, variación % publicada)}."""
+    import re
+
+    cab = f"{MESES_ES[mes.month - 1]} de {mes.year}"
+    if not re.search(r"C\.1 IPCBA.*\n.*" + cab, texto, re.I):
+        raise ValueError(f"el informe no es de {cab}")
+    n = r"(\d{1,3}(?:\.\d{3})*,\d{2})"
+    out = {}
+    for linea in texto.splitlines():
+        s = linea.strip()
+        m = re.match(r"^(Nivel General|0[1-9]|1[0-3])\b.*?" + n + r"\s+" + n + r"\s+(-?\d+,\d)\s", s + " ")
+        if m and m.group(1) in _C1 and _C1[m.group(1)] not in out:
+            out[_C1[m.group(1)]] = (_num(m.group(2)), _num(m.group(3)), _num(m.group(4)))
+            continue
+        m = re.match(r"^(Estacionales|Regulados|Resto IPCBA)\s+\d{1,2},\d{2}\s?%\s+" + n + r"\s+" + n + r"\s+(-?\d+,\d)\s",
+                     s + " ")
+        if m and _AGRUP[m.group(1)] not in out:
+            out[_AGRUP[m.group(1)]] = (_num(m.group(2)), _num(m.group(3)), _num(m.group(4)))
+    return out
+
+
+def completar_ipcba_pdf(df: pd.DataFrame) -> pd.DataFrame:
+    """Suma a `df` el mes siguiente al último de la API leyendo el informe de resultados de la Ciudad (PDF).
+    Solo se acepta si el índice del mes anterior coincide con la API y cada variación con la publicada."""
+    import io
+    import re
+
+    import pdfplumber
+
+    mes = df.index.max() + pd.offsets.MonthBegin(1)
+    cab = f"{MESES_ES[mes.month - 1]}-de-{mes.year}"
+
+    def get(url):
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+            return r.read()
+
+    html = get(IDECBA_BUSQUEDA).decode("utf-8", "replace")
+    paginas = sorted(set(re.findall(r'href="(https://www\.estadisticaciudad\.gob\.ar/eyc/publicaciones/ipcba[^"]*'
+                                    + cab + r'[^"]*)"', html)))
+    if not paginas:
+        print(f"IPCBA: la Ciudad todavía no publicó {cab}")
+        return df
+    pdfs = []
+    for p in paginas:
+        pdfs += re.findall(r'href="([^"]*/ir_\d{4}_\d+\.pdf)"', get(p).decode("utf-8", "replace"))
+    for u in dict.fromkeys(pdfs):
+        with pdfplumber.open(io.BytesIO(get(u))) as pdf:
+            texto = "\n".join((pg.extract_text() or "") for pg in pdf.pages)
+        try:
+            filas = leer_informe_ipcba(texto, mes)
+        except ValueError:
+            continue
+        ant = df.loc[df.index.max()]
+        faltan = [c for c in df.columns if c not in filas]
+        if faltan:
+            raise ValueError(f"faltan columnas en el PDF: {faltan}")
+        for c, (v, va, var) in filas.items():
+            if c in ant and pd.notna(ant[c]) and abs(va - ant[c]) > 0.015:
+                raise ValueError(f"{c}: índice del mes anterior {va} no coincide con la API ({ant[c]})")
+            if abs(round((v / va - 1) * 100, 1) - var) > 0.11:
+                raise ValueError(f"{c}: variación {var} no cierra con los índices {v} / {va}")
+        df = pd.concat([df, pd.DataFrame({c: [filas[c][0]] for c in df.columns}, index=[mes])]).sort_index()
+        df.index.name = "periodo"
+        print(f"IPCBA {mes:%Y-%m} completado con el informe de la Ciudad ({u})")
+        return df
+    print(f"IPCBA: ningún PDF de {cab} tenía el cuadro esperado")
     return df
 
 

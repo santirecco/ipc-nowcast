@@ -12,7 +12,7 @@ INDEC publicó 1,52% para noviembre 2026. A fin de mes el predictor daba 1,44% (
 | Mitad de mes | 1,71% | +0,19 |
 | Día 22 | 1,71% | +0,19 |
 | Fin de mes | 1,44% | −0,09 |
-| Víspera | 1,44% | −0,09 |
+| Víspera | 1,34% | −0,18 |
 
 Error = pronóstico − dato. Las filas de «cálculo» son los pronósticos que se publicaron en vivo; el resto, la simulación con lo que se sabía en cada momento.
 

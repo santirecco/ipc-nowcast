@@ -65,7 +65,7 @@ Se regenera todos los días: en GitHub, abrilo y tocá el botón de descarga ("D
 | Supermercados online | ~60.000 productos con stock en Carrefour, Jumbo, Disco, Vea y Día (GBA) | API pública de las tiendas (VTEX) | desde 18-nov-2026 |
 | Tiendas de ropa, calzado, electrónica y hogar | ~73.000 productos con stock de 13 tiendas online (Equus, Port Said, Tascani, Levi's, Legacy, Mimo, Topper, Naldo, Cetrogar, Coppel, Pardo) y hogar y materiales (Easy, Blaisten) | API pública de las tiendas (VTEX) | desde 18-nov-2026 (se evalúan cuando haya historia: electrónica en ~6 meses, ropa en ~1 año por la estacionalidad) |
 | Pasajes de micro de larga distancia | Pasaje más barato y precio promedio de 30 rutas desde Retiro (parte del 07.3 Transporte público) | Páginas de ruta de centraldepasajes.com.ar (`scripts/relevar_micros.py`) | desde 26-nov-2026 (se evalúa con ~6 meses de historia) |
-| IPC Ciudad de Buenos Aires | Anticipo del dato nacional | API de series de datos.gob.ar | desde 2012 |
+| IPC Ciudad de Buenos Aires | Anticipo del dato nacional | API de series de datos.gob.ar; si todavía no tiene el último mes, el informe en PDF de la Ciudad | desde 2012 |
 | REM del BCRA | Mediana de los analistas para la inflación mensual (solo referencia) | Planilla mensual publicada por el BCRA | se baja sola cada día |
 
 Los precios de SEPA procesados por día se guardan en el caché de GitHub Actions (`data/cache/sepa/`, no se suben
@@ -344,6 +344,34 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
   (2) el tamaño de la regla de subsidios estimado con los meses anteriores en vez de fijo (exceso del 04.5 1,93 -> 2,04:
   las bajas pasan mucho menos que las subas). Arreglo: un ítem sobre un "resto" sin señal (01.1.resto en dic-26)
   hacía fallar el pronóstico; ahora su base es la proyección del componente.
+- **Lecciones de nov-26 (16-dic-2026).** Error medio de los últimos 16 meses con nov-26 adentro (ago-25 a nov-26):
+  inicio 0,250, mitad 0,213, día 22 0,188, fin 0,166, víspera 0,157 (sin nov: 0,240 / 0,216 / 0,191 / 0,169 / 0,149).
+  - *La mitad de mes estaba alta por verduras* (1,71 contra 1,52, todo el desvío en alimentos: 1,13 hasta el 29-nov y
+    0,28 con el mes completo, INDEC 0,04). En los cortes del 15 y del 22 verduras usó solo el arrastre del mes
+    anterior y no el Mercado Central del mes (−11% al día 15, −16% al 22): la regla ordena las opciones por su error
+    en los meses que tienen todas en común, y con el mayorista diario desde 2026 eran 4 a 6 meses. Con el Mercado
+    Central el 29-nov habría dado 1,48 en vez de 1,67. Probado y descartado: (1) apagar el arrastre solo a mitad de
+    mes (`IPC_ARRASTRE_MITAD=0`): el nacional mejora (mitad 0,213 -> 0,209, día 22 0,188 -> 0,180) pero verduras y
+    frutas empeoran como rubro (verduras día 15 4,43 -> 4,74; frutas 2,81 -> 2,97): es compensación, no mejora;
+    (2) ordenar las opciones comparándolas de a pares, cada par en sus meses comunes (`IPC_ORDEN=pares`, queda
+    apagada): verduras mejora en los tres cortes (fin 3,97 -> 3,79) pero de 16 rubros con cambios 8 empeoran y el
+    nacional también (día 22 0,188 -> 0,205, fin 0,166 -> 0,171). Con nov-26 en la calibración, el corte del 22 ya
+    elige solo el Mercado Central del mes para verduras; el del 15 todavía no.
+  - *IPC de la Ciudad*: la Ciudad publicó nov-26 el 10-dic y la API de datos.gob.ar seguía en octubre el 16-dic, así
+    que la víspera no lo tuvo. `fuentes.actualizar_ipcba` ahora completa el mes que falta con el informe en PDF de la
+    Ciudad (cuadros C.1 y de estacionales/regulados/resto, leídos con pdfplumber; se acepta solo si el índice del mes
+    anterior coincide con la API y cada variación cierra con la publicada). Esta vez no habría ayudado: la víspera con
+    la Ciudad da 1,34 (−0,18) porque la Ciudad midió ropa −1,2% y alimentos +0,1% contra 1,45% y 0,21% de INDEC GBA.
+    En la historia la Ciudad anticipa mejor que el modelo justo en esos rubros (alimentos 0,40 contra 0,75; ropa 0,84
+    contra 1,26), así que los pesos de la víspera no se tocan (ropa pasa sola de 1,00 a 0,95).
+  - *Zona Fría*: la tarea semanal de regulados ahora busca también cambios de régimen de subsidios por zona (Zona
+    Fría, tarifa social, bloques subsidiados) y los carga en `subsidios_gas.csv` como brecha de factura.
+  - *Tiendas en prueba paralela* (`tiendas.py`, `scripts/indice_tiendas.py`, paso diario sin efecto en el pronóstico):
+    índice diario por rubro (ropa, calzado, electro, hogar) con el precio de lista; el precio final queda de referencia
+    porque lo dominan las promociones (Black Friday 27 a 29-nov: 95-100% de los productos de Legacy, Tascani y Port Said
+    con descuento). Variación mensual contra INDEC GBA en `data/nowcast/tiendas_mensual.csv`. Para nov-26 no había
+    con qué comparar (el relevamiento empezó el 18-nov); aun con un pronóstico perfecto de ropa el error de nov habría
+    sido −0,10 en vez de −0,09 (ropa estaba sobreestimada y compensaba).
 - **Adoptado el 3-dic-2026: regla de Semana Santa para turismo (09.resto).** El "resto" de recreación es casi todo
   paquetes turísticos, y marzo y abril dependen de la fecha de Pascua: con Pascua tardía (después del 9 de abril:
   2017, 2019, 2022, 2025) marzo cae ~8 pp contra el IPC; con Pascua temprana marzo se sostiene y cae abril. Ajuste
