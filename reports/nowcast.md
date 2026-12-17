@@ -1,6 +1,6 @@
 # Pronóstico IPC diciembre 2026
 
-*Calculado el 16/12/2026. Último dato oficial de INDEC: noviembre 2026.*
+*Calculado el 17/12/2026. Último dato oficial de INDEC: noviembre 2026.*
 
 ## 1,0% mensual (rango probable 0,6% a 1,3%)
 
@@ -155,7 +155,7 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Pampeana | 04.5 | regla: subsidios al gas | -0,25 | 4,45 | -0,04 |
 | Cuyo | 04.5 | regla: subsidios al gas | -0,25 | 2,18 | -0,04 |
 | Patagonia | 04.5 | regla: subsidios al gas | -0,25 | 3,53 | -0,05 |
-| GBA | 01.1.resto | supermercados online | 0,99 | 2,88 | -0,00 |
+| GBA | 01.1.resto | supermercados online | 1,01 | 2,88 | -0,00 |
 | GBA | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,45 | 1,08 | 0,05 |
 | Pampeana | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,41 | 0,38 | 0,17 |
 | Noreste | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,74 | -0,71 | 0,21 |
@@ -246,17 +246,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 
 | Clase | Días | Variación en lo que va del mes % | Variación mensual (promedio vs. mes anterior) % |
 |---|---|---|---|
-| Pan y cereales | 14 | 0,65 | 1,05 |
-| Carnes y derivados | 14 | -0,86 | 0,63 |
-| Leche, lácteos y huevos | 14 | 1,79 | 1,07 |
-| Aceites, grasas y manteca | 14 | 0,59 | 0,97 |
-| Frutas | 14 | -0,45 | 0,10 |
-| Verduras, tubérculos y legumbres | 14 | -0,07 | -0,81 |
-| Azúcar, dulces, chocolate, golosinas | 14 | 1,94 | 1,26 |
-| Otros alimentos (pescados, condimentos, etc.) | 14 | 1,21 | 0,99 |
-| Café, té, yerba y cacao | 14 | 1,64 | 0,54 |
-| Aguas, gaseosas y jugos | 14 | 0,61 | 3,02 |
-| Bebidas alcohólicas | 14 | 0,54 | 1,42 |
-| Limpieza y conservación del hogar | 14 | 1,25 | 0,60 |
-| Productos medicinales | 14 | 0,87 | 0,29 |
-| Cuidado personal | 14 | 1,90 | 1,45 |
+| Pan y cereales | 15 | 0,75 | 1,07 |
+| Carnes y derivados | 15 | -0,82 | 0,60 |
+| Leche, lácteos y huevos | 15 | 1,84 | 1,15 |
+| Aceites, grasas y manteca | 15 | 0,61 | 0,98 |
+| Frutas | 15 | -0,40 | 0,07 |
+| Verduras, tubérculos y legumbres | 15 | 0,09 | -0,80 |
+| Azúcar, dulces, chocolate, golosinas | 15 | 1,91 | 1,32 |
+| Otros alimentos (pescados, condimentos, etc.) | 15 | 1,21 | 1,01 |
+| Café, té, yerba y cacao | 15 | 1,69 | 0,59 |
+| Aguas, gaseosas y jugos | 15 | 0,61 | 3,03 |
+| Bebidas alcohólicas | 15 | 0,54 | 1,44 |
+| Limpieza y conservación del hogar | 15 | 1,66 | 0,67 |
+| Productos medicinales | 15 | 1,08 | 0,33 |
+| Cuidado personal | 15 | 1,94 | 1,53 |

@@ -106,6 +106,10 @@ fecha,rubro,tienda,lista,final
 2026-12-16,electro,,100.078,99.516
 2026-12-16,hogar,,100.940,100.845
 2026-12-16,ropa,,102.673,103.788
+2026-12-17,calzado,,100.797,100.778
+2026-12-17,electro,,100.109,99.502
+2026-12-17,hogar,,101.000,100.907
+2026-12-17,ropa,,102.673,103.788
 2026-11-18,ropa,equus,100.000,100.000
 2026-11-19,ropa,equus,100.000,100.000
 2026-11-20,ropa,equus,100.000,100.000
@@ -133,6 +137,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,ropa,equus,101.097,107.212
 2026-12-15,ropa,equus,101.097,107.212
 2026-12-16,ropa,equus,101.097,107.196
+2026-12-17,ropa,equus,101.097,107.196
 2026-11-18,ropa,portsaid,100.000,100.000
 2026-11-19,ropa,portsaid,100.000,100.000
 2026-11-20,ropa,portsaid,100.000,100.000
@@ -160,6 +165,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,ropa,portsaid,98.379,99.355
 2026-12-15,ropa,portsaid,100.244,109.618
 2026-12-16,ropa,portsaid,100.244,117.248
+2026-12-17,ropa,portsaid,100.244,117.248
 2026-11-18,ropa,tascani,100.000,100.000
 2026-11-19,ropa,tascani,100.000,100.000
 2026-11-20,ropa,tascani,100.065,99.519
@@ -187,6 +193,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,ropa,tascani,100.208,99.513
 2026-12-15,ropa,tascani,100.208,99.513
 2026-12-16,ropa,tascani,100.208,99.513
+2026-12-17,ropa,tascani,100.208,99.513
 2026-11-18,ropa,levis,100.000,100.000
 2026-11-19,ropa,levis,99.990,100.058
 2026-11-20,ropa,levis,99.991,101.706
@@ -214,6 +221,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,ropa,levis,105.177,105.390
 2026-12-15,ropa,levis,105.177,105.390
 2026-12-16,ropa,levis,105.177,105.390
+2026-12-17,ropa,levis,105.177,105.390
 2026-11-18,ropa,legacy,100.000,100.000
 2026-11-19,ropa,legacy,100.000,100.000
 2026-11-20,ropa,legacy,100.000,100.000
@@ -241,6 +249,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,ropa,legacy,108.469,107.566
 2026-12-15,ropa,legacy,108.469,107.566
 2026-12-16,ropa,legacy,108.469,107.566
+2026-12-17,ropa,legacy,108.469,107.566
 2026-11-18,ropa,mimo,100.000,100.000
 2026-11-19,ropa,mimo,100.000,114.167
 2026-11-20,ropa,mimo,100.000,100.187
@@ -268,6 +277,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,ropa,mimo,101.028,88.078
 2026-12-15,ropa,mimo,101.115,88.154
 2026-12-16,ropa,mimo,101.115,88.154
+2026-12-17,ropa,mimo,101.115,88.154
 2026-11-18,calzado,topper,100.000,100.000
 2026-11-19,calzado,topper,100.000,100.010
 2026-11-20,calzado,topper,100.000,100.010
@@ -295,6 +305,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,calzado,topper,100.796,101.139
 2026-12-15,calzado,topper,100.797,100.778
 2026-12-16,calzado,topper,100.797,100.778
+2026-12-17,calzado,topper,100.797,100.778
 2026-11-18,electro,naldo,100.000,100.000
 2026-11-19,electro,naldo,100.004,100.012
 2026-11-20,electro,naldo,99.914,99.929
@@ -322,6 +333,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,electro,naldo,99.929,100.042
 2026-12-15,electro,naldo,99.883,100.046
 2026-12-16,electro,naldo,99.882,100.044
+2026-12-17,electro,naldo,99.927,100.126
 2026-11-18,electro,cetrogar,100.000,100.000
 2026-11-19,electro,cetrogar,100.008,100.026
 2026-11-20,electro,cetrogar,100.008,99.906
@@ -349,6 +361,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,electro,cetrogar,100.108,98.771
 2026-12-15,electro,cetrogar,100.276,98.773
 2026-12-16,electro,cetrogar,100.669,98.564
+2026-12-17,electro,cetrogar,100.728,98.413
 2026-11-18,electro,coppel,100.000,100.000
 2026-11-19,electro,coppel,100.004,100.011
 2026-11-20,electro,coppel,100.006,100.009
@@ -376,6 +389,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,electro,coppel,100.063,99.819
 2026-12-15,electro,coppel,100.064,99.837
 2026-12-16,electro,coppel,100.072,99.866
+2026-12-17,electro,coppel,100.078,99.875
 2026-11-19,electro,pardo,100.000,100.000
 2026-11-20,electro,pardo,100.018,99.996
 2026-11-21,electro,pardo,100.018,99.996
@@ -402,6 +416,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,electro,pardo,100.165,99.952
 2026-12-15,electro,pardo,100.171,99.957
 2026-12-16,electro,pardo,99.694,99.597
+2026-12-17,electro,pardo,99.708,99.603
 2026-11-19,hogar,easy,100.000,100.000
 2026-11-20,hogar,easy,99.961,99.947
 2026-11-21,hogar,easy,99.961,100.840
@@ -428,6 +443,7 @@ fecha,rubro,tienda,lista,final
 2026-12-14,hogar,easy,100.491,89.184
 2026-12-15,hogar,easy,100.593,100.451
 2026-12-16,hogar,easy,100.939,100.566
+2026-12-17,hogar,easy,101.059,100.689
 2026-11-19,hogar,blaisten,100.000,100.000
 2026-11-20,hogar,blaisten,100.000,100.000
 2026-11-21,hogar,blaisten,100.000,100.000
@@ -454,3 +470,4 @@ fecha,rubro,tienda,lista,final
 2026-12-14,hogar,blaisten,100.512,100.695
 2026-12-15,hogar,blaisten,100.799,100.983
 2026-12-16,hogar,blaisten,100.941,101.125
+2026-12-17,hogar,blaisten,100.941,101.125

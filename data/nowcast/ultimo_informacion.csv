@@ -191,4 +191,4 @@ Patagonia,12.resto,Inflación reciente,1.5901,1.0000,,"Inflación general +1,5% 
 Pampeana,04.5,regla: subsidios al gas,-0.2500,0.2250,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,4.4453,4.3890,0.6455,-0.0363,False,,3.4340,-0.0012
 Cuyo,04.5,regla: subsidios al gas,-0.2500,0.2250,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,2.1845,2.1282,0.6979,-0.0393,False,,0.6370,-0.0003
 Patagonia,04.5,regla: subsidios al gas,-0.2500,0.2750,True,"Factura de gas de los hogares con subsidio -0,2 pp respecto de la de los hogares sin subsidio (bonificaciones y bloques de consumo)",04,3.5294,3.4607,0.6808,-0.0468,False,,0.6771,-0.0003
-GBA,01.1.resto,supermercados online,0.9917,0.6000,,14 días,01,2.8780,1.7462,0.0032,-0.0036,False,,11.2423,-0.0004
+GBA,01.1.resto,supermercados online,1.0113,0.6000,,15 días,01,2.8780,1.7580,0.0032,-0.0035,False,,11.2423,-0.0004
