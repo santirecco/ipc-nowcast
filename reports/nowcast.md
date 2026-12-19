@@ -1,14 +1,14 @@
 # Pronóstico IPC diciembre 2026
 
-*Calculado el 18/12/2026. Último dato oficial de INDEC: noviembre 2026.*
+*Calculado el 19/12/2026. Último dato oficial de INDEC: noviembre 2026.*
 
 ## 1,0% mensual (rango probable 0,6% a 1,3%)
 
 | | % mensual |
 |---|---|
-| **Pronóstico** | **0,97** |
+| **Pronóstico** | **0,96** |
 | Solo modelo estadístico | 1,24 |
-| Modelo + información del mes (de abajo hacia arriba) | 0,97 |
+| Modelo + información del mes (de abajo hacia arriba) | 0,96 |
 | IPC Ciudad de Buenos Aires del mes | — (todavía no publicado) |
 | Ajuste estacional al IPC Ciudad (pp) | 0,00 |
 | REM del BCRA (referencia) | 1,8 |
@@ -31,18 +31,18 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Comunicación | 2,6 | 1,74 | 0,05 |
 | Prendas de vestir y calzado | 6,5 | 0,67 | 0,04 |
 | Educación | 2,2 | 1,58 | 0,04 |
-| Alimentos y bebidas no alcohólicas | 28,3 | -1,13 | -0,32 |
+| Alimentos y bebidas no alcohólicas | 28,3 | -1,15 | -0,33 |
 
 ## Por región
 
 | Región | Peso % | Variación % |
 |---|---|---|
-| GBA | 45,2 | 1,20 |
-| Pampeana | 33,8 | 0,82 |
-| Noreste | 4,5 | 0,62 |
+| GBA | 45,2 | 1,19 |
+| Pampeana | 33,8 | 0,81 |
+| Noreste | 4,5 | 0,61 |
 | Noroeste | 6,8 | 0,52 |
-| Cuyo | 5,2 | 0,71 |
-| Patagonia | 4,5 | 1,12 |
+| Cuyo | 5,2 | 0,70 |
+| Patagonia | 4,5 | 1,11 |
 
 ## Información del mes incorporada
 
@@ -69,48 +69,48 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Patagonia | 02.2 | calendario de regulados | 4,58 | 1,25 | 1,74 |
 | Patagonia | 04.5 | calendario de regulados | 2,26 | 3,71 | -0,39 |
 | Patagonia | 06.4.1 | calendario de regulados | 2,33 | 1,36 | 0,43 |
-| GBA | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,48 | 5,59 | -1,32 |
-| Pampeana | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,70 | 6,09 | -1,64 |
-| Noreste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,25 | 5,07 | -1,69 |
-| Noroeste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,62 | 5,91 | -1,74 |
-| Cuyo | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 2,19 | 7,20 | -1,92 |
-| Patagonia | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 0,04 | 2,33 | -0,82 |
-| GBA | 01.1.4 | Góndolas (SEPA) | 0,95 | 0,47 | 0,08 |
-| Pampeana | 01.1.4 | Góndolas (SEPA) | 0,49 | -0,34 | 0,10 |
-| Noreste | 01.1.4 | Góndolas (SEPA) | 0,42 | -0,45 | 0,10 |
-| Noroeste | 01.1.4 | Góndolas (SEPA) | 0,20 | -1,08 | 0,13 |
-| Cuyo | 01.1.4 | Góndolas (SEPA) | 0,74 | 0,01 | 0,09 |
-| Patagonia | 01.1.4 | Góndolas (SEPA) | 0,59 | 0,05 | 0,07 |
+| GBA | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,41 | 5,59 | -1,34 |
+| Pampeana | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,64 | 6,09 | -1,67 |
+| Noreste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,18 | 5,07 | -1,72 |
+| Noroeste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 1,55 | 5,91 | -1,77 |
+| Cuyo | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | 2,12 | 7,20 | -1,95 |
+| Patagonia | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) | -0,03 | 2,33 | -0,85 |
+| GBA | 01.1.4 | Góndolas (SEPA) | 0,96 | 0,47 | 0,08 |
+| Pampeana | 01.1.4 | Góndolas (SEPA) | 0,50 | -0,34 | 0,11 |
+| Noreste | 01.1.4 | Góndolas (SEPA) | 0,44 | -0,45 | 0,10 |
+| Noroeste | 01.1.4 | Góndolas (SEPA) | 0,24 | -1,08 | 0,13 |
+| Cuyo | 01.1.4 | Góndolas (SEPA) | 0,76 | 0,01 | 0,09 |
+| Patagonia | 01.1.4 | Góndolas (SEPA) | 0,62 | 0,05 | 0,08 |
 | GBA | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | -1,74 | 0,17 | -0,09 |
 | Pampeana | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 0,10 | 2,02 | -0,08 |
 | Noreste | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 0,54 | 2,46 | -0,07 |
 | Noroeste | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 4,27 | 5,71 | -0,05 |
 | Cuyo | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 2,57 | 1,83 | 0,03 |
 | Patagonia | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 5,89 | 2,92 | 0,14 |
-| GBA | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,51 | 1,60 | -0,01 |
-| Pampeana | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,50 | 1,71 | -0,01 |
-| Noreste | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,62 | 1,85 | -0,01 |
-| Noroeste | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,70 | 2,21 | -0,02 |
-| Cuyo | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,52 | 1,59 | -0,00 |
-| Patagonia | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,43 | 1,66 | -0,01 |
-| GBA | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,18 | 1,00 | 0,00 |
-| Pampeana | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,82 | 0,64 | 0,00 |
-| Noreste | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,89 | 0,90 | -0,00 |
-| Noroeste | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,27 | 1,58 | -0,00 |
-| Cuyo | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,56 | 2,09 | -0,01 |
-| Patagonia | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,80 | 0,38 | 0,01 |
-| GBA | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,42 | 1,06 | 0,03 |
-| Pampeana | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,46 | 1,72 | -0,02 |
-| Noreste | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,82 | 1,06 | -0,02 |
-| Noroeste | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,38 | 1,45 | -0,01 |
-| Cuyo | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,76 | 1,10 | 0,05 |
-| Patagonia | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,63 | 1,66 | -0,00 |
-| GBA | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,85 | 0,60 | 0,12 |
+| GBA | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,52 | 1,60 | -0,00 |
+| Pampeana | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,51 | 1,71 | -0,01 |
+| Noreste | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,63 | 1,85 | -0,01 |
+| Noroeste | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,71 | 2,21 | -0,02 |
+| Cuyo | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,53 | 1,59 | -0,00 |
+| Patagonia | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,44 | 1,66 | -0,01 |
+| GBA | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,20 | 1,00 | 0,01 |
+| Pampeana | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,84 | 0,64 | 0,00 |
+| Noreste | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,91 | 0,90 | 0,00 |
+| Noroeste | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,28 | 1,58 | -0,00 |
+| Cuyo | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,57 | 2,09 | -0,01 |
+| Patagonia | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,81 | 0,38 | 0,01 |
+| GBA | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,43 | 1,06 | 0,03 |
+| Pampeana | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,47 | 1,72 | -0,02 |
+| Noreste | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,83 | 1,06 | -0,01 |
+| Noroeste | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,39 | 1,45 | -0,00 |
+| Cuyo | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,77 | 1,10 | 0,05 |
+| Patagonia | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,64 | 1,66 | -0,00 |
+| GBA | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,84 | 0,60 | 0,11 |
 | Pampeana | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,81 | 1,00 | -0,09 |
-| Noreste | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,99 | 0,93 | 0,03 |
-| Noroeste | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,88 | 0,96 | -0,03 |
-| Cuyo | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,10 | 1,16 | -0,02 |
-| Patagonia | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,09 | 1,01 | 0,03 |
+| Noreste | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,97 | 0,93 | 0,02 |
+| Noroeste | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,86 | 0,96 | -0,04 |
+| Cuyo | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,08 | 1,16 | -0,03 |
+| Patagonia | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,08 | 1,01 | 0,03 |
 | GBA | 02.2 | Aumentos anunciados (listas de precios y tarifas) | 0,06 | 0,48 | -0,02 |
 | Pampeana | 02.2 | Aumentos anunciados (listas de precios y tarifas) | 0,02 | 0,13 | -0,01 |
 | Noreste | 02.2 | Aumentos anunciados (listas de precios y tarifas) | 0,14 | 1,10 | -0,04 |
@@ -118,17 +118,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Cuyo | 02.2 | Aumentos anunciados (listas de precios y tarifas) | 0,07 | 0,55 | -0,03 |
 | Patagonia | 02.2 | Aumentos anunciados (listas de precios y tarifas) | 0,04 | 0,30 | -0,02 |
 | GBA | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 2,04 | 0,91 | 0,68 |
-| Pampeana | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,81 | 0,98 | 0,51 |
+| Pampeana | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,81 | 0,98 | 0,52 |
 | Noreste | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,71 | 0,95 | 0,38 |
-| Noroeste | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,98 | 1,07 | 0,58 |
-| Cuyo | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 2,06 | 1,35 | 0,42 |
+| Noroeste | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,99 | 1,07 | 0,58 |
+| Cuyo | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 2,07 | 1,35 | 0,43 |
 | Patagonia | 05.6 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,84 | 1,29 | 0,26 |
-| GBA | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,46 | 1,28 | 0,07 |
+| GBA | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,47 | 1,28 | 0,07 |
 | Pampeana | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,09 | 1,23 | -0,06 |
 | Noreste | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,37 | 1,30 | 0,03 |
-| Noroeste | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,16 | 1,24 | -0,04 |
+| Noroeste | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,17 | 1,24 | -0,04 |
 | Cuyo | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,38 | 1,16 | 0,11 |
-| Patagonia | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,48 | 0,96 | 0,12 |
+| Patagonia | 06.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,48 | 0,96 | 0,13 |
 | GBA | 07.1 | Listas de precios de autos 0 km | 1,81 | 2,02 | -0,06 |
 | Pampeana | 07.1 | Listas de precios de autos 0 km | 1,75 | 0,94 | 0,24 |
 | Noreste | 07.1 | Listas de precios de autos 0 km | 1,75 | 1,08 | 0,19 |
@@ -155,7 +155,7 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Pampeana | 04.5 | regla: subsidios al gas | -0,25 | 4,45 | -0,04 |
 | Cuyo | 04.5 | regla: subsidios al gas | -0,25 | 2,18 | -0,04 |
 | Patagonia | 04.5 | regla: subsidios al gas | -0,25 | 3,53 | -0,05 |
-| GBA | 01.1.resto | supermercados online | 1,02 | 2,88 | -0,00 |
+| GBA | 01.1.resto | supermercados online | 1,03 | 2,88 | -0,00 |
 | GBA | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,45 | 1,08 | 0,05 |
 | Pampeana | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,41 | 0,38 | 0,17 |
 | Noreste | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,74 | -0,71 | 0,21 |
@@ -246,17 +246,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 
 | Clase | Días | Variación en lo que va del mes % | Variación mensual (promedio vs. mes anterior) % |
 |---|---|---|---|
-| Pan y cereales | 16 | 0,91 | 1,11 |
-| Carnes y derivados | 16 | -0,81 | 0,57 |
-| Leche, lácteos y huevos | 16 | 1,81 | 1,21 |
-| Aceites, grasas y manteca | 16 | 0,93 | 1,01 |
-| Frutas | 16 | -0,15 | 0,06 |
-| Verduras, tubérculos y legumbres | 16 | -0,32 | -0,81 |
-| Azúcar, dulces, chocolate, golosinas | 16 | 1,89 | 1,37 |
-| Otros alimentos (pescados, condimentos, etc.) | 16 | 1,11 | 1,02 |
-| Café, té, yerba y cacao | 16 | 1,62 | 0,64 |
-| Aguas, gaseosas y jugos | 16 | 0,35 | 3,03 |
-| Bebidas alcohólicas | 16 | 0,51 | 1,46 |
-| Limpieza y conservación del hogar | 16 | 1,68 | 0,74 |
-| Productos medicinales | 16 | 1,43 | 0,38 |
-| Cuidado personal | 16 | 2,94 | 1,66 |
+| Pan y cereales | 17 | 0,90 | 1,14 |
+| Carnes y derivados | 17 | -0,78 | 0,54 |
+| Leche, lácteos y huevos | 17 | 1,83 | 1,27 |
+| Aceites, grasas y manteca | 17 | 0,96 | 1,04 |
+| Frutas | 17 | 0,06 | 0,06 |
+| Verduras, tubérculos y legumbres | 17 | -0,09 | -0,81 |
+| Azúcar, dulces, chocolate, golosinas | 17 | 1,94 | 1,42 |
+| Otros alimentos (pescados, condimentos, etc.) | 17 | 1,12 | 1,03 |
+| Café, té, yerba y cacao | 17 | 1,65 | 0,68 |
+| Aguas, gaseosas y jugos | 17 | 0,36 | 3,02 |
+| Bebidas alcohólicas | 17 | 0,51 | 1,47 |
+| Limpieza y conservación del hogar | 17 | 1,69 | 0,79 |
+| Productos medicinales | 17 | 1,44 | 0,43 |
+| Cuidado personal | 17 | 2,98 | 1,78 |
