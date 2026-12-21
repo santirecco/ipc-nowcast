@@ -1,16 +1,16 @@
 {
-  "fecha_calculo": "2026-12-20",
+  "fecha_calculo": "2026-12-21",
   "mes": "2026-12",
-  "estimacion": 0.9656,
-  "rango_bajo": 0.6165,
-  "rango_alto": 1.3147,
+  "estimacion": 0.9682,
+  "rango_bajo": 0.6191,
+  "rango_alto": 1.3173,
   "solo_modelo_estadistico": 1.2441,
   "proyeccion_pura": 1.5472,
-  "abajo_arriba": 0.9656,
+  "abajo_arriba": 0.9682,
   "ipc_caba": null,
   "ajuste_caba": 0.0,
   "rem": 1.84,
   "datos_incorporados": 108,
-  "dias_supermercados": 31,
+  "dias_supermercados": 32,
   "momento": "mitad_de_mes"
 }
