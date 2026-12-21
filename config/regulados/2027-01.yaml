@@ -1,0 +1,35 @@
+# Calendario de aumentos regulados - enero 2027
+# Cada ítem reemplaza la proyección estadística de su parte del componente INDEC indicado.
+#   componente:  código INDEC (grupo o clase) al que pertenece
+#   parte:       qué fracción del componente representa el ítem (0-1). Ej.: electricidad ≈ 55% de 04.5
+#   regiones:    regiones INDEC alcanzadas
+#   variacion:   % de aumento
+#   vigencia:    fecha desde la que rige (para el cálculo de arrastre)
+#   confianza:   alta (resolución oficial) / media (prensa con cifras) / baja (estimación)
+# Validar una vez por semana: corregir cifras o agregar ítems nuevos.
+mes: "2027-01"
+items:
+  # Cuadros todavía no oficializados (A24 16-dic); la Ciudad convocó audiencia pública por las tarifas 2027 el 29-dic.
+  # Otra fuente con las mismas cifras: https://diarioelobservador.com.ar/aumentos-en-el-transporte-y-multas-elevadas-lo-que-traera-enero-de-2027/
+  - nombre: Colectivos CABA (+3,5%, mínimo $996,60 a $1.031,48) y Provincia de Bs. As. (+3,8%, mínimo $1.348,71 a $1.399,96), promedio
+    componente: "07.3"
+    parte: 0.45
+    regiones: [GBA]
+    variacion: 3.65
+    vigencia: "2027-01-01"
+    confianza: media
+    fuente: https://www.econoblog.com.ar/162329/nuevas-tarifas-del-boleto-de-colectivos-en-enero-de-2027/
+
+  - nombre: Subte de Buenos Aires ($1.966 a $2.034,81; fórmula 2% + IPC noviembre)
+    componente: "07.3"
+    parte: 0.10
+    regiones: [GBA]
+    variacion: 3.50
+    vigencia: "2027-01-01"
+    confianza: media
+    fuente: https://www.a24.com/economia/colectivos-subtes-y-peajes-cuanto-costaria-viajar-el-amba-enero-n1626346
+
+  # No cargados (sin cifra concreta al 21-dic): luz y gas (cuadros de enero sin publicar), colectivos nacionales y trenes,
+  # taxis, combustibles (el Decreto 1434/2026 difiere el ICL/IDC al 1-ene-2027, sin monto informado), prepagas
+  # (solo estimación 1,9-2% de MiObraSocial, sin anuncios por empresa), telefonía, cigarrillos, colegios, pan, streaming.
+  # Peajes AUSA +3,5% en enero según A24, pero el modelo no tiene el componente 07.2.4.
