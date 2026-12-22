@@ -2,13 +2,13 @@
 
 *Calculado el 22/12/2026. Último dato oficial de INDEC: noviembre 2026.*
 
-## 0,8% mensual (rango probable 0,5% a 1,2%)
+## 1,0% mensual (rango probable 0,6% a 1,3%)
 
 | | % mensual |
 |---|---|
-| **Pronóstico** | **0,84** |
+| **Pronóstico** | **0,96** |
 | Solo modelo estadístico | 1,53 |
-| Modelo + información del mes (de abajo hacia arriba) | 0,84 |
+| Modelo + información del mes (de abajo hacia arriba) | 0,96 |
 | IPC Ciudad de Buenos Aires del mes | — (todavía no publicado) |
 | Ajuste estacional al IPC Ciudad (pp) | 0,00 |
 | REM del BCRA (referencia) | 1,8 |
@@ -31,18 +31,18 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Comunicación | 2,6 | 1,74 | 0,05 |
 | Prendas de vestir y calzado | 6,5 | 0,67 | 0,04 |
 | Educación | 2,2 | 1,58 | 0,04 |
-| Alimentos y bebidas no alcohólicas | 28,3 | -1,56 | -0,44 |
+| Alimentos y bebidas no alcohólicas | 28,3 | -1,14 | -0,32 |
 
 ## Por región
 
 | Región | Peso % | Variación % |
 |---|---|---|
-| GBA | 45,2 | 1,09 |
-| Pampeana | 33,8 | 0,70 |
+| GBA | 45,2 | 1,20 |
+| Pampeana | 33,8 | 0,83 |
 | Noreste | 4,5 | 0,38 |
-| Noroeste | 6,8 | 0,31 |
-| Cuyo | 5,2 | 0,58 |
-| Patagonia | 4,5 | 1,01 |
+| Noroeste | 6,8 | 0,36 |
+| Cuyo | 5,2 | 0,90 |
+| Patagonia | 4,5 | 1,08 |
 
 ## Información del mes incorporada
 
@@ -87,12 +87,12 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Noroeste | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 4,27 | 5,71 | -0,05 |
 | Cuyo | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 2,35 | 1,83 | 0,02 |
 | Patagonia | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 5,95 | 2,92 | 0,14 |
-| GBA | 01.1.7 | Mayorista: Mercado Central + arrastre mayorista del mes anterior | -21,01 | -8,82 | -1,37 |
-| Pampeana | 01.1.7 | Mayorista: Mercado Central + arrastre mayorista del mes anterior | -19,64 | -7,44 | -1,38 |
-| Noreste | 01.1.7 | Mayorista: Mercado Central + arrastre mayorista del mes anterior | -14,23 | -2,04 | -1,37 |
-| Noroeste | 01.1.7 | Mayorista: Mercado Central + arrastre mayorista del mes anterior | -17,18 | -4,99 | -1,43 |
-| Cuyo | 01.1.7 | Mayorista: Mercado Central + arrastre mayorista del mes anterior | -26,04 | -13,85 | -1,53 |
-| Patagonia | 01.1.7 | Mayorista: Mercado Central + arrastre mayorista del mes anterior | -18,73 | -6,54 | -1,37 |
+| GBA | 01.1.7 | Frutas y verduras frescas en góndola (SEPA) + mayorista: Mercado Central | -16,88 | -8,82 | -0,90 |
+| Pampeana | 01.1.7 | Frutas y verduras frescas en góndola (SEPA) + mayorista: Mercado Central | -15,83 | -7,44 | -0,95 |
+| Noreste | 01.1.7 | Frutas y verduras frescas en góndola (SEPA) + mayorista: Mercado Central | -14,30 | -2,04 | -1,38 |
+| Noroeste | 01.1.7 | Frutas y verduras frescas en góndola (SEPA) + mayorista: Mercado Central | -15,97 | -4,99 | -1,29 |
+| Cuyo | 01.1.7 | Frutas y verduras frescas en góndola (SEPA) + mayorista: Mercado Central | -17,34 | -13,85 | -0,44 |
+| Patagonia | 01.1.7 | Frutas y verduras frescas en góndola (SEPA) + mayorista: Mercado Central | -16,44 | -6,54 | -1,12 |
 | GBA | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,53 | 1,60 | -0,00 |
 | Pampeana | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,50 | 1,71 | -0,01 |
 | Noreste | 01.1.8 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,68 | 1,85 | -0,00 |
@@ -253,7 +253,7 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Frutas | 20 | 0,55 | 0,12 |
 | Verduras, tubérculos y legumbres | 20 | 0,20 | -0,77 |
 | Azúcar, dulces, chocolate, golosinas | 20 | 1,62 | 1,51 |
-| Otros alimentos (pescados, condimentos, etc.) | 20 | 1,38 | 1,11 |
+| Otros alimentos (pescados, condimentos, etc.) | 20 | 1,39 | 1,11 |
 | Café, té, yerba y cacao | 20 | 1,67 | 0,79 |
 | Aguas, gaseosas y jugos | 20 | 0,05 | 2,99 |
 | Bebidas alcohólicas | 20 | 0,35 | 1,52 |
