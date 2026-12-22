@@ -144,3 +144,18 @@ def test_calendario_y_senal_no_se_cuentan_dos_veces(monkeypatch):
     partes = {it["fuente"]: it["parte"] for it in info if it["componente"] == "07.2.2"}
     assert abs(partes["calendario de regulados"] - 0.7) < 1e-9
     assert abs(partes["surtidor"] - 0.3) < 1e-9
+
+
+def test_prestadas_de_completo():
+    # SEPA + mayorista de verduras: a mitad de mes se toma del mes completo solo si el corte no la puede elegir
+    # por su cuenta y a fin de mes cumple la regla
+    meses = pd.date_range("2024-01-01", periods=8, freq="MS")
+    regiones = ["GBA", "Pampeana"]
+    p = pd.DataFrame([{"mes": m, "region": r, "real": 1.0, "proy": 3.0, "pred": 1.1} for m in meses for r in regiones])
+    opc_fin = [{"fuentes": "sepaf+may", "coef": [0.3, 0.05, 0.7], "meses": 8, "oos_todo": p}]
+    assert [o["fuentes"] for o in adelantados._prestadas("01.1.7", "22", [], opc_fin)] == ["sepaf+may"]
+    assert adelantados._prestadas("01.1.7", "22", [{"fuentes": "sepaf+may"}], opc_fin) == []
+    assert adelantados._prestadas("01.1.7", "completo", [], opc_fin) == []
+    assert adelantados._prestadas("01.1.2", "22", [], opc_fin) == []
+    # con pocos meses a fin de mes todavía no se presta
+    assert adelantados._prestadas("01.1.7", "22", [], opc_fin, hasta=meses[3]) == []

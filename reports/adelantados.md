@@ -1,6 +1,6 @@
 # Indicadores adelantados de alimentos
 
-*Generado el 15/12/2026.*
+*Generado el 22/12/2026.*
 
 Para cada clase de alimentos se mide si los precios de góndola de todo el país (SEPA), los precios mayoristas
 de verduras y frutas (Mercado Central) y el precio de la hacienda (carne) anticipan el dato de INDEC mejor que la
@@ -60,7 +60,7 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Frutas | sepaf+may | 3 | 4,46 | 3,42 | no |
 | Frutas | sepaf+may+arrm | 3 | 4,46 | 3,39 | no |
 | Verduras, tubérculos y legumbres | arr | 15 | 5,66 | 6,07 | no |
-| Verduras, tubérculos y legumbres | arrm | 22 | 6,39 | 5,36 | **sí** |
+| Verduras, tubérculos y legumbres | arrm | 22 | 6,39 | 5,36 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | mayorista | 7 | 5,60 | 4,08 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | may+arrm | 7 | 5,60 | 4,03 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | propio | 35 | 6,79 | 6,54 | sí, si falta la anterior |
@@ -68,7 +68,7 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Verduras, tubérculos y legumbres | sepa+propio | 18 | 6,64 | 7,30 | no |
 | Verduras, tubérculos y legumbres | sepaf | 19 | 6,73 | 5,54 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | sepaf+arrm | 16 | 5,75 | 6,03 | no |
-| Verduras, tubérculos y legumbres | sepaf+may | 3 | 5,62 | 4,34 | no |
+| Verduras, tubérculos y legumbres | sepaf+may | 3 | 5,62 | 4,34 | **sí** (con los coeficientes del mes completo) |
 | Verduras, tubérculos y legumbres | sepaf+may+arrm | 3 | 5,62 | 11,01 | no |
 | Azúcar, dulces y golosinas | arr | 15 | 0,77 | 0,72 | sí, si falta la anterior |
 | Azúcar, dulces y golosinas | propio | 35 | 2,27 | 1,78 | sí, si falta la anterior |

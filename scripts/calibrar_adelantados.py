@@ -34,6 +34,8 @@ def main():
             ops = [o["fuentes"] for o in calib.get(corte, {}).get(f.clase, [])]
             pos = ops.index(f.fuentes.split("+")) if f.fuentes.split("+") in ops else None
             usa = "no" if pos is None else ("**sí**" if pos == 0 else "sí, si falta la anterior")
+            if pos is not None and calib[corte][f.clase][pos].get("coef_de") == "completo":
+                usa += " (con los coeficientes del mes completo)"
             lineas.append(f"| {adelantados.NOMBRES.get(f.clase, f.clase)} | {nombres_f.get(f.fuentes, f.fuentes)} | {f.meses} | "
                           f"{_n(f.error_proyeccion)} | {_n(f.error_con_fuente)} | {usa} |")
         lineas.append("")
