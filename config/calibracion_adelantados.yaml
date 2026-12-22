@@ -308,6 +308,17 @@
     meses: 7
   01.1.7:
   - fuentes:
+    - sepaf
+    - may
+    coef: &id001
+    - 0.317
+    - 0.058
+    - 0.724
+    error_proyeccion: 6.639
+    error_con_fuente: 4.359
+    meses: 18
+    coef_de: completo
+  - fuentes:
     - arrm
     coef:
     - 0.249
@@ -1286,6 +1297,14 @@
     error_con_fuente: 3.643
     meses: 7
   01.1.7:
+  - fuentes:
+    - sepaf
+    - may
+    coef: *id001
+    error_proyeccion: 6.639
+    error_con_fuente: 4.359
+    meses: 18
+    coef_de: completo
   - fuentes:
     - may
     - arrm
@@ -2362,10 +2381,7 @@ completo:
   - fuentes:
     - sepaf
     - may
-    coef:
-    - 0.317
-    - 0.058
-    - 0.724
+    coef: *id001
     error_proyeccion: 6.639
     error_con_fuente: 4.359
     meses: 18

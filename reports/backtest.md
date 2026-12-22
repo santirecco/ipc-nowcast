@@ -1,6 +1,6 @@
 # Backtest del modelo
 
-*Generado el 16/12/2026.*
+*Generado el 22/12/2026.*
 
 Se simula el pronóstico de cada mes usando solo la información disponible en ese momento:
 - **Inicio de mes:** solo la proyección estadística por región y división.
@@ -24,20 +24,20 @@ paralelo de los próximos meses. Los meses sin datos de SEPA (abril a junio de 2
 | Período | Momento | Error promedio (pp) | 80% de los meses dentro de (pp) | Error máximo (pp) | Meses |
 |---|---|---|---|---|---|
 | jul-24 en adelante | Inicio de mes (solo estadística) | 0,40 | ±0,67 | 1,24 | 29 |
-| jul-24 en adelante | Mitad de mes (+ precios hasta el día 15) | 0,35 | ±0,57 | 1,05 | 29 |
-| jul-24 en adelante | Día 22 (+ precios hasta el día 22) | 0,33 | ±0,57 | 1,05 | 29 |
+| jul-24 en adelante | Mitad de mes (+ precios hasta el día 15) | 0,34 | ±0,60 | 1,05 | 29 |
+| jul-24 en adelante | Día 22 (+ precios hasta el día 22) | 0,32 | ±0,57 | 1,05 | 29 |
 | jul-24 en adelante | Fin de mes (+ precios del mes completo) | 0,34 | ±0,65 | 1,12 | 29 |
 | jul-24 en adelante | IPC CABA solo | 0,35 | ±0,57 | 1,07 | 29 |
 | jul-24 en adelante | Víspera (modelo + IPC CABA) | 0,30 | ±0,55 | 0,92 | 29 |
 | 2025-2026 | Inicio de mes (solo estadística) | 0,35 | ±0,45 | 1,24 | 23 |
-| 2025-2026 | Mitad de mes (+ precios hasta el día 15) | 0,31 | ±0,52 | 1,05 | 23 |
-| 2025-2026 | Día 22 (+ precios hasta el día 22) | 0,29 | ±0,44 | 1,05 | 23 |
+| 2025-2026 | Mitad de mes (+ precios hasta el día 15) | 0,29 | ±0,55 | 1,05 | 23 |
+| 2025-2026 | Día 22 (+ precios hasta el día 22) | 0,27 | ±0,48 | 1,05 | 23 |
 | 2025-2026 | Fin de mes (+ precios del mes completo) | 0,28 | ±0,49 | 1,12 | 23 |
 | 2025-2026 | IPC CABA solo | 0,29 | ±0,50 | 0,93 | 23 |
 | 2025-2026 | Víspera (modelo + IPC CABA) | 0,22 | ±0,41 | 0,88 | 23 |
 | últimos 16 meses | Inicio de mes (solo estadística) | 0,24 | ±0,30 | 0,46 | 17 |
-| últimos 16 meses | Mitad de mes (+ precios hasta el día 15) | 0,21 | ±0,34 | 0,54 | 17 |
-| últimos 16 meses | Día 22 (+ precios hasta el día 22) | 0,19 | ±0,31 | 0,48 | 17 |
+| últimos 16 meses | Mitad de mes (+ precios hasta el día 15) | 0,20 | ±0,33 | 0,63 | 17 |
+| últimos 16 meses | Día 22 (+ precios hasta el día 22) | 0,17 | ±0,31 | 0,51 | 17 |
 | últimos 16 meses | Fin de mes (+ precios del mes completo) | 0,16 | ±0,30 | 0,50 | 17 |
 | últimos 16 meses | IPC CABA solo | 0,22 | ±0,30 | 0,82 | 17 |
 | últimos 16 meses | Víspera (modelo + IPC CABA) | 0,15 | ±0,18 | 0,43 | 17 |
@@ -46,17 +46,17 @@ paralelo de los próximos meses. Los meses sin datos de SEPA (abril a junio de 2
 
 | Mes | INDEC | Inicio de mes | Mitad de mes | Día 22 | Fin de mes | IPC CABA | Víspera | Clases con datos propios |
 |---|---|---|---|---|---|---|---|---|
-| 11/2026 | 1,5 | 1,74 | 1,71 | 1,71 | 1,44 | 1,62 | 1,35 | 174 |
-| 10/2026 | 2,2 | 1,94 | 1,95 | 2,01 | 2,11 | 1,92 | 2,04 | 174 |
-| 09/2026 | 1,9 | 1,82 | 1,79 | 1,83 | 2,00 | 1,84 | 1,95 | 174 |
-| 08/2026 | 1,7 | 1,89 | 1,69 | 1,72 | 1,76 | 1,69 | 1,71 | 174 |
+| 11/2026 | 1,5 | 1,74 | 1,63 | 1,55 | 1,44 | 1,62 | 1,35 | 174 |
+| 10/2026 | 2,2 | 1,94 | 1,95 | 2,03 | 2,11 | 1,92 | 2,04 | 174 |
+| 09/2026 | 1,9 | 1,82 | 1,90 | 1,97 | 2,00 | 1,84 | 1,95 | 174 |
+| 08/2026 | 1,7 | 1,89 | 1,66 | 1,72 | 1,76 | 1,69 | 1,71 | 174 |
 | 07/2026 | 2,1 | 1,85 | 2,01 | 2,01 | 2,16 | 2,93 | 2,22 | 180 |
 | 06/2026 | 1,9 | 2,33 | 2,28 | 2,28 | 2,29 | 1,81 | 2,07 | 180 |
 | 05/2026 | 2,1 | 2,61 | 2,03 | 2,03 | 2,31 | 2,11 | 2,28 | 180 |
 | 04/2026 | 2,6 | 2,35 | 2,49 | 2,49 | 2,66 | 2,48 | 2,59 | 180 |
-| 03/2026 | 3,4 | 3,14 | 2,84 | 3,00 | 2,91 | 3,00 | 2,97 | 180 |
-| 02/2026 | 2,9 | 2,59 | 2,41 | 2,42 | 2,40 | 2,60 | 2,46 | 180 |
-| 01/2026 | 2,9 | 2,60 | 2,57 | 2,62 | 2,87 | 3,06 | 3,07 | 180 |
+| 03/2026 | 3,4 | 3,14 | 2,75 | 2,94 | 2,91 | 3,00 | 2,97 | 180 |
+| 02/2026 | 2,9 | 2,59 | 2,38 | 2,39 | 2,40 | 2,60 | 2,46 | 180 |
+| 01/2026 | 2,9 | 2,60 | 2,74 | 2,83 | 2,87 | 3,06 | 3,07 | 180 |
 | 12/2025 | 2,8 | 2,52 | 2,91 | 2,82 | 2,85 | 2,66 | 2,74 | 180 |
 | 11/2025 | 2,5 | 2,39 | 2,56 | 2,59 | 2,63 | 2,41 | 2,49 | 180 |
 | 10/2025 | 2,3 | 2,07 | 2,16 | 2,19 | 2,28 | 2,16 | 2,23 | 180 |

@@ -150,6 +150,12 @@ ETIQUETA = {"sepa": "góndolas (SEPA)", "sepa_carne": "cortes frescos en góndol
             "maya": "hacienda, subas y bajas por separado (la carnicería traslada poco las bajas)"}
 MAYORISTA = {"01.1.7": "Mercado Central", "01.1.6": "Mercado Central", "01.1.2": "hacienda (Cañuelas)"}
 CORTES = ["15", "22", "completo"]  # precios hasta el día 15, hasta el 22 y mes completo
+# Combinaciones que a mitad de mes y el día 22 usan los coeficientes del mes completo (dic-2026, verduras): a mitad de
+# mes SEPA + Mercado Central tiene muy pocos meses para calibrarse (SEPA no tiene abr-jul 2026 y las planillas
+# diarias del Mercado Central empiezan en ene-2026), así que no llegaba a MIN_MESES_ELEGIR y el día 22 quedaba
+# solo el mayorista + arrastre. Mientras la versión propia del corte no cumpla la regla, se usa la del mes completo
+# (si a fin de mes la cumple), aplicada a los precios que van del mes, antes que las demás opciones.
+PRESTADAS_DE_COMPLETO = {"01.1.7": [["sepaf", "may"]]}
 CON_TENDENCIA = {"01.1.2"}
 MIN_MESES_AJUSTE = 4       # meses mínimos de historia para estimar coeficientes (comunes a 6 regiones)
 EVAL_DESDE = pd.Timestamp(os.environ.get("IPC_EVAL_DESDE", "2024-01-01"))  # la decisión se toma con el error de 2024 en adelante (régimen actual)
@@ -647,22 +653,52 @@ def _elegir(opciones: list[dict], hasta=None) -> list[dict]:
     return [dict(o, error_proyeccion=ep, error_con_fuente=ef) for o, _, ep, ef in utiles]
 
 
+def _prestadas(clase: str, corte: str, utiles: list[dict], opc_completo: list[dict], hasta=None) -> list[dict]:
+    """Opciones de PRESTADAS_DE_COMPLETO que este corte toma del mes completo (las que el corte todavía no puede
+    elegir por su cuenta y que a fin de mes cumplen la regla), con los datos del mes completo anteriores a `hasta`."""
+    if corte == "completo" or clase not in PRESTADAS_DE_COMPLETO:
+        return []
+    propias = {o["fuentes"] for o in utiles}
+    elegidas_fin = {o["fuentes"]: o for o in _elegir(opc_completo, hasta=hasta)}
+    return [elegidas_fin["+".join(f)] for f in PRESTADAS_DE_COMPLETO[clase]
+            if "+".join(f) not in propias and "+".join(f) in elegidas_fin]
+
+
+def _pred_prestada(t: pd.DataFrame, t_completo: pd.DataFrame, clase: str, fuentes: list[str], mes) -> pd.DataFrame:
+    """Predicción de un mes del corte con coeficientes estimados en el mes completo, solo con los meses anteriores."""
+    tc = t_completo[(t_completo.clase == clase) & (t_completo.mes < mes) & t_completo.real.notna()]
+    tc = tc[_disponibles(tc, fuentes)]
+    te = t[(t.clase == clase) & (t.mes == mes)]
+    te = te[_disponibles(te.assign(real=te.real.fillna(0.0)), fuentes)]
+    if tc.mes.nunique() < MIN_MESES_AJUSTE or te.empty:
+        return te.iloc[0:0].assign(pred=np.nan)
+    b = _ajustar(tc, fuentes)
+    return te.assign(pred=te.proy.values + _features(te, fuentes) @ b)
+
+
 def calibrar(nc) -> tuple[dict, pd.DataFrame, pd.DataFrame]:
     """Calibración vigente (regla única con todos los meses) y backtest anidado: en cada mes la regla se aplica
     solo con los meses anteriores, así el error del backtest incluye el costo de elegir fuentes."""
     calib, resumen, backtests = {}, [], []
     PESO_REGION.clear()
     PESO_REGION.update({r: float(v) for r, v in nc.pesos["region_en_nacional"].items()})
+    tablas = {corte: tabla(nc, corte) for corte in CORTES}
+    opc_completo = {clase: evaluar_clase(tablas["completo"], clase) for clase in PRESTADAS_DE_COMPLETO}
     for corte in CORTES:
-        t = tabla(nc, corte)
+        t = tablas[corte]
         calib[corte] = {}
         for clase in CLASES:
-            opciones = evaluar_clase(t, clase)
+            opciones = opc_completo[clase] if corte == "completo" and clase in opc_completo else evaluar_clase(t, clase)
             for o in opciones:
                 resumen.append({k: v for k, v in o.items() if k not in ("oos", "oos_todo")} | {"corte": corte})
             utiles = _elegir(opciones)
-            if utiles:
+            prest = _prestadas(clase, corte, utiles, opc_completo.get(clase, []))
+            if utiles or prest:
                 calib[corte][clase] = [{"fuentes": o["fuentes"].split("+"), "coef": o["coef"],
+                                        "error_proyeccion": round(o["error_proyeccion"], 3),
+                                        "error_con_fuente": round(o["error_con_fuente"], 3), "meses": o["meses"],
+                                        "coef_de": "completo"} for o in prest] + \
+                                      [{"fuentes": o["fuentes"].split("+"), "coef": o["coef"],
                                         "error_proyeccion": round(o["error_proyeccion"], 3),
                                         "error_con_fuente": round(o["error_con_fuente"], 3), "meses": o["meses"]}
                                        for o in utiles]
@@ -670,10 +706,14 @@ def calibrar(nc) -> tuple[dict, pd.DataFrame, pd.DataFrame]:
             meses = sorted({m for o in opciones for m in o["oos_todo"].mes if m >= EVAL_DESDE})
             for m in meses:
                 el = _elegir(opciones, hasta=m)
-                if not el:
+                prest_m = [_pred_prestada(t, tablas["completo"], clase, o["fuentes"].split("+"), m)
+                           .assign(orden=-1 - k, fuentes=o["fuentes"])
+                           for k, o in enumerate(_prestadas(clase, corte, el, opc_completo.get(clase, []), hasta=m))]
+                prest_m = [p for p in prest_m if not p.empty]
+                if not el and not prest_m:
                     continue
-                pr = pd.concat([o["oos_todo"][o["oos_todo"].mes == m].assign(orden=k, fuentes=o["fuentes"])
-                                for k, o in enumerate(el)])
+                pr = pd.concat(prest_m + [o["oos_todo"][o["oos_todo"].mes == m].assign(orden=k, fuentes=o["fuentes"])
+                                          for k, o in enumerate(el)])
                 if pr.empty:
                     continue
                 normal = np.array([not _solo_inicio(str(x).split("+"), corte) for x in pr.fuentes], dtype=bool)
