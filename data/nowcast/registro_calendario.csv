@@ -1081,3 +1081,59 @@ fecha,mes,region,componente,fuente,valor,parte,proyeccion_estadistica
 2026-12-21,2026-12,Pampeana,04.5,regla: subsidios al gas,-0.25,0.225,4.445277750122589
 2026-12-21,2026-12,Cuyo,04.5,regla: subsidios al gas,-0.25,0.225,2.18448101167088
 2026-12-21,2026-12,Patagonia,04.5,regla: subsidios al gas,-0.25,0.275,3.529440769615122
+2026-12-22,2026-12,Noroeste,01.1.1,arrastre del mes anterior,0.16666666666666666,0.3,1.6658293273545177
+2026-12-22,2026-12,Cuyo,02.2,calendario de regulados,4.580645161290323,0.9,1.405551575534151
+2026-12-22,2026-12,Cuyo,04.5,calendario de regulados,2.26,0.4,3.8316506990878305
+2026-12-22,2026-12,Cuyo,06.4.1,calendario de regulados,2.33,1.0,1.6489315994210756
+2026-12-22,2026-12,GBA,02.2,calendario de regulados,4.580645161290323,0.9,1.2134685834010788
+2026-12-22,2026-12,GBA,04.5,calendario de regulados,2.2136842105263157,0.9500000000000001,2.5357987412059018
+2026-12-22,2026-12,GBA,06.4.1,calendario de regulados,2.33,1.0,1.7895056305981558
+2026-12-22,2026-12,GBA,07.3,calendario de regulados,2.785789473684211,0.95,3.4737165918564354
+2026-12-22,2026-12,GBA,10,calendario de regulados,2.85,0.5,1.0499930002574631
+2026-12-22,2026-12,Noreste,02.2,calendario de regulados,4.580645161290323,0.9,1.4366677017171188
+2026-12-22,2026-12,Noreste,04.5,calendario de regulados,2.26,0.4,1.446398339962995
+2026-12-22,2026-12,Noreste,06.4.1,calendario de regulados,2.33,1.0,1.6394609291800424
+2026-12-22,2026-12,Noroeste,02.2,calendario de regulados,4.580645161290323,0.9,1.1514980649245066
+2026-12-22,2026-12,Noroeste,04.5,calendario de regulados,2.26,0.4,1.7197375732049762
+2026-12-22,2026-12,Noroeste,06.4.1,calendario de regulados,2.33,1.0,1.063588557767826
+2026-12-22,2026-12,Pampeana,02.2,calendario de regulados,4.580645161290323,0.9,1.3283078990097268
+2026-12-22,2026-12,Pampeana,04.5,calendario de regulados,2.26,0.4,3.73495978888498
+2026-12-22,2026-12,Pampeana,06.4.1,calendario de regulados,2.33,1.0,1.5125850559753717
+2026-12-22,2026-12,Patagonia,02.2,calendario de regulados,4.580645161290323,0.9,1.2538412737469087
+2026-12-22,2026-12,Patagonia,04.5,calendario de regulados,2.26,0.4,3.7067407751927184
+2026-12-22,2026-12,Patagonia,06.4.1,calendario de regulados,2.33,1.0,1.3608155611931212
+2026-12-22,2026-12,Noroeste,01.1.1,Inercia del propio rubro (mes anterior y últimos 3 meses),0.6657098557685917,1.0,-0.9683030360155671
+2026-12-22,2026-12,GBA,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior,1.0330952894208725,1.0,5.594158976425774
+2026-12-22,2026-12,Pampeana,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior,1.3499392847616631,1.0,6.093505045721444
+2026-12-22,2026-12,Noreste,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior,0.7679958790512176,1.0,5.072743465897041
+2026-12-22,2026-12,Noroeste,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior,1.2230290948345743,1.0,5.909102712531074
+2026-12-22,2026-12,Cuyo,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior,1.9145399638210812,1.0,7.195212259563439
+2026-12-22,2026-12,Patagonia,01.1.2,Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior,-0.527546784269064,1.0,2.3290519691906058
+2026-12-22,2026-12,GBA,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,-2.010482072276564,1.0,0.16888750393860463
+2026-12-22,2026-12,Pampeana,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,2.255707316751975,1.0,2.0177254334484322
+2026-12-22,2026-12,Noreste,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,0.35847122745454696,1.0,2.458523999634739
+2026-12-22,2026-12,Noroeste,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,4.273274844440699,1.0,5.713538152885718
+2026-12-22,2026-12,Cuyo,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,2.3490805159587627,1.0,1.8346171590123934
+2026-12-22,2026-12,Patagonia,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,5.948526945057472,1.0,2.9239296385712947
+2026-12-22,2026-12,GBA,01.1.7,Mayorista: Mercado Central + arrastre mayorista del mes anterior,-21.00834506720676,1.0,-8.815105833995764
+2026-12-22,2026-12,Pampeana,01.1.7,Mayorista: Mercado Central + arrastre mayorista del mes anterior,-19.635764760174485,1.0,-7.442525526963489
+2026-12-22,2026-12,Noreste,01.1.7,Mayorista: Mercado Central + arrastre mayorista del mes anterior,-14.232952138627512,1.0,-2.0397129054165166
+2026-12-22,2026-12,Noroeste,01.1.7,Mayorista: Mercado Central + arrastre mayorista del mes anterior,-17.179592716950193,1.0,-4.9863534837391965
+2026-12-22,2026-12,Cuyo,01.1.7,Mayorista: Mercado Central + arrastre mayorista del mes anterior,-26.041646273894315,1.0,-13.848407040683322
+2026-12-22,2026-12,Patagonia,01.1.7,Mayorista: Mercado Central + arrastre mayorista del mes anterior,-18.733821770216757,1.0,-6.54058253700576
+2026-12-22,2026-12,GBA,02.2,Aumentos anunciados (listas de precios y tarifas),0.04051045344803772,0.09999999999999998,0.4765935699771202
+2026-12-22,2026-12,Pampeana,02.2,Aumentos anunciados (listas de precios y tarifas),0.010856676603274967,0.09999999999999998,0.1277256070975581
+2026-12-22,2026-12,Noreste,02.2,Aumentos anunciados (listas de precios y tarifas),0.0932858743824525,0.09999999999999998,1.0974808750878824
+2026-12-22,2026-12,Noroeste,02.2,Aumentos anunciados (listas de precios y tarifas),0.03393453272493163,0.09999999999999998,0.3992297967641074
+2026-12-22,2026-12,Cuyo,02.2,Aumentos anunciados (listas de precios y tarifas),0.04693471619741385,0.09999999999999998,0.5521731317344865
+2026-12-22,2026-12,Patagonia,02.2,Aumentos anunciados (listas de precios y tarifas),0.025812453406290792,0.09999999999999998,0.30367592242715635
+2026-12-22,2026-12,GBA,04.5,Inflación reciente,1.7846260353686654,0.04999999999999993,1.3941486106734127
+2026-12-22,2026-12,Pampeana,04.5,Inflación reciente,2.1041972174214543,0.6,1.737261701140189
+2026-12-22,2026-12,Noreste,04.5,Inflación reciente,1.6351331300063454,0.6,1.3234681417617233
+2026-12-22,2026-12,Noroeste,04.5,Inflación reciente,1.8212515846842563,0.6,1.4834603709379435
+2026-12-22,2026-12,Cuyo,04.5,Inflación reciente,2.090697893714264,0.6,2.921679393690212
+2026-12-22,2026-12,Patagonia,04.5,Inflación reciente,1.7323420878023994,0.6,3.6377814703818325
+2026-12-22,2026-12,GBA,07.3,Aumentos anunciados (listas de precios y tarifas) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4425710871990598,0.050000000000000044,2.0092919191763663
+2026-12-22,2026-12,Pampeana,04.5,regla: subsidios al gas,-0.25,0.225,4.445277750122589
+2026-12-22,2026-12,Cuyo,04.5,regla: subsidios al gas,-0.25,0.225,2.18448101167088
+2026-12-22,2026-12,Patagonia,04.5,regla: subsidios al gas,-0.25,0.275,3.529440769615122
