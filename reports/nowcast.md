@@ -1,14 +1,14 @@
 # Pronóstico IPC diciembre 2026
 
-*Calculado el 22/12/2026. Último dato oficial de INDEC: noviembre 2026.*
+*Calculado el 23/12/2026. Último dato oficial de INDEC: noviembre 2026.*
 
 ## 1,0% mensual (rango probable 0,6% a 1,3%)
 
 | | % mensual |
 |---|---|
-| **Pronóstico** | **0,97** |
+| **Pronóstico** | **0,96** |
 | Solo modelo estadístico | 1,53 |
-| Modelo + información del mes (de abajo hacia arriba) | 0,97 |
+| Modelo + información del mes (de abajo hacia arriba) | 0,96 |
 | IPC Ciudad de Buenos Aires del mes | — (todavía no publicado) |
 | Ajuste estacional al IPC Ciudad (pp) | 0,00 |
 | REM del BCRA (referencia) | 1,8 |
@@ -31,17 +31,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Comunicación | 2,6 | 1,74 | 0,05 |
 | Prendas de vestir y calzado | 6,5 | 0,67 | 0,04 |
 | Educación | 2,2 | 1,58 | 0,04 |
-| Alimentos y bebidas no alcohólicas | 28,3 | -1,12 | -0,32 |
+| Alimentos y bebidas no alcohólicas | 28,3 | -1,15 | -0,32 |
 
 ## Por región
 
 | Región | Peso % | Variación % |
 |---|---|---|
-| GBA | 45,2 | 1,22 |
-| Pampeana | 33,8 | 0,84 |
-| Noreste | 4,5 | 0,38 |
-| Noroeste | 6,8 | 0,36 |
-| Cuyo | 5,2 | 0,91 |
+| GBA | 45,2 | 1,21 |
+| Pampeana | 33,8 | 0,83 |
+| Noreste | 4,5 | 0,36 |
+| Noroeste | 6,8 | 0,35 |
+| Cuyo | 5,2 | 0,90 |
 | Patagonia | 4,5 | 1,08 |
 
 ## Información del mes incorporada
@@ -69,12 +69,12 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Patagonia | 02.2 | calendario de regulados | 4,58 | 1,25 | 1,74 |
 | Patagonia | 04.5 | calendario de regulados | 2,26 | 3,71 | -0,39 |
 | Patagonia | 06.4.1 | calendario de regulados | 2,33 | 1,36 | 0,43 |
-| GBA | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,03 | 5,59 | -1,46 |
-| Pampeana | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,35 | 6,09 | -1,77 |
-| Noreste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 0,77 | 5,07 | -1,90 |
-| Noroeste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,23 | 5,91 | -1,91 |
-| Cuyo | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,92 | 7,20 | -2,03 |
-| Patagonia | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | -0,53 | 2,33 | -1,03 |
+| GBA | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 0,96 | 5,59 | -1,49 |
+| Pampeana | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,27 | 6,09 | -1,80 |
+| Noreste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 0,69 | 5,07 | -1,93 |
+| Noroeste | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,15 | 5,91 | -1,94 |
+| Cuyo | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | 1,84 | 7,20 | -2,06 |
+| Patagonia | 01.1.2 | Cortes frescos en góndola (SEPA) + hacienda de este mes y del anterior (la carnicería la sigue con rezago) + arrastre mayorista del mes anterior | -0,61 | 2,33 | -1,05 |
 | GBA | 01.1.4 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,35 | 0,47 | 0,15 |
 | Pampeana | 01.1.4 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,75 | -0,34 | 0,14 |
 | Noreste | 01.1.4 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,62 | -0,45 | 0,12 |
@@ -152,16 +152,16 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Noroeste | 07.2.2 | Precio de surtidor (YPF) | 1,32 | 1,16 | 0,08 |
 | Cuyo | 07.2.2 | Precio de surtidor (YPF) | 1,30 | 1,12 | 0,08 |
 | Patagonia | 07.2.2 | Precio de surtidor (YPF) | 1,24 | 1,02 | 0,10 |
-| GBA | 09.resto | Dólar mayorista | 6,81 | 5,52 | 0,24 |
+| GBA | 09.resto | Dólar mayorista | 6,82 | 5,52 | 0,24 |
 | Pampeana | 09.resto | Dólar mayorista | 2,13 | 0,83 | 0,26 |
-| Noreste | 09.resto | Dólar mayorista | 6,31 | 5,02 | 0,11 |
+| Noreste | 09.resto | Dólar mayorista | 6,32 | 5,02 | 0,11 |
 | Noroeste | 09.resto | Dólar mayorista | 6,47 | 5,18 | 0,20 |
-| Cuyo | 09.resto | Dólar mayorista | 0,89 | -0,40 | 0,23 |
-| Patagonia | 09.resto | Dólar mayorista | -1,33 | -2,62 | 0,16 |
+| Cuyo | 09.resto | Dólar mayorista | 0,90 | -0,40 | 0,23 |
+| Patagonia | 09.resto | Dólar mayorista | -1,32 | -2,62 | 0,16 |
 | Pampeana | 04.5 | regla: subsidios al gas | -0,25 | 4,45 | -0,04 |
 | Cuyo | 04.5 | regla: subsidios al gas | -0,25 | 2,18 | -0,04 |
 | Patagonia | 04.5 | regla: subsidios al gas | -0,25 | 3,53 | -0,05 |
-| GBA | 01.1.resto | supermercados online | 1,11 | 2,88 | -0,00 |
+| GBA | 01.1.resto | supermercados online | 1,13 | 2,88 | -0,00 |
 | GBA | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,45 | 1,08 | 0,05 |
 | Pampeana | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,41 | 0,38 | 0,17 |
 | Noreste | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,74 | -0,71 | 0,21 |
@@ -246,17 +246,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 
 | Clase | Días | Variación en lo que va del mes % | Variación mensual (promedio vs. mes anterior) % |
 |---|---|---|---|
-| Pan y cereales | 20 | 1,23 | 1,27 |
-| Carnes y derivados | 20 | -0,35 | 0,57 |
-| Leche, lácteos y huevos | 20 | 0,97 | 1,37 |
-| Aceites, grasas y manteca | 20 | 1,20 | 1,16 |
-| Frutas | 20 | 0,56 | 0,12 |
-| Verduras, tubérculos y legumbres | 20 | 0,20 | -0,77 |
-| Azúcar, dulces, chocolate, golosinas | 20 | 1,57 | 1,51 |
-| Otros alimentos (pescados, condimentos, etc.) | 20 | 1,38 | 1,11 |
-| Café, té, yerba y cacao | 20 | 1,67 | 0,79 |
-| Aguas, gaseosas y jugos | 20 | 0,05 | 2,99 |
-| Bebidas alcohólicas | 20 | 0,34 | 1,52 |
-| Limpieza y conservación del hogar | 20 | 1,87 | 0,97 |
-| Productos medicinales | 20 | 1,69 | 0,62 |
-| Cuidado personal | 20 | 3,99 | 2,17 |
+| Pan y cereales | 21 | 1,29 | 1,30 |
+| Carnes y derivados | 21 | -0,19 | 0,58 |
+| Leche, lácteos y huevos | 21 | 1,16 | 1,38 |
+| Aceites, grasas y manteca | 21 | 1,20 | 1,19 |
+| Frutas | 21 | 0,53 | 0,14 |
+| Verduras, tubérculos y legumbres | 21 | 0,46 | -0,75 |
+| Azúcar, dulces, chocolate, golosinas | 21 | 1,55 | 1,52 |
+| Otros alimentos (pescados, condimentos, etc.) | 21 | 1,53 | 1,13 |
+| Café, té, yerba y cacao | 21 | 1,68 | 0,81 |
+| Aguas, gaseosas y jugos | 21 | 0,25 | 2,98 |
+| Bebidas alcohólicas | 21 | 0,32 | 1,52 |
+| Limpieza y conservación del hogar | 21 | 1,94 | 1,02 |
+| Productos medicinales | 21 | 1,69 | 0,66 |
+| Cuidado personal | 21 | 3,98 | 2,30 |
