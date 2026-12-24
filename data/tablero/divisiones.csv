@@ -1,9 +1,9 @@
 division,nombre,variacion,peso,incidencia,cobertura
-01,Alimentos y bebidas no alcohólicas,-1.148,28.305,-0.325,0.806
-02,Bebidas alcohólicas y tabaco,2.612,2.349,0.061,1.0
+01,Alimentos y bebidas no alcohólicas,-1.145,28.305,-0.324,0.806
+02,Bebidas alcohólicas y tabaco,2.614,2.349,0.061,1.0
 03,Prendas de vestir y calzado,0.671,6.546,0.044,0.0
 04,"Vivienda, agua, electricidad, gas y otros combustibles",2.254,11.123,0.251,0.369
-05,Equipamiento y mantenimiento del hogar,2.74,5.076,0.139,0.597
+05,Equipamiento y mantenimiento del hogar,2.744,5.076,0.139,0.597
 06,Salud,2.042,9.062,0.185,0.792
 07,Transporte,1.789,11.561,0.207,0.989
 08,Comunicación,1.737,2.65,0.046,0.0
