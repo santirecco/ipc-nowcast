@@ -1,0 +1,993 @@
+         REPORTE DE TARIFAS y SUBSIDIOS #45
+         OBSERVATORIO DE TARIFAS Y SUBSIDIOS IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+
+    EN POCAS                                   CANASTA DE SERVICIOS PUBLICOS DEL AMBA | DICIEMBRE 2026
+
+    LÍNEAS                                                                   GASTO EN SERVICIOS PUBLICOS
+                                                                                       (AMBA)
+
+6,4%                                                                               $309.766/MES
+CANASTA DE SERVICIOS
+Es lo que aumentó la Canasta
+                                       FACTURA ELECTRICA                                            FACTURA DE AGUA                     GASTO EN
+de Servicios Públicos en di-                                          FACTURA DE GAS
+                                            (USUARIO N1)                 (USUARIO N1)               SIN SUBSIDIOS (MEDIA)             TRANSPORTE
+ciembre de 2026 respecto a
+noviembre. El incremento fue              $ 66.863/MES                 $ 32.779/MES                   $ 46.720/MES                  $ 163.404/MES
+impulsado por el aumento del
+consumo y del cuadro tarifario
+de electricidad y también por el       En el mes de diciembre un hogar promedio del AMBA, sin subsidios, gasta $309.766 para cubrir
+gasto en transporte (54% de la         sus necesidades energéticas, de transporte y de agua potable en el hogar1. Este gasto aumentó
+canasta) que creció 3,9% res-
+                                       6,4% respecto del mes anterior y es 68% superior al de igual mes de 2025.
+pecto al mes anterior.
+……………………………………………………
+
+                                         GRAFICO N° 1: Canasta de los servicios públicos con estacionalidad y sin subsidios | AMBA
+14%
+PESO EN EL SALARIO
+Es lo que representa la canasta
+de servicios públicos respecto
+de un salario promedio en el
+AMBA.
+……………………………………………………
+
+
+54%
+COBERTURA TARIFARIA
+Los hogares del AMBA pagan
+tarifas que, en promedio, cu-
+bren el 54% de los costos. El Es-
+tado se hace cargo del 46%
+restante.
+……………………………………………………
+                                                                  Fuente: elaboración propia en base a cuadros tarifarios.
+$2.240
+ES EL COSTO TECNICO DEL                     GRAFICO N° 2: cobertura promedio de costos de los servicios públicos residenciales
+BOLETO DE COLECTIVO                                                     diciembre 2026 - AMBA
+La brecha respecto al boleto en
+CABA ($957) es del 125%.
+……………………………………………………
+
+
+-14%
+SUBSIDIOS EN 2026
+Con 99% del gasto ejecutado,
+es lo que cayeron los subsidios
+reales acumulados en 2026.
+Los subsidios eléctricos au-
+mentaron 49% nominal (15%
+real) y los del transporte caye-
+ron 24% real.
+En una perspectiva más am-
+plia, medidos en pesos cons-
+tantes, los subsidios a la ener-                           Fuente: elaboración propia en base SE, CAMMESA, ENARGAS, AYSA y BCRA
+gía y el transporte descienden                       *Estimado | **CPP: Cobertura Promedio Ponderada por nivel de segmentación (N1, N2 y N3).
+desde 2021: pasaron de $36.287
+a $9.467 millones, cayendo de
+forma acumulada un 74%.
+
+
+1
+    La canasta de servicios públicos del AMBA incluye el consumo de energía eléctrica, gas natural, agua potable y transporte público. Refleja el
+costo promedio de los servicios públicos de un hogar representativo del AMBA. En energía eléctrica y gas natural se toma un hogar sin subsidios
+y estacionalidad promedio en el consumo. En agua potable un hogar de coeficiente zonal medio de la CABA ajustado por días del mes.
+
+
+
+         @AFISPOP           +INFO SOBRE INFORMES
+                                                                                                                        economicas.uba.ar/iiep/     1
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+El gasto en servicios públicos aumentó 6,4% en diciembre de 2026 respecto del mes anterior. Esta suba del gasto de los
+hogares respecto de noviembre se explica por:
+
+       1.      Gas: en diciembre el cargo fijo sube 2,3% y el variable 2,4%. Sin embargo, la reducción del consumo por estaciona-
+               lidad en el periodo de menor uso, más que compensa el incremento en el cuadro tarifario respecto del mes anterior
+               para los hogares que no reciben subsidios. La combinación de ambos factores arroja una baja de la factura del
+               5,1%.
+
+
+       2.      Energía eléctrica: en este caso, el consumo aumenta considerablemente en el inicio del verano respecto al mes
+               anterior. Esto se combina con aumento tarifario del 2,2% en el cargo fijo y 3,2% en el variable para usuarios sin sub-
+               sidio. El resultado es una suba del gasto eléctrico del 21,7% respecto de noviembre.
+
+
+       3.      Colectivos: las líneas de la Ciudad aumentan 4,2% (IPC de septiembre 2,2% más 2% por regla indexatoria) y en PBA
+               un 5,7%. Las líneas interjurisdiccionales no tuvieron aumento en diciembre. El gasto total de las familias en transporte
+               sube 3,9% respecto del mes anterior.
+
+
+       4.      Agua: confluyen dos factores. Por un lado, los días de consumo (diciembre tiene 31 días) y por otro un aumento del
+               componente variable del 1,6%. Con esto, el gasto en este servicio aumentó 4,9% respecto de noviembre.
+
+
+En síntesis, el aumento del 6,4% mensual en la canasta de servicios responde a la combinación de incrementos tarifarios
+en los servicios, mayor uso de la energía eléctrica y menor demanda de gas natural. Los componentes explicativos de
+diciembre son la energía eléctrica y el transporte que, por su peso relativo en la canasta, explican la variación.
+
+
+                          TABLA N° 1: Aumento de la canasta de los servicios públicos | AMBA diciembre 2026
+
+                                                        VAR % vs DIC-23   VAR. % I.A.    VAR % I.M.   % ACUMULADA 2026
+
+                          AGUA                              600%             44%           4,9%             37,3%
+                          ENERGIA ELECTRICA                 555%             49%           21,7%            22,6%
+                          GAS NATURAL                       1055%            43%           -5,1%            50,4%
+                          TRANSPORTE                        1936%            93%           3,9%             86,1%
+                          CANASTA                           1016%            68%           6,4%             57,7%
+                          IPC - GENERAL                     274%             31%           1,8%             28,3%
+
+                          Fuente: elaboración propia en base a cuadros tarifarios. Estimación de diciembre con REM-BCRA.
+
+
+Desde diciembre de 2023 hasta el mes de diciembre de 2026, la canasta de servicios públicos del AMBA se incrementó 1.016%
+mientras que se estima que el nivel general de precios lo hizo en 274%.
+
+
+Con respecto de diciembre 2025 (inter anual), el costo de la canasta total se incrementó 37 puntos porcentuales por en-
+cima del índice general de precios del periodo. La canasta aumentó 68% mientras el IPC se estima un incremento del 31%.
+
+
+En la desagregación por servicio el incremento interanual más importante se observa en el gasto de transporte con un
+aumento del 93% respecto a diciembre de 2025, por encima del IPC estimado2. Por otra parte, el gasto en agua, energía
+eléctrica y gas natural aumentaron 44%, 49% y 43% respectivamente en términos interanuales.
+
+
+Al momento de explicar la variación interanual de la canasta (+68%), el gasto en transporte aportó por sí solo 43 puntos
+porcentuales de los 68 totales del incremento interanual mientras que el gasto en agua, gas y energía eléctrica aportaron 8,
+5 y 12 puntos porcentuales cada uno.
+
+
+
+
+2
+    Se estima inflación de diciembre en base a datos del REM – relevamiento de expectativas de mercado.
+
+
+
+            @AFISPOP         +INFO SOBRE INFORMES                                                            economicas.uba.ar/iiep/   2
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+            GRAFICO N° 3: Variación i.a. desagregada y evolución de la canasta en pesos corrientes | diciembre - AMBA
+                  3.1 Variación interanual desagregada                                    3.2 Canasta de servicios públicos $
+
+
+
+
+                                             Fuente: elaboración propia en base a cuadros tarifarios
+
+
+La medición inter anual sin estacionalidad, es decir sin tener en cuenta las variaciones en las cantidades consumidas,
+muestra que el gasto en transporte aumentó por encima del índice general de precios (IPC) con un incremento significativo
+que duplica la evolución del IPC. Mientras el agua, la energía eléctrica y el gas natural presentan incrementos superiores la
+inflación, aunque más acotados en magnitud.
+
+
+                          GRAFICO N° 4: evolución de la canasta y sus componen sin estacionalidad vs IPC
+
+
+
+
+                                         Fuente: elaboración propia en base a cuadros tarifarios e INDEC
+
+
+En particular, para energía eléctrica y gas natural se observa el impacto de la actualización del esquema de Subsidios Ener-
+géticos Focalizados (SEF) y el manejo de la cobertura de costos para el segmento sin subsidio. En transporte pesa la regla
+de indexación del boleto en CABA (IPC+2%) y en PBA sumado al aumento en los servicios interjurisdiccionales que presentan
+saltos discretos importantes en marzo, abril, junio y julio. A su vez, la historia reciente de tarifas más atrasadas que el resto
+de los servicios juega un papel relevante. Para el agua se observa el efecto de la reducción en el componente variable en
+julio y su incremento cercano a la inflación a partir de entonces.
+
+
+Cobertura de Costos
+
+
+En los hogares del AMBA se pagan tarifas de servicios públicos que, en promedio3, cubren el 54% de los costos y, por lo
+tanto, el Estado se hace cargo del 46% restante. En diciembre se aplica la bonificación extra del 25% en el precio mayorista
+de la energía eléctrica (solo por el componente "precio" y son complementarios a la bonificación ya otorgada por el nuevo
+
+
+
+3
+    Ponderado por representatividad de gasto en la canasta de servicios .
+
+
+
+         @AFISPOP           +INFO SOBRE INFORMES                                                           economicas.uba.ar/iiep/   3
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+esquema SEF del 50%) hasta 300 kWh mientras que el gas natural recibe una bonificación extraordinaria similar hasta un
+umbral de consumo. Con esto, las bonificaciones totales alcanzan un 75% en el caso del gas y la energía eléctrica para
+usuarios con subsidios por el bloque base subsidiado.
+
+
+La cobertura es dispar entre hogares y entre servicios. El gráfico N° 5 muestra la cobertura desagregada y la evolución de la
+cobertura total en los últimos meses.
+
+
+                 GRAFICO N° 5: cobertura de costos de los servicios públicos desagregada | diciembre - AMBA
+                    5.1 Cobertura desagregada                                       5.2 Evolución de la cobertura total
+
+
+
+
+                                  Fuente: elaboración propia en base SE, CAMMESA, ENARGAS, AYSA y BCRA
+
+
+La cobertura tarifaria de los costos de la canasta de servicios se presenta creciente desde noviembre de 2025 hasta febrero
+de 2026 a la vez que se observa un salto significativo, a partir de la implementación del nuevo esquema de subsidios (SEF).
+Sin embargo, desde entonces la cobertura se presenta estable en torno al 55%.
+
+
+El peso de la canasta de servicios en el salario
+
+
+La canasta de servicios públicos del AMBA de diciembre representa el 14% del salario promedio registrado estimado
+($2.150.625) o bien, con un salario alcanza para comprar 6,9 canastas de servicios públicos (vs 8,8 en diciembre de 2025).
+A su vez, el peso del gasto en transporte explica el 54% de la canasta y se presenta como el gasto de mayor consideración
+sobre los ingresos del hogar.
+
+
+                          GRAFICO N° 6: peso de la canasta de servicios públicos en el salario RIPTE
+
+
+
+
+                                   Fuente: elaboración propia en base a cuadros tarifarios y MTEySS
+
+
+
+
+      @AFISPOP          +INFO SOBRE INFORMES                                                          economicas.uba.ar/iiep/   4
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+SUBSIDIOS
+
+EJECUCION PRESUPUESTARIA 2026. PRINCIPALES RUBROS
+Los principales subsidios económicos a los sectores Energía y Transporte presentan un aumento nominal del 11% anual acu-
+mulado en 2026 y por lo tanto su variación real muestra una baja real del 14% a.a.4
+
+
+Actualmente se encuentra vigente el crédito presupuestario del Presupuesto Nacional 2026, con sus modificaciones y am-
+pliaciones correspondientes a diciembre de 2026.
+
+
+                      GRAFICO N° 7: Variación % real anual acumulada anual y % ejecutado | diciembre 2026
+                    7.1 Variación % real acumulada                                      7.2 Ejecución del gasto en subsidios
+
+
+
+
+                                        Fuente: elaboración propia en base a Presupuesto Abierto e INDEC.
+
+
+Mientras los subsidios a la Energía, que representaron el 73% de los subsidios acumulados, aumentaron 15% a.a. nominal (-
+10% a.a. real), los subsidios al transporte caen 24% en términos reales en 2026.
+
+
+                                      TABLA N° 2: subsidios en rubros seleccionados | En millones de $
+                                                   Reales en moneda de diciembre de 2026
+                                                                       Acumulado a      Acumulado a     Var. % a.a Var. % a.a
+                                                                      diciembre 2026   diciembre 2025    nominal      real
+
+                            AGUA                                            0                0              *        -100%
+                            AYSA                                            0                0              *        -100%
+                            ENERGÍA                                     6.217.118        5.394.698        15%        -10%
+                            CAMMESA                                     5.331.758        3.586.751        49%         15%
+                            ENARSA                                       614.449         1.376.236        -55%       -63%
+                            FONDO FID. PARA EL CONSUMO DE GLP Y GAS
+                                                                         109.273          40.560          169%       112%
+                            POR REDES
+
+                            PLAN GAS.AR Y RES. 24/25                     161.638          391.151         -59%       -68%
+                            TRANSPORTE                                  2.277.659        2.275.763         0%        -24%
+                            AEROLÍNEAS ARGENTINAS                           0                0              *          *
+
+                            FONDO FID. DEL SISTEMA DE
+                                                                         893.237          882.333          1%        -24%
+                            INFRAESTRUCTURA DEL TRANSPORTE
+
+                            ADM. DE INFRAESTRUCTURAS FERROVIARIAS
+                                                                         265.472          213.643         24%         -3%
+                            S.E. (ADIF S.E.)
+
+                            DESARROLLO DE CAPITAL HUMANO
+                                                                          2.088            1.557          34%         3%
+                            FERROVIARIO S.A.
+
+                            FERROCARRILLES ARGENTINOS                     36.312           28.705         26%         -5%
+
+                            SOCIEDAD OPERADORA FERROVIARIA (SOF)        1.080.550        1.149.524         -6%       -28%
+
+                            TOTAL                                       8.494.777        7.670.461        11%        -14%
+
+                     Fuente: elaboración propia en base a Presupuesto Abierto e INDEC. Diciembre con inflación estimada.
+
+
+4
+    Relevamiento al 17 de diciembre
+
+
+
+        @AFISPOP           +INFO SOBRE INFORMES                                                                       economicas.uba.ar/iiep/   5
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+    •      Las transferencias a CAMMESA, las más relevantes del sector, crecieron 49% nominal y 15% real, reflejando el mayor
+           costo de la energía despachada en el periodo estacional de invierno que, para 2026, se apartó considerablemente
+           respecto de las estimaciones.
+    •      ENARSA registró una baja del 55% nominal y una caída del 63% real. En dirección contraria, el Fondo Fiduciario para
+           el consumo de gas aumentó 169% nominal y 112% real.
+    •      Las transferencias al Plan Gas.Ar —que incluyen compensaciones por bonificación en el precio del gas natural—
+           cayeron 59% nominal y 68% real a diciembre.
+    •      El transporte concentra el 27% de las transferencias acumuladas en el año. El Fondo Fiduciario del Sistema de Infra-
+           estructura (FFSIT) acumula un aumento del 1% nominal y una reducción del 24% real en 2026. La principal partida
+           del sector, SOF, se redujo 6% nominal y retrocedió 28% real, completando un cuadro de reducción sostenida en los
+           subsidios al transporte de pasajeros.
+
+
+Durante el año 2026 los subsidios nominales sumaron $8,49 billones ($ Ver Tabla N° 3) mientras que en moneda constante
+de diciembre suman $9,5 billones (Ver gráfico N° 8).
+
+
+        GRAFICO N° 8: Subsidios energéticos reales                GRAFICO N ° 9: Composición en $ reales de la variación de
+         acumulados a diciembre de cada año.                             los subsidios a diciembre de cada año.
+
+
+
+
+                                   Fuente: elaboración propia en base a Presupuesto Abierto e INDEC
+
+
+Los subsidios económicos a la energía y el transporte registraron una marcada reducción a lo largo del período 2021-2026.
+El monto total descendió de $36.287 millones en 2021 a $9.467 millones en 2026, lo que representa una caída acumulada del
+74% y una tasa de contracción promedio del 23,8% anual (medida como variación anual compuesta). Esta caída no fue
+uniforme en el tiempo ya que las reducciones más pronunciadas se concentraron en los ejercicios 2024 y 2025, con caídas
+interanuales del 39% y 36% respectivamente, mientras que en 2026 la contracción se moderó al 14%.
+
+
+Por otra parte, en el acumulado de los últimos doce meses corridos, se observa que los subsidios son 66% menores a los
+observados en diciembre de 2023 y 77% inferiores respecto del pico de 12 meses acumulados observado en el mes de junio
+de 2022 (acumulados entre mayo de 2021 y junio de 2022 - Ver gráfico 10). A su vez, la evolución de los subsidios acumulados
+en 12 meses corridos se presenta por debajo de su promedio ($11,5 billones de pesos anuales).
+
+
+
+
+        @AFISPOP        +INFO SOBRE INFORMES                                                          economicas.uba.ar/iiep/   6
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+                               GRAFICO N° 10: Subsidios reales acumulado en últimos 12 meses corridos
+                                             moneda de diciembre de 2026 en billones de $
+
+
+
+
+                                       Fuente: elaboración propia en base a Presupuesto Abierto e INDEC
+
+
+DEUDA FLOTANTE
+
+
+En el año 2026 se observa una contribución a aumentar deuda flotante5 del Estado Nacional en $ 146.255 millones explicado
+principalmente por devengamientos por encima de los pagos de FFSIT y ADIF S.E. que se explican la mayor parte en el mes
+de diciembre.
+
+
+                                       GRAFICO N° 11: Diferencia entre gasto devengado y pagado
+                                       Acumulado nominal a diciembre de 2026 en millones de $
+
+
+
+
+                                       Fuente: elaboración propia en base a Presupuesto Abierto e INDEC
+
+
+
+
+5
+    Entendida como la diferencia entre los gastos corrientes devengados y los gastos corrientes pagados.
+
+
+
+         @AFISPOP           +INFO SOBRE INFORMES                                                           economicas.uba.ar/iiep/   7
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+SUBSIDIOS EN RELACION AL GASTO Y AL DEFICIT
+
+Los subsidios a la energía y el transporte representaron el 6,4% de los gastos primarios de la Administración Nacional acu-
+mulados al mes de noviembre de 2026 (devengado). Esto es el mismo peso observado en igual periodo de 2025.
+
+
+                           GRAFICO N° 12: subsidios energéticos en relación con el gasto primario
+
+
+
+
+                   Fuente: elaboración propia en base a Presupuesto Abierto y Oficina de Presupuesto del Congreso.
+
+
+Por otra parte, tanto en el acumulado a noviembre de 2025 como de 2026 los subsidios se aplicaron en un contexto de
+superávit fiscal primario donde el ahorro por baja de subsidios explica gran parte de su dinámica. La reducción de subsidios
+en el periodo fue de $ 1,9 billón mientras que el superávit primario aumentó en $4,2 billones.
+
+
+
+
+     @AFISPOP         +INFO SOBRE INFORMES                                                             economicas.uba.ar/iiep/   8
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+REPORTE DE TARIFAS ENERGETICAS: RESIDENCIALES
+
+COBERTURA DEL COSTOS
+
+
+COBERTURA DE COSTOS DEL SISTEMA POR SERVICIO Y USUARIO
+
+
+Energía Eléctrica: Los precios mayoristas de la energía eléctrica fijados por la Secretaría de Energía a partir de diciembre de
+2026 se rigen por las Resoluciones 328/26, 327/26 y el Decreto 934/2025 que fijan los nuevos precios que paga la demanda
+y los parámetros de bonificación de los precios mayoristas del gas y energía eléctrica, incluida la bonificación por zona
+cálida.
+Para el presente análisis se consideran los umbrales de bonificación vigentes en el nuevo esquema de Subsidios Energéticos
+Focalizados (50% para usuarios con subsidios hasta un consumo de 300kwh para diciembre más la bonificación extra del
+25%). La cobertura de costos del sistema eléctrico para la categoría residencial indica que, en promedio, el 58% lo aporta
+el usuario vía tarifas mientras que el 42% del costo lo aporta el Estado nacional al tomar la cobertura respecto de los pre-
+cios de referencia. Complementariamente, medido contra el costo estimado del MEM del segmento residencial, la cober-
+tura es del 49% por parte de usuarios mientras que el estado cubre el 51% restante.
+
+
+            GRAFICO N° 13: precios y coberturas en el Mercado Eléctrico Mayorista Residencial | diciembre 2026
+                          En $ por mWh                                 Cobertura respecto del PEE y respecto costo del MEM
+
+
+
+
+                                              Fuente: elaboración propia en base a SE.
+
+
+                           GRAFICO N° 14: Precio Estabilizado de la Energía (PEE) | diciembre 2026
+                        PEE sin subsidios                                          PEE con subsidios (bonificado)
+
+
+
+
+                                              Fuente: elaboración propia en base a SE.
+
+
+
+
+      @AFISPOP         +INFO SOBRE INFORMES                                                        economicas.uba.ar/iiep/   9
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+Gas Natural: La Resolución 23/26 establece los nuevos Precios Anuales Uniformes (PAU) por distribuidora. A su vez, según el
+Decreto 934/25 indica que se comienza a aplicar las bonificaciones en el precio del gas en el mes de noviembre y hasta el
+mes de diciembre con la bonificación extra según las Resoluciones de la Secretaria de Energía. Por esto, la cobertura de
+costos de abastecimiento del gas natural indica que un usuario residencial promedio abona el 58% del costo de abaste-
+cimiento mientras que el 42% lo aporta el Estado.
+
+
+        GRAFICO N° 14: precios y costo de abastecimiento del gas natural residencial sin subsidio | diciembre 2026
+
+
+
+
+     @AFISPOP         +INFO SOBRE INFORMES                                                    economicas.uba.ar/iiep/    10
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+COMPARATIVO DE TARIFAS ELECTRICAS ENTRE PROVINCIAS
+
+Al mes de diciembre de 2026 se encuentra vigente la Resolución 328/26 que determina los precios estacionales de la energía
+a partir del 1° de diciembre de 2026 en todo el territorio nacional. A su vez, la Resolución 327/26 otorga una bonificación
+extraordinaria al precio de la electricidad del 25% hasta los 300 kwh/mes para usuarios SEF mientas que la Resolución 300/26
+aplica umbrales diferenciales a zonas consideradas cálidas y muy cálidas para estos usuarios. Adicionalmente, el ritmo de
+los incrementos tarifarios correspondiente al componente del Valor Agregado de Distribución (VAD) es diferente entre pro-
+vincias.
+
+           GRAFICO N° 17: factura eléctrica con impuestos y sin descuentos por 265 Kwh/mes | a diciembre de 2026*
+
+
+
+
+                                   Fuente: elaboración propia en base a cuadros tarifarios de distribuidoras
+           *Para el caso de la Provincia de Chubut se toma como tarifa de referencia la correspondiente a la coop. De Puerto Madryn.
+
+
+Un análisis transversal indica que la factura final promedio de un hogar sin subsidios es 1,5 veces superior respecto de la
+factura de un hogar con subsidios.
+
+
+La factura promedio total país es de $96.907 para un hogar sin subsidios y de $64.500 para un hogar que recibe subsidios
+en el precio mayorista de la energía.
+
+
+
+
+      @AFISPOP             +INFO SOBRE INFORMES                                                                economicas.uba.ar/iiep/   11
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+Un análisis adicional, para usuarios sin subsidios, puede realizarse a través del desvío de cada factura respecto a la media.
+Esta medición muestra cuánto se aleja cada provincia del promedio nacional de tarifa residencial. La dispersión revela que
+entre Neuquén (+65%) y La Rioja (-39% en promedio) hay 104 puntos porcentuales de diferencia.
+
+
+      GRAFICO N° 18: Desvío respecto del promedio para usuarios sin subsidios (265 kWh/mes) | diciembre de 2026
+
+
+
+
+                              Fuente: elaboración propia en base a cuadros tarifarios de distribuidoras
+
+
+
+
+      @AFISPOP        +INFO SOBRE INFORMES                                                                economicas.uba.ar/iiep/   12
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+LA COMPOSICION DE LA FACTURA
+
+
+Para los usuarios residenciales sin subsidio la composición promedio de la factura final es del 33% para la energía, 42%
+para el VAD y 25% para los impuestos.
+
+
+A su vez, para los usuarios con subsidios la composición es del 12% para la energía, 62% para el VAD y 26% para los impues-
+tos.
+
+
+              GRAFICO N° 19: factura final eléctrica a usuarios residenciales por componentes | diciembre 2026
+
+
+
+
+                               Fuente: elaboración propia en base a cuadros tarifarios de distribuidoras.
+
+
+NOTA METODOLOGICA: Al momento de realizar un análisis tarifario comparativo es necesario puntualizar que en el sector de
+distribución conviven empresas públicas (provinciales), empresas privadas y cooperativas, alcanzadas por marcos regula-
+torios nacionales, como en el caso de EDENOR y EDESUR, provinciales y municipales en el caso de cooperativas.
+
+
+La dispersión de tarifas es multicausal, es un proceso complejo de identificación de costos que reflejan las características
+propias de la red, de la región en donde se presta el servicio y de la frecuencia de actualizaciones sobre los costos de distribuir
+la energía. A su vez, responde no solo a diferentes estructuras tarifarias, y a características estructurales propias del servicio
+público de distribución, sino también a factores exógenos como la existencia de diferentes cargas impositivas y anomalías
+regulatorias que altera artificialmente los niveles tarifarios en algunas jurisdicciones.
+
+
+
+
+       @AFISPOP        +INFO SOBRE INFORMES                                                                 economicas.uba.ar/iiep/   13
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+Si bien la comparación de tarifas que se presenta muestra una foto real del estado de situación en un momento determinado
+en el tiempo, para no llegar a conclusiones erróneas la comparación debe ser analizada a la luz de la existencia de factores
+que inciden en la determinación de tarifas en cada una de las jurisdicciones y de su composición estructural.
+
+
+
+COMPARATIVO INTERNACIONAL DE TARIFAS ELECTRICAS
+
+                                 GRAFICO N° 20: Tarifa eléctrica residencial sin impuestos
+
+
+
+
+     @AFISPOP         +INFO SOBRE INFORMES                                                    economicas.uba.ar/iiep/     14
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+COMPARATIVO DE TARIFAS DE GAS NATURAL POR REDES
+
+En el mes de diciembre se sancionaron nuevos cuadros tarifarios que identifican dos segmentos de usuarios, uno sin subsi-
+dios que paga el costo pleno de abastecimiento del gas y otro con subsidios que recibe una bonificación del 50% más un
+25% extra hasta un umbral regulado de consumo por región (Resolución 304/26) y una bonificación adicional a los usuarios
+SEF ex Zonas Frías. A su vez, la asignación de la carga del precio PIST entre categorías, zonas y subzonas implica que existan
+usuarios que paguen por encima o por debajo del Precio Anual Uniforme (PAU) establecido por la Secretaria de Energía en
+el marco del programa de focalización de subsidios vigente.
+
+
+Con los nuevos valores, la factura promedio país del mes de diciembre para un usuario sin subsidios es de $38.992 por mes
+ajustada por consumo estacional mientras que un usuario con subsidios, en promedio, afrontará una factura de $30.949.
+
+
+                 GRAFICO N° 21: factura de gas por red con impuestos y sin descuentos | usuario sin subsidio
+       Consumo promedio mensual por subzona para categoría R 2 2° - CON ESTACIONALIDAD | diciembre de 2026
+
+
+
+
+                          Fuente: elaboración propia en base a cuadros tarifarios y Resoluciones del ENARGAS
+
+
+Por otra parte, los datos indican que para los usuarios sin subsidio la composición promedio de la factura final es del 30%
+para el precio del gas, 49% para el VAD y 22% para los impuestos. Mientras que para los usuarios con subsidios estas propor-
+ciones son 16%, 62% y 22% respectivamente.
+
+
+
+
+      @AFISPOP          +INFO SOBRE INFORMES                                                           economicas.uba.ar/iiep/   15
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+          GRAFICO N° 22: factura final de gas natural a usuarios residenciales por componentes | diciembre 2026
+
+
+
+
+                         Fuente: elaboración propia en base a cuadros tarifarios y Resoluciones del ENARGAS
+
+
+
+
+     @AFISPOP         +INFO SOBRE INFORMES                                                            economicas.uba.ar/iiep/   16
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+MAPA TARIFARIO DE GAS Y ELECTRICIDAD
+
+La enorme dispersión de precios y tarifas hasta aquí descripta se presenta gráficamente en los mapas tarifarios de Argen-
+tina.
+
+
+                   GRAFICO N° 23: mapa tarifario de gas y energía eléctrica | diciembre 2026 usuario sin subsidio
+            Gas natural | consumo promedio por subzona                        Energía eléctrica | consumo de 265 KWh/mes
+
+
+
+
+                                     Fuente: elaboración propia en base a cuadros tarifarios relevado
+
+
+
+
+        @AFISPOP          +INFO SOBRE INFORMES                                                          economicas.uba.ar/iiep/   17
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+LAS TARIFAS ENERGETICAS Y EL SALARIO EN EL AMBA
+
+LA FACTURA RESIDENCIAL PROMEDIO DE ENERGÍA ELÉCTRICA. En diciembre de 2026, los usuarios con y sin subsidio
+tuvieron un aumento nominal promedio del 2,2% en el cargo fijo mientras que el cargo variable aumentó 3,2% para los usua-
+rios sin bonificaciones y 8,9% para los hogares con subsidio (bonificación del 50% en el precio mayorista de la energía eléc-
+trica más un descuento extra del 25% hasta 300 kwh/mes).
+
+
+             GRAFICO N° 24: factura eléctrica final con impuestos y sin descuentos por 265 Kwh/mes del AMBA.
+                    En valores reales (moneda constante). Contempla bloque de consumo subsidiado.
+
+
+
+
+                              Fuente: elaboración propia en base a ENRE, Secretaría de Energía e INDEC.
+
+
+La factura residencial promedio del gas. Hasta el mes de enero de 2026, la factura final promedio que pagaban los usuarios
+siguió una tendencia convergente entre segmentos de usuarios y, particularmente, para los hogares que eran catalogados
+como N 2 y N 3. A partir del mes de febrero de 2026, y hasta el mes de diciembre, se comienza a otorgar subsidios en el precio
+mayorista del gas (precio PIST) conforme a los lineamientos del Decreto 934/26. En diciembre, se computa la bonificación
+extra al 50% en usuarios SEF, un 25% de bonificación entra y, para usuarios SEF ex zonas frías, una bonificación adicional.
+
+
+         GRAFICO N° 25: factura de gas natural final con impuestos y sin descuentos por 60,5 m3/mes del AMBA.
+                                              /En valores reales (moneda constante).
+
+
+
+
+                            Fuente: elaboración propia en base a ENARGAS, Secretaría de Energía e INDEC.
+
+
+
+      @AFISPOP         +INFO SOBRE INFORMES                                                               economicas.uba.ar/iiep/   18
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+De manera similar al caso eléctrico, en diciembre de 2026 los cuadros tarifarios del gas natural tuvieron un incremento pro-
+medio del 2,3% en el cargo fijo mientras que el cargo variable aumentó 2,4% para los usuarios sin subsidio y 7,9% para los
+usuarios subsidiados respecto del mes anterior.
+
+
+RELACION ENTRE LA FACTURA FINAL DE GAS Y ELECTRICIDAD CON EL SALARIO PROMEDIO
+
+El salario RIPTE estimado6 en diciembre indica que el peso de los servicios energéticos de un usuario con y sin subsidio
+representan el 5,1% y 3,6% del indicador respectivamente. Por otra parte, a partir de tres canastas básicas los usuarios no
+califican para recibir bonificaciones en los precios mayoristas mientras que por debajo de ella el peso en el salario depende
+de la escala de ingresos asociada.
+
+
+En este sentido, sin tener en cuenta variables patrimoniales y georreferenciación, dentro del universo de usuarios con subsidio
+convive una amplia gama de hogares con características diferentes desde el punto de vista de sus ingresos. Por esto, el peso
+en el salario para estos hogares es muy variable intra segmento.
+
+
+                 GRAFICO N° 26: peso de la factura final de los servicios energéticos en el salario promedio | AMBA
+    26.1 – En relación al salario RIPTE estimado (Remuneración       26.2 – En relación con el ingreso mínimo estimado de
+             Imponible Promedio de los Trabajadores)                       cada segmento de ingresos en diciembre
+
+
+
+
+Fuente: elaboración propia en base a ENRE, ENARGAS y MTEySS. Consumos de 265 KWh/mes (energía eléctrica) y de 60,5 m3/mes (gas natu-
+ral).
+
+
+
+
+6
+    Estimado en base a la inflación REM-BCRA.
+
+
+
+         @AFISPOP          +INFO SOBRE INFORMES                                                      economicas.uba.ar/iiep/      19
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+HIDROCARBUROS Y DERIVADOS
+
+PRECIOS
+
+El precio promedio del país de los combustibles líquidos en surtidor, para principios de diciembre, se estima en $2.403 y $2.180
+para las naftas premium y súper mientras que para el gasoil premium y común se estima un precio de $2.664 y $2.446.
+
+
+                 GRAFICO N° 27: Precio promedio de la nafta por provincia | diciembre de 2026 en $ por litro
+
+
+
+
+                                  Fuente: elaboración propia en base a SE, CECHA Y Surtidores.com
+
+
+
+
+      @AFISPOP         +INFO SOBRE INFORMES                                                         economicas.uba.ar/iiep/   20
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+             TABLA N° 4: variación % del precio de los combustibles promedio país | estimación diciembre 2026
+
+
+                                                               NAFTA       NAFTA      GASOIL       GASOIL
+                                                               SUPER      PREMIUM     COMUN       PREMIUM
+                                    VAR. I.M. noviembre          1,5%        1,6%        1,5%        1,4%
+                                    VAR. I.M. diciembre          -0,1%       -0,4%       -1,0%       -0,6%
+                                         VAR. I.A.               31,7%       27,5%       40,6%       38,0%
+                                     Fuente: elaboración propia en base a SE, CECHA Y Surtidores.com
+
+
+Por otra parte, el precio del barril de petróleo en el mercado interno muestra un aumento inter anual, tanto en las referencias
+internacionales como en los precios del mercado doméstico, entre el 57% y 67% en octubre según el último dato informado
+por la Secretaría de Energía.
+
+
+Sin embargo, las estimaciones para el mes de diciembre de 2026 (al día 15 del mes), en base al precio spot observado de
+las referencias internacionales, indica precios con valores que son entre 43% y 49% superiores respecto de igual mes de 2025.
+Para el cálculo se toma el promedio de las últimas cuatro semanas.
+
+
+                         GRAFICO N° 28: Precio del barril de petróleo y variación inter anual (eje derecho)
+
+
+            28.1 – Precios informados en marzo                                   28.2 – Estimaciones al 15 de diciembre
+
+
+
+
+                                     Fuente: elaboración propia en base a Secretaria de Energía y EIA.
+
+
+
+MARGEN DE REFINACION (CRACK SPREAD)
+
+El crack spread es el indicador central para evaluar la rentabilidad del eslabón de refinación dentro de la cadena de valor
+de los hidrocarburos. Se define como la diferencia entre el valor de mercado de los productos obtenidos del proceso de
+refinación, fundamentalmente naftas y gasoil, y el costo del petróleo crudo utilizado como insumo.
+
+
+Conceptualmente, el crack spread representa el margen bruto de conversión que captura la refinería por transformar un
+barril de crudo en productos finales destinados al mercado y se mide en dólares por barril.
+
+
+La forma más habitual de calcularlo es mediante la relación 3:2:1, que supone que de cada tres barriles de crudo proce-
+sado se obtienen aproximadamente dos barriles de nafta y uno de gasoil. En la práctica, cada refinería tiene su propio ren-
+dimiento según su configuración tecnológica y la calidad del crudo procesado.
+
+
+En el caso argentino la relación es de 3:1:2 suponiendo que de cada tres barriles de crudo procesado se obtiene uno de
+nafta y dos de gasoil.
+
+
+
+
+      @AFISPOP           +INFO SOBRE INFORMES                                                                economicas.uba.ar/iiep/   21
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+                                  GRAFICO N° 29: crack spread estimado | diciembre 2026
+
+
+
+
+                                 Fuente: elaboración propia en base a SE, EIA, BCRA y relevamientos.
+
+
+El gráfico presenta la evolución mensual del crack spread en dólares por barril (USD/bbl) para el período diciembre-25 a
+diciembre-26, con los recientes ajustes de precios finales, el margen bruto de refinación se encuentra en USD 58,4, es decir,
+alrededor del promedio observado en los últimos 12 meses.
+
+
+
+
+      @AFISPOP        +INFO SOBRE INFORMES                                                             economicas.uba.ar/iiep/   22
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+
+TRANSPORTE
+
+RELEVAMIENTO FEDERAL DE TARIFAS DE TRANSPORTE PÚBLICO
+
+
+La determinación de las tarifas de transporte público es, en la mayoría de los casos, competencia de los gobiernos locales,
+mientras que, para el caso de servicios entre municipios, su fijación corresponde al gobierno Provincial y, al tratarse de ser-
+vicios interjurisdiccionales (entre provincias o entre una provincia y la Ciudad Autónoma de Buenos Aires) la potestad tari-
+faria recae sobre Nación. Desde el mes de febrero de 2024, tras la eliminación del del Fondo de Compensación al Transporte
+Público del Interior, se produjo un abrupto salto en el nivel de tarifas de transporte en el interior del país, llevando al boleto
+promedio por encima de los valores registrados en el año 2019.
+
+
+Tomando un promedio ponderado de las tarifas de transporte del interior, su valor medio al mes de diciembre de 2026 se
+ubica en $1.857. El boleto mínimo de colectivo para los servicios entre la Ciudad y el Gran Buenos Aires es de $742,81, valor
+congelado desde la última ronda de aumentos al mes de julio de 2026, mientras que los servicios con recorrido exclusivo en
+la Ciudad de Buenos Aires elevaron su costo a $996,60 y los servicios con recorrido exclusivo dentro del Gran Buenos Aires a
+$1.348,71. Por su parte el boleto mínimo de trenes en el AMBA es de $450 y el de subte asciende a $1.966.
+
+
+Medido en términos reales, las tarifas las tarifas del interior superan en un 50% su registro durante el año 2019, mientras que
+para el AMBA convergen al pico del año 2019.
+
+
+                    GRAFICO N° 30: Relevamiento federal de tarifas de transporte público Diciembre 2026
+
+
+
+
+      @AFISPOP         +INFO SOBRE INFORMES                                                        economicas.uba.ar/iiep/     23
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+                 GRAFICO N° 31: Evolución de la tarifa de colectivos del interior en $ constantes Noviembre 2026
+
+
+
+
+                          Fuente: Secretaría de Transporte de la Nación, INDEC y Relevamiento propio
+
+
+Comparado a otras ciudades de la región, el costo del transporte público del interior supera en su peso relativo a salarios al
+AMBA y otras ciudades de América del Sur. El AMBA pasó de contar con el transporte público más asequible de la región a
+superar al costo de Bogotá, Montevideo y Santiago de Chile, sólo siendo superado por San Pablo.
+
+
+            GRAFICO N° 32: Costo de una canasta de transporte público como % del salario mínimo, vital y móvil
+
+
+
+
+LA TENDENCIA DECRECIENTE DEL ATRIBUTO SOCIAL
+
+
+Mediante la Resolución 40/2026, el gobierno nacional fijó un tope al descuento otorgado en concepto de atributo o tarifa
+social (beneficio dirigido a jubilados, receptoras de AUH, empleadas domésticas, veteranos de Malvinas, entre otros) al nivel
+de tarifas establecidas al 30 de junio de 2026. De este modo, el descuento aplicable, equivalente al 55% sobre la tarifa vigente,
+se irá licuando a medida que los boletos de transporte incrementen su valor. Junto a la supresión del boleto integrado para
+la Provincia de Buenos Aires y, recientemente, para la Ciudad Autónoma de Buenos Aires, los subsidios a la demanda pierden
+participación frente a la masa de compensaciones generales por oferta. Al mes de octubre, el descuento aplicado es del
+44%, perdiendo 14 puntos respecto al período 2016 – junio 2026.
+
+
+
+      @AFISPOP          +INFO SOBRE INFORMES                                                      economicas.uba.ar/iiep/     24
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+Hasta tanto no se actualice el boleto de trenes y colectivos de la jurisdicción nacional, el descuento continúa siendo del 55%
+en estos casos, mientras que para el resto de las jurisdicciones aplica el congelamiento mencionado.
+
+
+                    GRAFICO N° 33: Descuento efectivo por atributo social al mes de diciembre de 2026
+
+
+
+
+EVOLUCIÓN DE LAS COMPENSACIONES AL TRANSPORTE PÚBLICO DEL AMBA
+
+
+Desde comienzos del año 2024 se observa una fuerte recomposición de las tarifas de transporte público, cuyo reverso es la
+reducción del costo fiscal en materia de compensaciones. Medido en pesos constantes, los subsidios al sistema de trans-
+porte público del AMBA se habrán reducido en 2026 $3,37 billones a nivel agregado respecto al promedio 2022-2023, lo que
+equivale a un ajuste de 0,28 puntos del PIB. La mayor caída es en trenes con una merma acumula del -55%, mientras Subte
+y colectivos reportan una caída del -42%.
+
+
+Nación ha generado un ahorro de $2,26 billones en compensaciones por año considerando al tren y a los colectivos urbanos,
+la Ciudad de $170.000 millones considerando al Subte y los colectivos de la ciudad y la Provincia de Buenos Aires de $940.000
+millones en el servicio de transporte público automotor.
+
+
+                      GRAFICO N° 34: Compensaciones al transporte público del AMBA como % del PIB
+
+
+
+
+      @AFISPOP         +INFO SOBRE INFORMES                                                     economicas.uba.ar/iiep/    25
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+                         GRAFICO N° 35: Variación de compensaciones en el AMBA respecto a 2022
+
+
+
+
+LOS COSTOS DEL TRANSPORTE PÚBLICO AUTOMOTOR DEL AMBA
+
+
+Tras la publicación de las Resolución 102/25 en la Ciudad de Buenos Aires y el Decreto 3.231/25 en la Provincia de Buenos
+Aires, a partir del año 2026, el cálculo de los costos técnicos del transporte y, consecuentemente, la determinación del monto
+de los subsidios, correrá por parte del Estado Nacional, la Ciudad de Buenos Aires y la Provincia de Buenos Aires de acuerdo
+con su propio criterio y metodología, desandando una larga tradición de armonización y centralización del costeo de trans-
+porte a cargo del Estado Nacional. A los fines del presente informe, se empleará la Resolución N° 80/26 de la Secretaría de
+Transporte de la Nación, pero, en lo sucesivo, la presente serie será revisada pudiéndose incorporarse el costo técnico para
+las líneas provinciales y las líneas de la Ciudad de Buenos Aires.
+
+
+                        GRAFICO N° 36: Costo del sistema de transporte por pasajero en $ corrientes
+
+
+
+
+                                              Fuente: INDEC y Secretaría de Transporte
+
+
+
+
+      @AFISPOP         +INFO SOBRE INFORMES                                                     economicas.uba.ar/iiep/    26
+REPORTE DE TARIFAS y SUBSIDIOS #45
+Observatorio de tarifas y subsidios IIEP (UBA-CONICET) | DICIEMBRE 2026
+
+Desde el Observatorio de Tarifas y Subsidios del IIEP se elaboró un índice propio para dimensionar la evolución de los costos
+del transporte público automotor del AMBA, expresando su valor en función de la cantidad de pasajero transportado. El costo
+técnico del servicio medido por pasajero transportado, es decir, la tarifa sin subsidios asciende a $2.240 pesos al mes de
+noviembre de 2026 según los cálculos realizados por el IIEP (considerando el IVA transporte es de $2.476). Este valor debe
+contrastarse con el costo reconocido por el Estado Nacional, el cual asciende a $1.896 (por cuestiones metodológicas se
+utiliza al grupo tarifario SGI para el análisis de los costos técnicos del sistema).
+
+
+
+
+      @AFISPOP          +INFO SOBRE INFORMES                                                   economicas.uba.ar/iiep/    27
+
