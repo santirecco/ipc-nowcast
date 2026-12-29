@@ -6,26 +6,30 @@ rem:
     relevamiento: octubre 2026
     fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
   2026-11:
-    valor: 1.7
-    relevamiento: octubre 2026
-    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
+    valor: 1.8
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
   2026-12:
-    valor: 1.84
-    relevamiento: octubre 2026
-    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
+    valor: 1.94
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
   2027-01:
-    valor: 1.7
-    relevamiento: octubre 2026
-    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
+    valor: 1.8
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
   2027-02:
-    valor: 1.6
-    relevamiento: octubre 2026
-    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
-  2027-03:
     valor: 1.7
-    relevamiento: octubre 2026
-    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
+  2027-03:
+    valor: 1.8
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
   2027-04:
-    valor: 1.66
-    relevamiento: octubre 2026
-    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-10.xlsx
+    valor: 1.7
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
+  2027-05:
+    valor: 1.6
+    relevamiento: noviembre 2026
+    fuente: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-tablas-2026-11.xlsx
