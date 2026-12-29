@@ -87,7 +87,11 @@ def main():
         term = [m for m in meses if m < hoy_m]
         if term:
             rv = sepa.SALIDA / "indices_variedades.csv"
-            nv = sepa_indec.variaciones_variedades(term).assign(corte="completo")
+            nv = sepa_indec.variaciones_variedades(term)
+            if nv.empty:
+                # sin pares de precios (falta en el caché el mes anterior): no se toca el archivo
+                raise RuntimeError(f"sin datos para {', '.join(term)} (¿falta en el caché el mes anterior?)")
+            nv = nv.assign(corte="completo")
             pv = pd.read_csv(rv) if rv.exists() else pd.DataFrame()
             if not pv.empty:
                 pv = pv[~pv.mes.isin(nv.mes.unique())]
