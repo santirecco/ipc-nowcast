@@ -1,10 +1,10 @@
 division,variacion_%,peso_%,incidencia_pp,nombre,cobertura
-01,-1.0968,28.3047,-0.3104,Alimentos y bebidas no alcohólicas,0.8061
-02,2.6198,2.3488,0.0615,Bebidas alcohólicas y tabaco,1.0000
+01,-1.0986,28.3047,-0.3110,Alimentos y bebidas no alcohólicas,0.8061
+02,2.6205,2.3488,0.0616,Bebidas alcohólicas y tabaco,1.0000
 03,0.6712,6.5463,0.0439,Prendas de vestir y calzado,0.0000
 04,2.4495,11.1230,0.2725,"Vivienda, agua, electricidad, gas y otros combustibles",0.3687
-05,2.7610,5.0755,0.1401,Equipamiento y mantenimiento del hogar,0.5973
-06,2.0498,9.0620,0.1858,Salud,0.7916
+05,2.7628,5.0755,0.1402,Equipamiento y mantenimiento del hogar,0.5973
+06,2.0503,9.0620,0.1858,Salud,0.7916
 07,1.7892,11.5607,0.2068,Transporte,0.9892
 08,1.7372,2.6495,0.0460,Comunicación,0.0000
 09,2.0509,6.7065,0.1375,Recreación y cultura,0.1819
