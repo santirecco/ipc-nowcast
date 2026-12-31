@@ -380,6 +380,16 @@ restaurantes (0,070), transporte público (0,048), prepagas (0,046). Cambios:
     con descuento). Variación mensual contra INDEC GBA en `data/nowcast/tiendas_mensual.csv`. Para nov-26 no había
     con qué comparar (el relevamiento empezó el 18-nov); aun con un pronóstico perfecto de ropa el error de nov habría
     sido −0,10 en vez de −0,09 (ropa estaba sobreestimada y compensaba).
+- **Candidata el 31-dic-2026: Mercado Central solo del mes en verduras y frutas** (`may1`). La fuente `may` suma
+  siempre el mayorista del mes anterior, pensado para la carne (la carnicería sigue a la hacienda con rezago); en
+  verduras y frutas el minorista traslada en el mismo mes. Se agregan `may1` y `sepaf+may1` como candidatas de 01.1.6
+  y 01.1.7; la regla elige. Verduras fin de mes: `sepaf+may1` (góndola 0,79; Mercado Central 0,30) tiene error 4,09
+  contra 4,36 de `sepaf+may` en sus meses, pero la ventaja sale casi toda de mar y abr-25 (el salto de +56% y su
+  rebote, donde el término del mes anterior cuenta dos veces el rebote); en los otros 16 meses empatan o es apenas
+  peor. Comparadas en los 15 meses comunes con `sepaf+may+arrm`, `sepaf+may` sigue primera (3,90 vs 3,95), así que
+  hoy la nueva queda segunda y no cambia el pronóstico de dic-26. Backtest anidado de verduras a fin de mes 5,80 ->
+  5,78; frutas 2,65 -> 2,66; nacional fin de mes jul-24+ 0,336 -> 0,334 y últimos 16 meses 0,164 -> 0,162; mitad y
+  día 22 sin cambios (`PRESTADAS_DE_COMPLETO` sigue con `sepaf+may`).
 - **Adoptado el 3-dic-2026: regla de Semana Santa para turismo (09.resto).** El "resto" de recreación es casi todo
   paquetes turísticos, y marzo y abril dependen de la fecha de Pascua: con Pascua tardía (después del 9 de abril:
   2017, 2019, 2022, 2025) marzo cae ~8 pp contra el IPC; con Pascua temprana marzo se sostiene y cae abril. Ajuste

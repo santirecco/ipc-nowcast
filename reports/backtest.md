@@ -1,6 +1,6 @@
 # Backtest del modelo
 
-*Generado el 22/12/2026.*
+*Generado el 31/12/2026.*
 
 Se simula el pronóstico de cada mes usando solo la información disponible en ese momento:
 - **Inicio de mes:** solo la proyección estadística por región y división.
@@ -26,9 +26,9 @@ paralelo de los próximos meses. Los meses sin datos de SEPA (abril a junio de 2
 | jul-24 en adelante | Inicio de mes (solo estadística) | 0,40 | ±0,67 | 1,24 | 29 |
 | jul-24 en adelante | Mitad de mes (+ precios hasta el día 15) | 0,34 | ±0,60 | 1,05 | 29 |
 | jul-24 en adelante | Día 22 (+ precios hasta el día 22) | 0,32 | ±0,57 | 1,05 | 29 |
-| jul-24 en adelante | Fin de mes (+ precios del mes completo) | 0,34 | ±0,65 | 1,12 | 29 |
+| jul-24 en adelante | Fin de mes (+ precios del mes completo) | 0,33 | ±0,65 | 1,12 | 29 |
 | jul-24 en adelante | IPC CABA solo | 0,35 | ±0,57 | 1,07 | 29 |
-| jul-24 en adelante | Víspera (modelo + IPC CABA) | 0,30 | ±0,55 | 0,92 | 29 |
+| jul-24 en adelante | Víspera (modelo + IPC CABA) | 0,29 | ±0,55 | 0,92 | 29 |
 | 2025-2026 | Inicio de mes (solo estadística) | 0,35 | ±0,45 | 1,24 | 23 |
 | 2025-2026 | Mitad de mes (+ precios hasta el día 15) | 0,29 | ±0,55 | 1,05 | 23 |
 | 2025-2026 | Día 22 (+ precios hasta el día 22) | 0,27 | ±0,48 | 1,05 | 23 |
@@ -60,9 +60,9 @@ paralelo de los próximos meses. Los meses sin datos de SEPA (abril a junio de 2
 | 12/2025 | 2,8 | 2,52 | 2,91 | 2,82 | 2,85 | 2,66 | 2,74 | 180 |
 | 11/2025 | 2,5 | 2,39 | 2,56 | 2,59 | 2,63 | 2,41 | 2,49 | 180 |
 | 10/2025 | 2,3 | 2,07 | 2,16 | 2,19 | 2,28 | 2,16 | 2,23 | 180 |
-| 09/2025 | 2,1 | 1,98 | 1,99 | 2,04 | 2,19 | 2,21 | 2,12 | 180 |
+| 09/2025 | 2,1 | 1,98 | 1,99 | 2,04 | 2,20 | 2,21 | 2,13 | 180 |
 | 08/2025 | 1,9 | 1,67 | 1,53 | 1,55 | 1,54 | 1,59 | 1,46 | 180 |
-| 07/2025 | 1,9 | 1,85 | 1,66 | 1,68 | 1,77 | 2,49 | 1,86 | 180 |
+| 07/2025 | 1,9 | 1,85 | 1,66 | 1,68 | 1,82 | 2,49 | 1,88 | 180 |
 | 06/2025 | 1,6 | 1,84 | 1,63 | 1,63 | 1,70 | 2,15 | 2,01 | 180 |
 | 05/2025 | 1,5 | 2,74 | 2,55 | 2,55 | 2,62 | 1,57 | 1,88 | 180 |
 | 04/2025 | 2,8 | 3,46 | 3,49 | 3,49 | 3,48 | 2,32 | 2,67 | 180 |

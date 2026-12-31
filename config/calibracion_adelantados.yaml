@@ -306,6 +306,13 @@
     error_proyeccion: 3.784
     error_con_fuente: 3.596
     meses: 7
+  - fuentes:
+    - may1
+    coef:
+    - 0.217
+    error_proyeccion: 3.784
+    error_con_fuente: 3.596
+    meses: 7
   01.1.7:
   - fuentes:
     - sepaf
@@ -344,6 +351,13 @@
     - 0.06
     error_proyeccion: 5.599
     error_con_fuente: 4.078
+    meses: 7
+  - fuentes:
+    - may1
+    coef:
+    - 0.404
+    error_proyeccion: 5.599
+    error_con_fuente: 3.782
     meses: 7
   - fuentes:
     - propio
@@ -1289,6 +1303,13 @@
     error_con_fuente: 2.678
     meses: 20
   - fuentes:
+    - may1
+    coef:
+    - 0.198
+    error_proyeccion: 3.784
+    error_con_fuente: 3.634
+    meses: 7
+  - fuentes:
     - may
     coef:
     - 0.198
@@ -1332,6 +1353,13 @@
     error_proyeccion: 6.389
     error_con_fuente: 5.356
     meses: 22
+  - fuentes:
+    - may1
+    coef:
+    - 0.359
+    error_proyeccion: 5.599
+    error_con_fuente: 3.601
+    meses: 7
   - fuentes:
     - sepaf
     coef:
@@ -2297,6 +2325,15 @@ completo:
     meses: 15
   - fuentes:
     - sepaf
+    - may1
+    coef:
+    - 0.075
+    - 0.567
+    error_proyeccion: 2.936
+    error_con_fuente: 2.424
+    meses: 19
+  - fuentes:
+    - sepaf
     - may
     coef:
     - 0.075
@@ -2363,6 +2400,13 @@ completo:
     error_con_fuente: 2.773
     meses: 18
   - fuentes:
+    - may1
+    coef:
+    - 0.078
+    error_proyeccion: 2.828
+    error_con_fuente: 2.773
+    meses: 25
+  - fuentes:
     - may
     coef:
     - 0.075
@@ -2385,6 +2429,15 @@ completo:
     error_proyeccion: 6.639
     error_con_fuente: 4.359
     meses: 18
+  - fuentes:
+    - sepaf
+    - may1
+    coef:
+    - 0.303
+    - 0.787
+    error_proyeccion: 6.733
+    error_con_fuente: 4.092
+    meses: 19
   - fuentes:
     - sepaf
     - may
@@ -2421,6 +2474,13 @@ completo:
     error_proyeccion: 6.389
     error_con_fuente: 5.356
     meses: 22
+  - fuentes:
+    - may1
+    coef:
+    - 0.363
+    error_proyeccion: 6.478
+    error_con_fuente: 4.902
+    meses: 23
   - fuentes:
     - may
     - arrm

@@ -85,6 +85,11 @@ for _c, _ops in list(OPCIONES.items()):
             OPCIONES[_c] = OPCIONES[_c] + [[_f, "propio"]]
 for _c in ("01.1.6", "01.1.7"):
     OPCIONES[_c] = OPCIONES[_c] + [["may", "arrm"], ["sepaf", "may", "arrm"]]
+# Mercado Central solo del mes (dic-2026): "may" suma siempre el mayorista del mes anterior, pensado para la carne
+# (la carnicería sigue a la hacienda con rezago). En verduras y frutas el minorista traslada en el mismo mes, y el
+# término del mes anterior empeoraba los meses que siguen a un salto grande (abr-25, feb-26: cuenta dos veces el rebote).
+for _c in ("01.1.6", "01.1.7"):
+    OPCIONES[_c] = OPCIONES[_c] + [["may1"], ["sepaf", "may1"]]
 CLASES = list(OPCIONES)
 # tiendas online (copias del archivo web): rubro que corresponde a cada clase
 RUBRO_CLASE = {"03.1": "ropa", "03.2": "ropa", "05": "electro", "05.resto": "electro", "09.resto": "electro"}
@@ -126,7 +131,7 @@ NOMBRES = {"01.1.1": "Pan y cereales", "01.1.2": "Carnes y derivados", "01.1.4":
            "04.resto": "Mantenimiento de la vivienda y otros", "05.resto": "Muebles, textiles y artefactos del hogar",
            "06.resto": "Otros gastos de salud", "08.resto": "Equipos y servicios postales", "09.resto": "Equipos, juguetes y turismo",
            "11.resto": "Alojamiento y otros servicios", "12.resto": "Otros bienes y servicios"}
-ETIQUETA = {"sepa": "góndolas (SEPA)", "sepa_carne": "cortes frescos en góndola (SEPA)", "may": "mayorista", "nafta": "precio de surtidor (YPF)", "fx": "dólar mayorista",
+ETIQUETA = {"sepa": "góndolas (SEPA)", "sepa_carne": "cortes frescos en góndola (SEPA)", "may": "mayorista", "may1": "mayorista del mes", "nafta": "precio de surtidor (YPF)", "fx": "dólar mayorista",
             "ipc": "inflación reciente", "icl": "índice de contratos de alquiler (ICL)",
             "arr": "arrastre del mes anterior (SEPA)",
             "arrm": "arrastre mayorista del mes anterior",
@@ -370,6 +375,9 @@ def _features(t: pd.DataFrame, fuentes: list[str]) -> np.ndarray:
         tend = np.where(t.clase.isin(CON_TENDENCIA), t.tend.fillna(0).astype(float), 0.0)
         cols.append(t["may"].astype(float) - tend)
         cols.append(t["may_l1"].astype(float) - tend)
+    if "may1" in fuentes:  # mayorista solo del mes (verduras y frutas: sin el término del mes anterior)
+        tend = np.where(t.clase.isin(CON_TENDENCIA), t.tend.fillna(0).astype(float), 0.0)
+        cols.append(t["may"].astype(float) - tend)
     if "hacr" in fuentes:  # hacienda en forma de reemplazo: la carnicería sigue el nivel de la hacienda con rezago
         p = t.proy.astype(float)
         cols.append(t["may"].astype(float) - p)
@@ -475,6 +483,8 @@ def _disponibles(t: pd.DataFrame, fuentes: list[str]) -> pd.Series:
         ok &= t.sepa_carne.notna()
     if "may" in fuentes:
         ok &= t["may"].notna() & t["may_l1"].notna()
+    if "may1" in fuentes:
+        ok &= t["may"].notna()
     if "nafta" in fuentes:
         ok &= t["nafta_l1"].notna() & (t["nafta"].notna() | (t.corte != "completo"))
     if "fx" in fuentes:
@@ -800,6 +810,8 @@ def informacion(nc, mes: pd.Timestamp, hoy: pd.Timestamp | None = None) -> list[
                 det.append(f"cortes de carne fresca en góndola (SEPA) {pc(f.sepa_carne)} en lo que va del mes")
             if "may" in fuentes or "maya" in fuentes or "hacr" in fuentes:
                 det.append(f"{MAYORISTA[clase]} {pc(f['may'])} este mes y {pc(f['may_l1'])} el anterior")
+            if "may1" in fuentes:
+                det.append(f"{MAYORISTA[clase]} {pc(f['may'])} este mes")
             if "nafta" in fuentes:
                 det.append(f"surtidor YPF {pc(f['nafta_l1'])} el mes anterior" + ("" if corte != "completo" or pd.isna(f["nafta"]) else f" y {pc(f['nafta'])} este mes"))
             if "fx" in fuentes:
@@ -817,7 +829,7 @@ def informacion(nc, mes: pd.Timestamp, hoy: pd.Timestamp | None = None) -> list[
                 det.append(f"a fin del mes pasado los precios quedaron {pc(f['arr'])} sobre su promedio")
             if "icl" in fuentes:
                 det.append(f"ICL: ajuste anual de contratos {pc(f['icl_a'] * 12)} y {pc(f['icl_m'])} en el mes")
-            nombre_f = " + ".join(ETIQUETA[x] if x != "may" else f"mayorista: {MAYORISTA[clase]}" for x in fuentes)
+            nombre_f = " + ".join(ETIQUETA[x] if x not in ("may", "may1") else f"mayorista: {MAYORISTA[clase]}" for x in fuentes)
             info.append({"region": f.region, "componente": clase,
                          "fuente": nombre_f[:1].upper() + nombre_f[1:],
                          "estadistica": set(fuentes) <= ESTADISTICAS,

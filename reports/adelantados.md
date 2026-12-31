@@ -1,6 +1,6 @@
 # Indicadores adelantados de alimentos
 
-*Generado el 22/12/2026.*
+*Generado el 31/12/2026.*
 
 Para cada clase de alimentos se mide si los precios de góndola de todo el país (SEPA), los precios mayoristas
 de verduras y frutas (Mercado Central) y el precio de la hacienda (carne) anticipan el dato de INDEC mejor que la
@@ -52,6 +52,7 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Frutas | arrm | 20 | 2,78 | 2,68 | sí, si falta la anterior |
 | Frutas | mayorista | 7 | 3,78 | 3,60 | sí, si falta la anterior |
 | Frutas | may+arrm | 7 | 3,78 | 3,61 | sí, si falta la anterior |
+| Frutas | may1 | 7 | 3,78 | 3,60 | sí, si falta la anterior |
 | Frutas | propio | 35 | 3,57 | 3,35 | sí, si falta la anterior |
 | Frutas | SEPA | 18 | 2,94 | 2,90 | sí, si falta la anterior |
 | Frutas | sepa+propio | 18 | 2,94 | 2,80 | sí, si falta la anterior |
@@ -59,10 +60,12 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Frutas | sepaf+arrm | 15 | 3,00 | 2,59 | **sí** |
 | Frutas | sepaf+may | 3 | 4,46 | 3,42 | no |
 | Frutas | sepaf+may+arrm | 3 | 4,46 | 3,39 | no |
+| Frutas | sepaf+may1 | 3 | 4,46 | 3,42 | no |
 | Verduras, tubérculos y legumbres | arr | 15 | 5,66 | 6,07 | no |
 | Verduras, tubérculos y legumbres | arrm | 22 | 6,39 | 5,36 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | mayorista | 7 | 5,60 | 4,08 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | may+arrm | 7 | 5,60 | 4,03 | sí, si falta la anterior |
+| Verduras, tubérculos y legumbres | may1 | 7 | 5,60 | 3,78 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | propio | 35 | 6,79 | 6,54 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | SEPA | 18 | 6,64 | 6,57 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | sepa+propio | 18 | 6,64 | 7,30 | no |
@@ -70,6 +73,7 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Verduras, tubérculos y legumbres | sepaf+arrm | 16 | 5,75 | 6,03 | no |
 | Verduras, tubérculos y legumbres | sepaf+may | 3 | 5,62 | 4,34 | **sí** (con los coeficientes del mes completo) |
 | Verduras, tubérculos y legumbres | sepaf+may+arrm | 3 | 5,62 | 11,01 | no |
+| Verduras, tubérculos y legumbres | sepaf+may1 | 3 | 5,62 | 4,69 | no |
 | Azúcar, dulces y golosinas | arr | 15 | 0,77 | 0,72 | sí, si falta la anterior |
 | Azúcar, dulces y golosinas | propio | 35 | 2,27 | 1,78 | sí, si falta la anterior |
 | Azúcar, dulces y golosinas | SEPA | 18 | 0,79 | 0,73 | sí, si falta la anterior |
@@ -237,6 +241,7 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Frutas | arrm | 20 | 2,78 | 2,68 | sí, si falta la anterior |
 | Frutas | mayorista | 24 | 2,85 | 2,80 | sí, si falta la anterior |
 | Frutas | may+arrm | 20 | 2,78 | 2,67 | sí, si falta la anterior |
+| Frutas | may1 | 25 | 2,83 | 2,77 | sí, si falta la anterior |
 | Frutas | propio | 35 | 3,57 | 3,35 | sí, si falta la anterior |
 | Frutas | SEPA | 18 | 2,94 | 2,85 | sí, si falta la anterior |
 | Frutas | sepa+propio | 18 | 2,94 | 2,77 | sí, si falta la anterior |
@@ -244,10 +249,12 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Frutas | sepaf+arrm | 15 | 3,00 | 2,50 | **sí** |
 | Frutas | sepaf+may | 19 | 2,94 | 2,44 | sí, si falta la anterior |
 | Frutas | sepaf+may+arrm | 15 | 3,00 | 2,55 | sí, si falta la anterior |
+| Frutas | sepaf+may1 | 19 | 2,94 | 2,42 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | arr | 15 | 5,66 | 6,07 | no |
 | Verduras, tubérculos y legumbres | arrm | 22 | 6,39 | 5,36 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | mayorista | 22 | 6,39 | 5,01 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | may+arrm | 19 | 5,81 | 5,01 | sí, si falta la anterior |
+| Verduras, tubérculos y legumbres | may1 | 23 | 6,48 | 4,90 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | propio | 35 | 6,79 | 6,54 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | SEPA | 18 | 6,64 | 6,51 | sí, si falta la anterior |
 | Verduras, tubérculos y legumbres | sepa+propio | 18 | 6,64 | 7,25 | no |
@@ -255,6 +262,7 @@ meses en que falta algún dato (por ejemplo, SEPA no tiene abril a junio de 2026
 | Verduras, tubérculos y legumbres | sepaf+arrm | 16 | 5,75 | 5,85 | no |
 | Verduras, tubérculos y legumbres | sepaf+may | 18 | 6,64 | 4,36 | **sí** |
 | Verduras, tubérculos y legumbres | sepaf+may+arrm | 15 | 5,95 | 4,01 | sí, si falta la anterior |
+| Verduras, tubérculos y legumbres | sepaf+may1 | 19 | 6,73 | 4,09 | sí, si falta la anterior |
 | Azúcar, dulces y golosinas | arr | 15 | 0,77 | 0,72 | sí, si falta la anterior |
 | Azúcar, dulces y golosinas | propio | 35 | 2,27 | 1,78 | sí, si falta la anterior |
 | Azúcar, dulces y golosinas | SEPA | 18 | 0,79 | 0,67 | sí, si falta la anterior |
