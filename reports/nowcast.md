@@ -1,13 +1,13 @@
 # Pronóstico IPC diciembre 2026
 
-*Calculado el 31/12/2026. Último dato oficial de INDEC: noviembre 2026.*
+*Calculado el 01/01/2027. Último dato oficial de INDEC: noviembre 2026.*
 
 ## 1,1% mensual (rango probable 0,7% a 1,4%)
 
 | | % mensual |
 |---|---|
 | **Pronóstico** | **1,07** |
-| Solo modelo estadístico | 1,53 |
+| Solo modelo estadístico | 1,52 |
 | Modelo + información del mes (de abajo hacia arriba) | 1,07 |
 | IPC Ciudad de Buenos Aires del mes | — (todavía no publicado) |
 | Ajuste estacional al IPC Ciudad (pp) | 0,00 |
@@ -31,7 +31,7 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Comunicación | 2,6 | 1,74 | 0,05 |
 | Prendas de vestir y calzado | 6,5 | 0,67 | 0,04 |
 | Educación | 2,2 | 1,58 | 0,04 |
-| Alimentos y bebidas no alcohólicas | 28,3 | -0,87 | -0,25 |
+| Alimentos y bebidas no alcohólicas | 28,3 | -0,86 | -0,24 |
 
 ## Por región
 
@@ -39,10 +39,10 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 |---|---|---|
 | GBA | 45,2 | 1,28 |
 | Pampeana | 33,8 | 0,96 |
-| Noreste | 4,5 | 0,50 |
-| Noroeste | 6,8 | 0,46 |
-| Cuyo | 5,2 | 1,02 |
-| Patagonia | 4,5 | 1,24 |
+| Noreste | 4,5 | 0,49 |
+| Noroeste | 6,8 | 0,45 |
+| Cuyo | 5,2 | 1,01 |
+| Patagonia | 4,5 | 1,26 |
 
 ## Información del mes incorporada
 
@@ -81,6 +81,12 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Noroeste | 01.1.4 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,78 | -1,08 | 0,19 |
 | Cuyo | 01.1.4 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,46 | 0,01 | 0,17 |
 | Patagonia | 01.1.4 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,09 | 0,05 | 0,14 |
+| GBA | 01.1.5 | Precios de SEPA de los productos que mide INDEC | 0,67 | -0,12 | 0,03 |
+| Pampeana | 01.1.5 | Precios de SEPA de los productos que mide INDEC | 0,62 | -0,18 | 0,03 |
+| Noreste | 01.1.5 | Precios de SEPA de los productos que mide INDEC | 1,16 | 1,58 | -0,01 |
+| Noroeste | 01.1.5 | Precios de SEPA de los productos que mide INDEC | 0,71 | 0,11 | 0,02 |
+| Cuyo | 01.1.5 | Precios de SEPA de los productos que mide INDEC | 0,83 | -0,33 | 0,04 |
+| Patagonia | 01.1.5 | Precios de SEPA de los productos que mide INDEC | 1,02 | 0,34 | 0,03 |
 | GBA | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | -2,16 | 0,17 | -0,11 |
 | Pampeana | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | 3,52 | 2,02 | 0,07 |
 | Noreste | 01.1.6 | Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior | -0,19 | 2,46 | -0,10 |
@@ -105,12 +111,12 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Noroeste | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,31 | 1,58 | -0,00 |
 | Cuyo | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,51 | 2,09 | -0,01 |
 | Patagonia | 01.2.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,01 | 0,38 | 0,01 |
-| GBA | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,57 | 1,06 | 0,05 |
-| Pampeana | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,48 | 1,72 | -0,02 |
-| Noreste | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,97 | 1,06 | -0,01 |
-| Noroeste | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,42 | 1,45 | -0,00 |
-| Cuyo | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,77 | 1,10 | 0,05 |
-| Patagonia | 01.2.2 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,65 | 1,66 | -0,00 |
+| GBA | 01.2.2 | Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,89 | 1,06 | 0,07 |
+| Pampeana | 01.2.2 | Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,72 | 1,72 | -0,00 |
+| Noreste | 01.2.2 | Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,02 | 1,06 | -0,00 |
+| Noroeste | 01.2.2 | Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,51 | 1,45 | 0,01 |
+| Cuyo | 01.2.2 | Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses) | 1,93 | 1,10 | 0,06 |
+| Patagonia | 01.2.2 | Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses) | 2,08 | 1,66 | 0,03 |
 | GBA | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,84 | 0,60 | 0,12 |
 | Pampeana | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,79 | 1,00 | -0,10 |
 | Noreste | 02.1 | Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses) | 0,99 | 0,93 | 0,03 |
@@ -168,12 +174,6 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 | Noroeste | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,67 | -0,97 | 0,28 |
 | Cuyo | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,02 | 0,10 | 0,17 |
 | Patagonia | 01.1.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,68 | 1,73 | -0,01 |
-| GBA | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,64 | -0,25 | 0,03 |
-| Pampeana | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,55 | -0,69 | 0,05 |
-| Noreste | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,91 | 0,29 | 0,02 |
-| Noroeste | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,60 | -1,13 | 0,05 |
-| Cuyo | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 1,24 | -0,68 | 0,06 |
-| Patagonia | 01.1.5 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,76 | 1,19 | -0,02 |
 | GBA | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,70 | 0,16 | 0,41 |
 | Pampeana | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 0,42 | 0,43 | -0,00 |
 | Noreste | 03.1 | Inercia del propio rubro (mes anterior y últimos 3 meses) (estimado sin precios del mes) | 2,41 | 1,17 | 0,88 |
@@ -246,17 +246,17 @@ El rango cubre el 80% de los errores del backtest de los últimos 16 meses para 
 
 | Clase | Días | Variación en lo que va del mes % | Variación mensual (promedio vs. mes anterior) % |
 |---|---|---|---|
-| Pan y cereales | 29 | 1,63 | 1,50 |
-| Carnes y derivados | 29 | 0,03 | 0,66 |
-| Leche, lácteos y huevos | 29 | 1,85 | 1,50 |
-| Aceites, grasas y manteca | 29 | 1,54 | 1,39 |
-| Frutas | 29 | 0,44 | 0,17 |
-| Verduras, tubérculos y legumbres | 29 | 1,09 | -0,50 |
-| Azúcar, dulces, chocolate, golosinas | 29 | 2,17 | 1,67 |
-| Otros alimentos (pescados, condimentos, etc.) | 29 | 2,05 | 1,27 |
-| Café, té, yerba y cacao | 29 | 2,27 | 0,99 |
-| Aguas, gaseosas y jugos | 29 | -0,07 | 2,88 |
-| Bebidas alcohólicas | 29 | 1,09 | 1,52 |
-| Limpieza y conservación del hogar | 29 | 2,07 | 1,28 |
-| Productos medicinales | 29 | 2,82 | 0,92 |
-| Cuidado personal | 29 | 3,99 | 2,91 |
+| Pan y cereales | 1 | 0,00 | — |
+| Carnes y derivados | 1 | 0,00 | — |
+| Leche, lácteos y huevos | 1 | 0,00 | — |
+| Aceites, grasas y manteca | 1 | 0,00 | — |
+| Frutas | 1 | 0,00 | — |
+| Verduras, tubérculos y legumbres | 1 | 0,00 | — |
+| Azúcar, dulces, chocolate, golosinas | 1 | 0,00 | — |
+| Otros alimentos (pescados, condimentos, etc.) | 1 | 0,00 | — |
+| Café, té, yerba y cacao | 1 | 0,00 | — |
+| Aguas, gaseosas y jugos | 1 | 0,00 | — |
+| Bebidas alcohólicas | 1 | 0,00 | — |
+| Limpieza y conservación del hogar | 1 | 0,00 | — |
+| Productos medicinales | 1 | 0,00 | — |
+| Cuidado personal | 1 | 0,00 | — |

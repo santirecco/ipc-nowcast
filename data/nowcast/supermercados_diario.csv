@@ -41,6 +41,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.1,102.087,Pan y cereales
 2026-12-30,01.1.1,102.330,Pan y cereales
 2026-12-31,01.1.1,102.335,Pan y cereales
+2027-01-01,01.1.1,102.557,Pan y cereales
 2026-11-18,01.1.2,100.000,Carnes y derivados
 2026-11-19,01.1.2,100.015,Carnes y derivados
 2026-11-20,01.1.2,99.452,Carnes y derivados
@@ -83,6 +84,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.2,100.505,Carnes y derivados
 2026-12-30,01.1.2,100.758,Carnes y derivados
 2026-12-31,01.1.2,100.758,Carnes y derivados
+2027-01-01,01.1.2,101.053,Carnes y derivados
 2026-11-18,01.1.4,100.000,"Leche, lácteos y huevos"
 2026-11-19,01.1.4,99.974,"Leche, lácteos y huevos"
 2026-11-20,01.1.4,99.947,"Leche, lácteos y huevos"
@@ -125,6 +127,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.4,102.379,"Leche, lácteos y huevos"
 2026-12-30,01.1.4,102.536,"Leche, lácteos y huevos"
 2026-12-31,01.1.4,102.538,"Leche, lácteos y huevos"
+2027-01-01,01.1.4,102.589,"Leche, lácteos y huevos"
 2026-11-18,01.1.5,100.000,"Aceites, grasas y manteca"
 2026-11-19,01.1.5,100.024,"Aceites, grasas y manteca"
 2026-11-20,01.1.5,100.046,"Aceites, grasas y manteca"
@@ -167,6 +170,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.5,102.550,"Aceites, grasas y manteca"
 2026-12-30,01.1.5,102.529,"Aceites, grasas y manteca"
 2026-12-31,01.1.5,102.529,"Aceites, grasas y manteca"
+2027-01-01,01.1.5,102.515,"Aceites, grasas y manteca"
 2026-11-18,01.1.6,100.000,Frutas
 2026-11-19,01.1.6,99.954,Frutas
 2026-11-20,01.1.6,99.813,Frutas
@@ -209,6 +213,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.6,100.037,Frutas
 2026-12-30,01.1.6,100.305,Frutas
 2026-12-31,01.1.6,100.305,Frutas
+2027-01-01,01.1.6,100.491,Frutas
 2026-11-18,01.1.7,100.000,"Verduras, tubérculos y legumbres"
 2026-11-19,01.1.7,100.015,"Verduras, tubérculos y legumbres"
 2026-11-20,01.1.7,99.206,"Verduras, tubérculos y legumbres"
@@ -251,6 +256,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.7,99.560,"Verduras, tubérculos y legumbres"
 2026-12-30,01.1.7,99.301,"Verduras, tubérculos y legumbres"
 2026-12-31,01.1.7,99.258,"Verduras, tubérculos y legumbres"
+2027-01-01,01.1.7,99.228,"Verduras, tubérculos y legumbres"
 2026-11-18,01.1.8,100.000,"Azúcar, dulces, chocolate, golosinas"
 2026-11-19,01.1.8,99.956,"Azúcar, dulces, chocolate, golosinas"
 2026-11-20,01.1.8,99.971,"Azúcar, dulces, chocolate, golosinas"
@@ -293,6 +299,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.8,102.720,"Azúcar, dulces, chocolate, golosinas"
 2026-12-30,01.1.8,102.926,"Azúcar, dulces, chocolate, golosinas"
 2026-12-31,01.1.8,102.922,"Azúcar, dulces, chocolate, golosinas"
+2027-01-01,01.1.8,102.958,"Azúcar, dulces, chocolate, golosinas"
 2026-11-18,01.1.resto,100.000,"Otros alimentos (pescados, condimentos, etc.)"
 2026-11-19,01.1.resto,99.982,"Otros alimentos (pescados, condimentos, etc.)"
 2026-11-20,01.1.resto,99.984,"Otros alimentos (pescados, condimentos, etc.)"
@@ -335,6 +342,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.1.resto,101.997,"Otros alimentos (pescados, condimentos, etc.)"
 2026-12-30,01.1.resto,102.349,"Otros alimentos (pescados, condimentos, etc.)"
 2026-12-31,01.1.resto,102.400,"Otros alimentos (pescados, condimentos, etc.)"
+2027-01-01,01.1.resto,102.463,"Otros alimentos (pescados, condimentos, etc.)"
 2026-11-18,01.2.1,100.000,"Café, té, yerba y cacao"
 2026-11-19,01.2.1,99.998,"Café, té, yerba y cacao"
 2026-11-20,01.2.1,99.429,"Café, té, yerba y cacao"
@@ -377,6 +385,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.2.1,101.838,"Café, té, yerba y cacao"
 2026-12-30,01.2.1,102.069,"Café, té, yerba y cacao"
 2026-12-31,01.2.1,102.144,"Café, té, yerba y cacao"
+2027-01-01,01.2.1,102.318,"Café, té, yerba y cacao"
 2026-11-18,01.2.2,100.000,"Aguas, gaseosas y jugos"
 2026-11-19,01.2.2,100.015,"Aguas, gaseosas y jugos"
 2026-11-20,01.2.2,100.015,"Aguas, gaseosas y jugos"
@@ -419,6 +428,7 @@ fecha,clase,indice,nombre
 2026-12-29,01.2.2,102.137,"Aguas, gaseosas y jugos"
 2026-12-30,01.2.2,102.410,"Aguas, gaseosas y jugos"
 2026-12-31,01.2.2,102.410,"Aguas, gaseosas y jugos"
+2027-01-01,01.2.2,102.539,"Aguas, gaseosas y jugos"
 2026-11-18,02.1,100.000,Bebidas alcohólicas
 2026-11-19,02.1,100.152,Bebidas alcohólicas
 2026-11-20,02.1,100.151,Bebidas alcohólicas
@@ -461,6 +471,7 @@ fecha,clase,indice,nombre
 2026-12-29,02.1,102.118,Bebidas alcohólicas
 2026-12-30,02.1,102.764,Bebidas alcohólicas
 2026-12-31,02.1,102.691,Bebidas alcohólicas
+2027-01-01,02.1,102.214,Bebidas alcohólicas
 2026-11-18,05.6,100.000,Limpieza y conservación del hogar
 2026-11-19,05.6,99.970,Limpieza y conservación del hogar
 2026-11-20,05.6,99.979,Limpieza y conservación del hogar
@@ -503,6 +514,7 @@ fecha,clase,indice,nombre
 2026-12-29,05.6,102.198,Limpieza y conservación del hogar
 2026-12-30,05.6,102.343,Limpieza y conservación del hogar
 2026-12-31,05.6,102.343,Limpieza y conservación del hogar
+2027-01-01,05.6,102.398,Limpieza y conservación del hogar
 2026-11-18,06.1,100.000,Productos medicinales
 2026-11-19,06.1,100.000,Productos medicinales
 2026-11-20,06.1,100.017,Productos medicinales
@@ -545,6 +557,7 @@ fecha,clase,indice,nombre
 2026-12-29,06.1,102.969,Productos medicinales
 2026-12-30,06.1,103.502,Productos medicinales
 2026-12-31,06.1,103.502,Productos medicinales
+2027-01-01,06.1,103.115,Productos medicinales
 2026-11-18,12.1,100.000,Cuidado personal
 2026-11-19,12.1,100.022,Cuidado personal
 2026-11-20,12.1,100.098,Cuidado personal
@@ -587,3 +600,4 @@ fecha,clase,indice,nombre
 2026-12-29,12.1,105.455,Cuidado personal
 2026-12-30,12.1,105.643,Cuidado personal
 2026-12-31,12.1,105.653,Cuidado personal
+2027-01-01,12.1,105.630,Cuidado personal

@@ -38,12 +38,12 @@ Noreste,01.1.4,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últi
 Noroeste,01.1.4,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),0.7833,1.0000,,"Góndolas de todo el país (SEPA) +1,4% en lo que va del mes",01,-1.0809,0.7833,0.1018,0.1898,False,True,2.3888,0.0045
 Cuyo,01.1.4,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4569,1.0000,,"Góndolas de todo el país (SEPA) +1,6% en lo que va del mes",01,0.0055,1.4569,0.1174,0.1704,False,True,1.5445,0.0026
 Patagonia,01.1.4,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.0894,1.0000,,"Góndolas de todo el país (SEPA) +1,3% en lo que va del mes",01,0.0523,1.0894,0.1371,0.1422,False,True,1.2581,0.0018
-GBA,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.6395,1.0000,,,01,-0.2534,0.6395,0.0387,0.0346,True,True,11.2423,0.0039
-Pampeana,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.5502,1.0000,,,01,-0.6900,0.5502,0.0406,0.0504,True,True,10.2318,0.0052
-Noreste,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.9125,1.0000,,,01,0.2884,0.9125,0.0344,0.0215,True,True,1.6392,0.0004
-Noroeste,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.5987,1.0000,,,01,-1.1281,0.5987,0.0301,0.0520,True,True,2.3888,0.0012
-Cuyo,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),1.2424,1.0000,,,01,-0.6784,1.2424,0.0303,0.0583,True,True,1.5445,0.0009
-Patagonia,01.1.5,Inercia del propio rubro (mes anterior y últimos 3 meses),0.7556,1.0000,,,01,1.1865,0.7556,0.0404,-0.0174,True,True,1.2581,-0.0002
+GBA,01.1.5,Precios de SEPA de los productos que mide INDEC,0.6697,1.0000,,,01,-0.1217,0.6697,0.0387,0.0307,False,True,11.2423,0.0034
+Pampeana,01.1.5,Precios de SEPA de los productos que mide INDEC,0.6242,1.0000,,,01,-0.1840,0.6242,0.0406,0.0328,False,True,10.2318,0.0034
+Noreste,01.1.5,Precios de SEPA de los productos que mide INDEC,1.1567,1.0000,,,01,1.5847,1.1567,0.0344,-0.0147,False,True,1.6392,-0.0002
+Noroeste,01.1.5,Precios de SEPA de los productos que mide INDEC,0.7096,1.0000,,,01,0.1085,0.7096,0.0301,0.0181,False,True,2.3888,0.0004
+Cuyo,01.1.5,Precios de SEPA de los productos que mide INDEC,0.8263,1.0000,,,01,-0.3277,0.8263,0.0303,0.0350,False,True,1.5445,0.0005
+Patagonia,01.1.5,Precios de SEPA de los productos que mide INDEC,1.0197,1.0000,,,01,0.3443,1.0197,0.0404,0.0273,False,True,1.2581,0.0003
 GBA,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,-2.1618,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,0.1689,-2.1618,0.0490,-0.1142,False,True,11.2423,-0.0128
 Pampeana,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,3.5172,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,2.0177,3.5172,0.0436,0.0655,False,True,10.2318,0.0067
 Noreste,01.1.6,Frutas y verduras frescas en góndola (SEPA) + arrastre mayorista del mes anterior,-0.1942,1.0000,,"El mayorista terminó el mes pasado +11,9% respecto de cómo lo empezó",01,2.4585,-0.1942,0.0372,-0.0987,False,True,1.6392,-0.0016
@@ -68,12 +68,12 @@ Noreste,01.2.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últi
 Noroeste,01.2.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.3119,1.0000,,"Góndolas de todo el país (SEPA) +1,2% en lo que va del mes",01,1.5780,1.3119,0.0157,-0.0042,False,True,2.3888,-0.0001
 Cuyo,01.2.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.5102,1.0000,,"Góndolas de todo el país (SEPA) +1,0% en lo que va del mes",01,2.0851,1.5102,0.0207,-0.0119,False,True,1.5445,-0.0002
 Patagonia,01.2.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.0140,1.0000,,"Góndolas de todo el país (SEPA) +1,1% en lo que va del mes",01,0.3769,1.0140,0.0229,0.0146,False,True,1.2581,0.0002
-GBA,01.2.2,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.5746,1.0000,,"Góndolas de todo el país (SEPA) +1,7% en lo que va del mes",01,1.0571,1.5746,0.0879,0.0455,False,True,11.2423,0.0051
-Pampeana,01.2.2,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4778,1.0000,,"Góndolas de todo el país (SEPA) +1,3% en lo que va del mes",01,1.7214,1.4778,0.0662,-0.0161,False,True,10.2318,-0.0016
-Noreste,01.2.2,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),0.9682,1.0000,,"Góndolas de todo el país (SEPA) +1,5% en lo que va del mes",01,1.0636,0.9682,0.0626,-0.0060,False,True,1.6392,-0.0001
-Noroeste,01.2.2,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.4245,1.0000,,"Góndolas de todo el país (SEPA) +1,4% en lo que va del mes",01,1.4453,1.4245,0.0863,-0.0018,False,True,2.3888,-0.0000
-Cuyo,01.2.2,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.7677,1.0000,,"Góndolas de todo el país (SEPA) +1,3% en lo que va del mes",01,1.1042,1.7677,0.0736,0.0488,False,True,1.5445,0.0008
-Patagonia,01.2.2,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),1.6502,1.0000,,"Góndolas de todo el país (SEPA) +1,5% en lo que va del mes",01,1.6592,1.6502,0.0748,-0.0007,False,True,1.2581,-0.0000
+GBA,01.2.2,Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses),1.8891,1.0000,,,01,1.0571,1.8891,0.0879,0.0731,False,True,11.2423,0.0082
+Pampeana,01.2.2,Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses),1.7187,1.0000,,,01,1.7214,1.7187,0.0662,-0.0002,False,True,10.2318,-0.0000
+Noreste,01.2.2,Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses),1.0203,1.0000,,,01,1.0636,1.0203,0.0626,-0.0027,False,True,1.6392,-0.0000
+Noroeste,01.2.2,Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses),1.5137,1.0000,,,01,1.4453,1.5137,0.0863,0.0059,False,True,2.3888,0.0001
+Cuyo,01.2.2,Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses),1.9280,1.0000,,,01,1.1042,1.9280,0.0736,0.0606,False,True,1.5445,0.0009
+Patagonia,01.2.2,Precios de SEPA de los productos que mide INDEC + inercia del propio rubro (mes anterior y últimos 3 meses),2.0812,1.0000,,,01,1.6592,2.0812,0.0748,0.0316,False,True,1.2581,0.0004
 GBA,02.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),0.8428,1.0000,,"Góndolas de todo el país (SEPA) +0,6% en lo que va del mes",02,0.5961,0.8428,0.4673,0.1153,False,True,1.0099,0.0012
 Pampeana,02.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),0.7933,1.0000,,"Góndolas de todo el país (SEPA) +0,5% en lo que va del mes",02,1.0037,0.7933,0.4772,-0.1004,False,True,0.8665,-0.0009
 Noreste,02.1,Góndolas (SEPA) + inercia del propio rubro (mes anterior y últimos 3 meses),0.9921,1.0000,,"Góndolas de todo el país (SEPA) +1,0% en lo que va del mes",02,0.9336,0.9921,0.5896,0.0345,False,True,0.1112,0.0000

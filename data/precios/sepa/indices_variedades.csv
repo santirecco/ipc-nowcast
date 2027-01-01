@@ -3034,3 +3034,141 @@ mes,region,variedad,clase,var_%,productos,corte
 2026-10,Patagonia,Tomate entero en conserva,01.1.7,1.6138,24,completo
 2026-10,Patagonia,Yerba mate,01.2.1,3.7012,442,completo
 2026-10,Patagonia,Yogur firme,01.1.4,1.8234,58,completo
+2026-12,Cuyo,Aceite de girasol,01.1.5,0.2906,67,completo
+2026-12,Cuyo,Agua sin gas,01.2.2,1.3742,243,completo
+2026-12,Cuyo,Arroz blanco simple,01.1.1,2.6525,54,completo
+2026-12,Cuyo,Arvejas secas remojadas,01.1.7,3.4190,49,completo
+2026-12,Cuyo,Azúcar,01.1.8,0.2125,25,completo
+2026-12,Cuyo,Café molido,01.2.1,1.1403,156,completo
+2026-12,Cuyo,Dulce de leche,01.1.8,1.5554,141,completo
+2026-12,Cuyo,Fideos secos tipo guisero,01.1.1,1.6028,206,completo
+2026-12,Cuyo,Galletitas de agua envasadas,01.1.1,2.3422,110,completo
+2026-12,Cuyo,Galletitas dulces envasadas sin relleno,01.1.1,2.0721,220,completo
+2026-12,Cuyo,Gaseosa base cola,01.2.2,1.6062,149,completo
+2026-12,Cuyo,Hamburguesas congeladas,01.1.2,2.6128,148,completo
+2026-12,Cuyo,Harina de trigo común 000,01.1.1,3.1556,32,completo
+2026-12,Cuyo,Leche en polvo entera,01.1.4,2.3107,5,completo
+2026-12,Cuyo,Leche fresca entera en sachet,01.1.4,2.1024,37,completo
+2026-12,Cuyo,Manteca,01.1.5,2.2330,113,completo
+2026-12,Cuyo,Pan de mesa,01.1.1,-2.9655,36,completo
+2026-12,Cuyo,Polvo para flan,01.1.8,1.3342,67,completo
+2026-12,Cuyo,Sal fina,01.1.9,1.5747,67,completo
+2026-12,Cuyo,Salchicha tipo viena,01.1.2,0.9550,137,completo
+2026-12,Cuyo,Tomate entero en conserva,01.1.7,4.4091,25,completo
+2026-12,Cuyo,Yerba mate,01.2.1,2.1107,392,completo
+2026-12,Cuyo,Yogur firme,01.1.4,2.9097,59,completo
+2026-12,GBA,Aceite de girasol,01.1.5,0.7517,82,completo
+2026-12,GBA,Agua sin gas,01.2.2,1.9165,316,completo
+2026-12,GBA,Arroz blanco simple,01.1.1,3.5164,65,completo
+2026-12,GBA,Arvejas secas remojadas,01.1.7,3.3433,58,completo
+2026-12,GBA,Azúcar,01.1.8,-0.0246,33,completo
+2026-12,GBA,Café molido,01.2.1,0.1406,179,completo
+2026-12,GBA,Dulce de leche,01.1.8,1.4962,164,completo
+2026-12,GBA,Fideos secos tipo guisero,01.1.1,1.0495,234,completo
+2026-12,GBA,Galletitas de agua envasadas,01.1.1,2.6092,126,completo
+2026-12,GBA,Galletitas dulces envasadas sin relleno,01.1.1,1.6451,258,completo
+2026-12,GBA,Gaseosa base cola,01.2.2,2.5005,189,completo
+2026-12,GBA,Hamburguesas congeladas,01.1.2,1.9484,170,completo
+2026-12,GBA,Harina de trigo común 000,01.1.1,1.8785,39,completo
+2026-12,GBA,Leche en polvo entera,01.1.4,4.5984,5,completo
+2026-12,GBA,Leche fresca entera en sachet,01.1.4,0.5597,44,completo
+2026-12,GBA,Manteca,01.1.5,1.1850,143,completo
+2026-12,GBA,Pan de mesa,01.1.1,-1.1361,50,completo
+2026-12,GBA,Polvo para flan,01.1.8,1.1434,86,completo
+2026-12,GBA,Sal fina,01.1.9,1.3661,80,completo
+2026-12,GBA,Salchicha tipo viena,01.1.2,1.4003,158,completo
+2026-12,GBA,Tomate entero en conserva,01.1.7,2.2782,31,completo
+2026-12,GBA,Yerba mate,01.2.1,1.9007,494,completo
+2026-12,GBA,Yogur firme,01.1.4,2.0182,72,completo
+2026-12,Noreste,Aceite de girasol,01.1.5,0.4639,61,completo
+2026-12,Noreste,Agua sin gas,01.2.2,1.2627,196,completo
+2026-12,Noreste,Arroz blanco simple,01.1.1,3.5605,45,completo
+2026-12,Noreste,Arvejas secas remojadas,01.1.7,2.9195,37,completo
+2026-12,Noreste,Azúcar,01.1.8,-0.4872,19,completo
+2026-12,Noreste,Café molido,01.2.1,0.8447,106,completo
+2026-12,Noreste,Dulce de leche,01.1.8,1.0280,123,completo
+2026-12,Noreste,Fideos secos tipo guisero,01.1.1,0.4700,156,completo
+2026-12,Noreste,Galletitas de agua envasadas,01.1.1,1.3773,95,completo
+2026-12,Noreste,Galletitas dulces envasadas sin relleno,01.1.1,1.3188,180,completo
+2026-12,Noreste,Gaseosa base cola,01.2.2,1.9463,111,completo
+2026-12,Noreste,Hamburguesas congeladas,01.1.2,1.9499,132,completo
+2026-12,Noreste,Harina de trigo común 000,01.1.1,1.8366,28,completo
+2026-12,Noreste,Leche en polvo entera,01.1.4,2.0307,7,completo
+2026-12,Noreste,Leche fresca entera en sachet,01.1.4,2.3947,30,completo
+2026-12,Noreste,Manteca,01.1.5,1.5266,100,completo
+2026-12,Noreste,Pan de mesa,01.1.1,-0.0145,25,completo
+2026-12,Noreste,Polvo para flan,01.1.8,1.3434,60,completo
+2026-12,Noreste,Sal fina,01.1.9,-0.1146,61,completo
+2026-12,Noreste,Salchicha tipo viena,01.1.2,1.3038,123,completo
+2026-12,Noreste,Tomate entero en conserva,01.1.7,5.2384,22,completo
+2026-12,Noreste,Yerba mate,01.2.1,1.9037,346,completo
+2026-12,Noreste,Yogur firme,01.1.4,3.2098,47,completo
+2026-12,Noroeste,Aceite de girasol,01.1.5,-0.1786,56,completo
+2026-12,Noroeste,Agua sin gas,01.2.2,1.1701,212,completo
+2026-12,Noroeste,Arroz blanco simple,01.1.1,3.3601,43,completo
+2026-12,Noroeste,Arvejas secas remojadas,01.1.7,3.1395,36,completo
+2026-12,Noroeste,Azúcar,01.1.8,-0.1545,20,completo
+2026-12,Noroeste,Café molido,01.2.1,1.1427,121,completo
+2026-12,Noroeste,Dulce de leche,01.1.8,1.5964,120,completo
+2026-12,Noroeste,Fideos secos tipo guisero,01.1.1,1.8153,166,completo
+2026-12,Noroeste,Galletitas de agua envasadas,01.1.1,1.0492,89,completo
+2026-12,Noroeste,Galletitas dulces envasadas sin relleno,01.1.1,1.7875,186,completo
+2026-12,Noroeste,Gaseosa base cola,01.2.2,2.1258,129,completo
+2026-12,Noroeste,Hamburguesas congeladas,01.1.2,2.0329,120,completo
+2026-12,Noroeste,Harina de trigo común 000,01.1.1,3.6123,29,completo
+2026-12,Noroeste,Leche en polvo entera,01.1.4,4.0016,6,completo
+2026-12,Noroeste,Leche fresca entera en sachet,01.1.4,2.6119,31,completo
+2026-12,Noroeste,Manteca,01.1.5,2.0516,90,completo
+2026-12,Noroeste,Pan de mesa,01.1.1,-0.3533,29,completo
+2026-12,Noroeste,Polvo para flan,01.1.8,1.6062,53,completo
+2026-12,Noroeste,Sal fina,01.1.9,1.0351,62,completo
+2026-12,Noroeste,Salchicha tipo viena,01.1.2,0.8543,108,completo
+2026-12,Noroeste,Tomate entero en conserva,01.1.7,4.1213,20,completo
+2026-12,Noroeste,Yerba mate,01.2.1,2.0503,303,completo
+2026-12,Noroeste,Yogur firme,01.1.4,3.1959,46,completo
+2026-12,Pampeana,Aceite de girasol,01.1.5,0.7107,112,completo
+2026-12,Pampeana,Agua sin gas,01.2.2,1.6535,441,completo
+2026-12,Pampeana,Arroz blanco simple,01.1.1,3.5332,82,completo
+2026-12,Pampeana,Arvejas secas remojadas,01.1.7,1.9153,90,completo
+2026-12,Pampeana,Azúcar,01.1.8,0.0959,49,completo
+2026-12,Pampeana,Café molido,01.2.1,0.3674,212,completo
+2026-12,Pampeana,Dulce de leche,01.1.8,0.9243,225,completo
+2026-12,Pampeana,Fideos secos tipo guisero,01.1.1,1.5103,308,completo
+2026-12,Pampeana,Galletitas de agua envasadas,01.1.1,1.3062,180,completo
+2026-12,Pampeana,Galletitas dulces envasadas sin relleno,01.1.1,2.0464,331,completo
+2026-12,Pampeana,Gaseosa base cola,01.2.2,2.0115,267,completo
+2026-12,Pampeana,Hamburguesas congeladas,01.1.2,1.4361,221,completo
+2026-12,Pampeana,Harina de trigo común 000,01.1.1,1.6984,45,completo
+2026-12,Pampeana,Leche en polvo entera,01.1.4,1.7553,13,completo
+2026-12,Pampeana,Leche fresca entera en sachet,01.1.4,0.9669,63,completo
+2026-12,Pampeana,Manteca,01.1.5,1.1476,190,completo
+2026-12,Pampeana,Pan de mesa,01.1.1,-1.1324,71,completo
+2026-12,Pampeana,Polvo para flan,01.1.8,0.8246,127,completo
+2026-12,Pampeana,Sal fina,01.1.9,1.1092,113,completo
+2026-12,Pampeana,Salchicha tipo viena,01.1.2,0.8230,218,completo
+2026-12,Pampeana,Tomate entero en conserva,01.1.7,2.2461,45,completo
+2026-12,Pampeana,Yerba mate,01.2.1,1.6392,723,completo
+2026-12,Pampeana,Yogur firme,01.1.4,2.0283,91,completo
+2026-12,Patagonia,Aceite de girasol,01.1.5,0.7912,75,completo
+2026-12,Patagonia,Agua sin gas,01.2.2,1.9786,279,completo
+2026-12,Patagonia,Arroz blanco simple,01.1.1,2.8855,55,completo
+2026-12,Patagonia,Arvejas secas remojadas,01.1.7,2.5010,51,completo
+2026-12,Patagonia,Azúcar,01.1.8,0.9463,27,completo
+2026-12,Patagonia,Café molido,01.2.1,0.3985,166,completo
+2026-12,Patagonia,Dulce de leche,01.1.8,1.1502,150,completo
+2026-12,Patagonia,Fideos secos tipo guisero,01.1.1,0.5128,211,completo
+2026-12,Patagonia,Galletitas de agua envasadas,01.1.1,1.3192,117,completo
+2026-12,Patagonia,Galletitas dulces envasadas sin relleno,01.1.1,1.4169,234,completo
+2026-12,Patagonia,Gaseosa base cola,01.2.2,2.8782,128,completo
+2026-12,Patagonia,Hamburguesas congeladas,01.1.2,1.8910,158,completo
+2026-12,Patagonia,Harina de trigo común 000,01.1.1,2.6108,32,completo
+2026-12,Patagonia,Leche en polvo entera,01.1.4,3.0852,3,completo
+2026-12,Patagonia,Leche fresca entera en sachet,01.1.4,2.1295,44,completo
+2026-12,Patagonia,Manteca,01.1.5,1.7580,137,completo
+2026-12,Patagonia,Pan de mesa,01.1.1,-2.2131,31,completo
+2026-12,Patagonia,Polvo para flan,01.1.8,1.0540,78,completo
+2026-12,Patagonia,Sal fina,01.1.9,1.4276,73,completo
+2026-12,Patagonia,Salchicha tipo viena,01.1.2,1.2644,134,completo
+2026-12,Patagonia,Tomate entero en conserva,01.1.7,2.6599,22,completo
+2026-12,Patagonia,Yerba mate,01.2.1,1.8474,453,completo
+2026-12,Patagonia,Yogur firme,01.1.4,1.6733,65,completo
